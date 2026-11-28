@@ -1,0 +1,18 @@
+{
+ "id": "2026-11-28_tt_tigrayconsult_q_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "question",
+ "hot": true,
+ "kicker": "POLITICS · TIGRAY",
+ "places": ["tigray"],
+ "slides": [
+  {"title": "When will Tigray vote in Ethiopia?"},
+  {"text": "State media **Fana** says the **Election Board** consulted **national and Tigray-based parties** about a Tigray election."},
+  {"text": "Fana's **Nov 27** report gives **no election date** and **does not name the parties** that took part."},
+  {"text": "The Board **revoked the TPLF's legal party status** in **May 2025**, The Rio Times reports."},
+  {"text": "**Choose dialogue, protect civilians.** Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Sources: Fana (state media), Nov 27; The Rio Times, Nov 28, 2026"
+}
