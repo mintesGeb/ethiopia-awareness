@@ -1,0 +1,17 @@
+{
+ "id": "2026-11-29_breadprices_en",
+ "lang": "en",
+ "kicker": "COST OF LIVING · ADDIS ABABA",
+ "places": ["addis_ababa"],
+ "slides": [
+  {"title": "Bread is getting harder to afford", "body": "What official data and Addis Ababa residents say"},
+  {"stat": "14.6%", "title": "annual inflation in October 2026", "body": "Down slightly from 14.9% in September, per the Ethiopian Statistics Service."},
+  {"stat": "22%", "title": "rise in meat prices over a year", "body": "Cooking oil up 18.2%, dairy and eggs up 17.7% (September data)."},
+  {"stat": "60 to 100 birr", "title": "for a loaf of bread in about three months", "body": "Etabez Belayneh, a mother of four in Lemi Kura, told Capital."},
+  {"stat": "130 to 145 birr", "title": "per kilo of wheat flour within two weeks", "body": "Shola Market shopkeeper Misganaw Mideksa told Capital."},
+  {"title": "Families are buying less", "body": "One Kotebe household cut daily bread from five loaves to three, Capital reported."},
+  {"title": "Every family needs access to affordable food.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Capital, Nov 8 2026; Ethiopian Statistics Service CPI, Oct 2026",
+ "card": {"stat": "14.6%", "title": "annual inflation in Ethiopia, October 2026", "body": "Ethiopian Statistics Service"}
+}
