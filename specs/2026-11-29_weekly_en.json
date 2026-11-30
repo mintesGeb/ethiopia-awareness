@@ -1,0 +1,37 @@
+{
+ "id": "2026-11-29_weekly_en",
+ "lang": "en",
+ "kicker": "WEEKLY ROUNDUP · ACROSS ETHIOPIA",
+ "places": [],
+ "place_label": "ACROSS ETHIOPIA",
+ "slides": [
+  {
+   "title": "This week across Ethiopia",
+   "body": "Four sourced developments, Nov. 23-29"
+  },
+  {
+   "stat": "14",
+   "title": "civilian deaths verified in Alamata, Tigray",
+   "body": "From four artillery strikes Sept. 26-28. Amnesty (Nov. 23) says they must be investigated as war crimes."
+  },
+  {
+   "title": "Tigray-Eritrea border: families flee",
+   "body": "Fighting near Badme drove families out, BBC Amharic reported. Abiy and Eritrea traded accusations this week."
+  },
+  {
+   "stat": "371,000+",
+   "title": "displaced from 7 Oromia districts",
+   "body": "Around Moyale, per a draft UN-partner assessment cited by Wazema (Nov. 24)."
+  },
+  {
+   "stat": "4.2M",
+   "title": "primary-age children out of school (2024)",
+   "body": "Up from 1.8M in 2017, an ACPF report found; conflict in Amhara a main cause (EBR, Nov. 27)."
+  },
+  {
+   "title": "Protect civilians. Choose dialogue.",
+   "body": "Follow for sourced updates from across Ethiopia."
+  }
+ ],
+ "source": "Sources: Amnesty, BBC Amharic via Ethiopia Observer, Wazema, Addis Standard, EBR/ACPF · Nov 23-28, 2026"
+}
