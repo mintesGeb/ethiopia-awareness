@@ -231,3 +231,24 @@ The 2 PM slot stays (MG, Nov 19): 6 videos a day, 3 Amharic (6 AM, noon recap, 2
 - Natural, correct Amharic as a native newsreader would write it (not word-for-word translation). Keep names,
   numbers and quotes exact; Gregorian dates; same careful-language and neutrality rules. The Amharic banned-word
   list in spirit: no ጦርነት/ተገደሉ/ጭፍጨፋ/ድሮን ጥቃት/የሟቾች ቁጥር on slide 1 or the caption's first line, no death counts.
+
+## Voice + sharper hooks (MG, Nov 30, 2026) — overrides older hook and voice-line rules
+Why: only a few videos get past TikTok's first test audience (100-300 viewers). TikTok widens reach on watch time
+and deep engagement; our viewers leave in the first 1-3 seconds.
+### Sharper hooks (slide 1 AND the first spoken words)
+- Lead with the single most surprising, specific fact or the stakes, in max 8 words, with a place name. Open a
+  curiosity gap the video then closes. Good: "Why did 40,000 people cross into Kenya this week?",
+  "Ethiopia says yes. Eritrea says lies.", "Tigray's schools reopen after 3 years", "US tells citizens: don't go".
+- Never open with: "What we know about", "Update", "Statement", "Report", an outlet or org name, a date, or a
+  generic topic label. The number or the action comes first.
+- Recaps: keep the series name as the small kicker ("ETHIOPIA TODAY · 15 SEC" / "ኢትዮጵያ ዛሬ · 15 ሰከንድ"), but
+  slide 1's big title is the day's biggest headline, not the series name.
+- Slide 2 must pay off the hook immediately (the answer / the key number). Keep every slide short.
+- End: one neutral question for comments on the last slide AND as the caption's last line (e.g. "What are you
+  hearing from family in Moyale?" / "ከሞያሌ ቤተሰብ ምን ሰማችሁ?"). Never a question that invites taking sides.
+### Voice script (every video)
+- In the push notification and the final chat reply, after the caption, add "Voice script:" = 1-2 short spoken
+  sentences (max ~25 words, ~8-10 s) that read the hook and its payoff in natural spoken language.
+- English: MG adds it with TikTok text-to-speech. Amharic: MG records it himself with TikTok's Voiceover tool
+  (AI Amharic voices sound unnatural), so write natural, easy-to-read spoken Amharic, no hard abbreviations,
+  numbers written the way they are said.
