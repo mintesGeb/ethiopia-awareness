@@ -2285,5 +2285,16 @@
   "hot": true,
   "status": "prepped for MG",
   "caption": "ግብፅ ኢትዮጵያ ሶማሊያ ህዳሴ ግድብ ዜና፦ ኢትዮጵያ የሶማሊያን ሽምግልና አልተቀበለችም ስትል ግብፅ ገለጸች።\nየግብፅ ውጭ ጉዳይ ሚኒስትር ባድር አብደላቲ በካይሮ ለጋዜጠኞች፣ ሶማሊያ በግድቡ ጉዳይ ለማሸማገል ሞክራ ኢትዮጵያ ሐሳቡን ባለመቀበሏ ውጤት እንዳልመጣ መናገራቸው ተዘግቧል። ሚኒስትሩ የግድቡና የኢትዮጵያ የባሕር በር ጥያቄ መያያዝ የለባቸውም ብለዋል። Kaab TV እንደዘገበው የኢትዮጵያም ሆነ የሶማሊያ መንግሥት እስካሁን ዝርዝር ማብራሪያ አልሰጡም፤ ገለጻው በገለልተኛ ወገን አልተረጋገጠም።\nምንጭ፦ Kaab TV እና Horseed Media፣ ኖቬምበር 29, 2026\n#Ethiopia #ኢትዮጵያ #ህዳሴግድብ #GERD #Egypt"
+ },
+ {
+  "date": "2026-11-30",
+  "id": "2026-11-30_tt_ehrcpress_q_en",
+  "headline": "Background explainer (no fresh clean human-rights/humanitarian story found): EHRC annual report (covering ~June 2025-June 2026) names pretrial detention and permit demands as main barriers for journalists, per DW Amharic via Mereja (Oct 19); South Ethiopia permits, Tigray harassment/equipment seizures; IMS 44+ detained or abducted in 2025; no government response in article; single secondhand source (read via subagent summary)",
+  "hook": "question",
+  "lang": "en",
+  "slot": "10am",
+  "hot": false,
+  "status": "prepped for MG",
+  "caption": "Ethiopia press freedom: what blocks journalists, according to its Human Rights Commission\n\nBackground: the commission's annual report, covering about June 2025 to June 2026, named pretrial detention of journalists and permit demands as main barriers, as relayed by DW Amharic. Mereja's article reports no government response to the findings. The details come from secondhand accounts and are not independently verified.\n\nSource: Mereja, citing DW Amharic, Oct 19, 2026.\n\n#Ethiopia #PressFreedom #HumanRights #Journalists #EthiopiaNews"
  }
 ]
