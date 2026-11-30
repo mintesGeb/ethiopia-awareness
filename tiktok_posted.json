@@ -2317,5 +2317,17 @@
   "status": "prepped for MG",
   "caption": "ሞያሌ ኢትዮጵያ የጉዞ ምክር፦ ብሪታንያ ለዜጎቿ ወደ ሞያሌ ከተማ አትጓዙ አለች\n\nዛሬ በተሻሻለው ምክር፣ ሞያሌ ከተማን ጨምሮ ከኬንያ ድንበር በ10 ኪሎ ሜትር ውስጥ ምንም ዓይነት ጉዞ እንዳይደረግ ይመክራል። ወደ መላው ቦረናም እጅግ አስፈላጊ ካልሆነ በስተቀር ጉዞ እንዳይደረግ ይላል። ማሻሻያውን የሚገልጸው ማስታወሻ ለለውጡ የተለየ ምክንያት አይጠቅስም። ከመጓዝዎ በፊት ሙሉውን ምክር ይመልከቱ።\n\nምንጭ፦ GOV.UK የብሪታንያ የጉዞ ምክር፣ ኖቬምበር 30, 2026\n\n#ኢትዮጵያ #Ethiopia #Moyale #ሞያሌ #TravelAdvice\n\nከሞያሌ አካባቢ ምን እየሰማችሁ ነው?",
   "voice_script": "ብሪታንያ ዜጎቿ ወደ ሞያሌ ከተማ እንዳይጓዙ መከረች። ወደ መላው ቦረናም፣ በጣም አስፈላጊ ካልሆነ በስተቀር አትጓዙ ብላለች።"
+ },
+ {
+  "date": "2026-11-30",
+  "id": "2026-11-30_tt_tigraycouncil_h_en",
+  "headline": "19 parties in Tigray form a joint council, chaired by Amdom Gebreselassie (Fana, state-affiliated, Nov 29); report lists no member parties or aims, no TPLF mention; election board began consultations Nov 27, no date (Mereja citing DW, Nov 29). First single-story TikTok on the council (was one line in today's noon Amharic recap). Read via subagent summaries",
+  "hook": "headline",
+  "hot": true,
+  "lang": "en",
+  "slot": "6pm",
+  "status": "prepped for MG",
+  "caption": "Tigray Ethiopia politics: 19 parties in Tigray just formed a council.\nFana, a state-affiliated outlet, reported Nov 29 that Amdom Gebreselassie chairs the new joint council. Its report lists no member parties or goals and does not mention the TPLF. A Tigray vote has no date yet. The election board began consultations Nov 27, Mereja reports, citing DW.\nSource: Fana; Mereja citing DW, Nov 29, 2026.\n#Ethiopia #Tigray #Mekelle #TigrayElection #EthiopiaNews\nWhat should come first before Tigray votes?",
+  "voice_script": "19 parties in Tigray just formed a joint council. So when will Tigray vote? So far, there is no date."
  }
 ]
