@@ -1,0 +1,42 @@
+{
+ "id": "2026-11-30_aidgap_en",
+ "lang": "en",
+ "kicker": "AID FUNDING · ETHIOPIA",
+ "places": [],
+ "slides": [
+  {
+   "title": "Ethiopia's aid for children: mostly unfunded",
+   "body": "UNICEF explainer"
+  },
+  {
+   "stat": "$401.5M",
+   "body": "UNICEF's 2026 humanitarian appeal for Ethiopia"
+  },
+  {
+   "stat": "74%",
+   "body": "still unfunded as of Aug 31, a gap of US$298.6 million"
+  },
+  {
+   "stat": "112,960",
+   "body": "children with severe acute malnutrition admitted for treatment, July to August"
+  },
+  {
+   "title": "Aid itself under strain",
+   "body": "UNICEF reported seizures of aid vehicles, harassment of aid workers and damage to public facilities, mainly in the north."
+  },
+  {
+   "title": "Hunger expected into 2027",
+   "body": "FEWS NET projections cited by UNICEF: Crisis (IPC 3) conditions through January 2027, some households in Emergency."
+  },
+  {
+   "title": "Protect aid workers. Keep help reaching children.",
+   "body": "Follow for sourced updates from across Ethiopia."
+  }
+ ],
+ "source": "Source: UNICEF Ethiopia Humanitarian Situation Report No. 4, Jul-Aug 2026",
+ "card": {
+  "stat": "74%",
+  "title": "UNICEF's 2026 Ethiopia appeal unfunded",
+  "body": "UNICEF, as of Aug 31, 2026"
+ }
+}
