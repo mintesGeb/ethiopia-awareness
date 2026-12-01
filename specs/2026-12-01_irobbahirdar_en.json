@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-01_irobbahirdar_en",
+ "lang": "en",
+ "kicker": "OVERNIGHT · TIGRAY & AMHARA",
+ "places": ["tigray", "bahir_dar"],
+ "slides": [
+  {"title": "Drones over Irob, an attack in Bahir Dar", "body": "What was reported Nov 29-30."},
+  {"title": "Strikes in Irob, Tigray", "body": "Ethiopia Observer, citing sources, says federal drones struck Tigrayan troops between Alitena and Dawhan on Sunday evening and Monday morning."},
+  {"stat": "98", "body": "killed and 88 wounded, a militia commander said. A pro-TPLF site reported 3 civilians killed. Neither figure is verified."},
+  {"title": "Base hit in Bahir Dar", "body": "ACLED says a drone attack targeted an army base in Mekod on Nov 29. A Fano-affiliated group claimed it. AFP could not verify; the army did not respond."},
+  {"title": "Protect civilians on every front line.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Ethiopia Observer, Nov 30 · AFP via Arab News, Nov 30 · ACLED, 2026",
+ "card": {"title": "Drones over Irob, an attack in Bahir Dar", "body": "Ethiopia Observer · AFP · ACLED, Nov 30, 2026"}
+}
