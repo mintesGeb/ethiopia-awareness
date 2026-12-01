@@ -2353,5 +2353,17 @@
   "status": "prepped for MG",
   "caption": "የኢትዮጵያ ወደብ ጉዳይ፦ ግብጽ፣ ኢትዮጵያ ቀይ ባሕር እና ዓባይ\n\nአንድ የግብጽ ባለሥልጣን ሰኞ ዕለት፣ ውጭ ጉዳይ ሚኒስትር ባድር አብደላቲ የቀይ ባሕር መዳረሻን ከዓባይ ውዝግብ ጋር አያይዘዋል የተባለው ፍጹም መሠረተ ቢስ ነው ማለታቸውን የመንግሥት ዜና አገልግሎት ሜና ዘግቧል። ግብጽ በኢትዮጵያ የንግድ ወደብ ጉዳይ በየትኛውም ውይይት አልተሳተፈችም ብለዋል። ከኢትዮጵያ ፈጣን ምላሽ አልተዘገበም። የባለሥልጣኑ ስም አልተጠቀሰም፤ ገለጻቸው በገለልተኛ ወገን አልተረጋገጠም።\n\nምንጭ፦ Anadolu (Yeni Safak) እና Garowe Online፣ ዲሴምበር 1, 2026።\n\n#Ethiopia #ኢትዮጵያ #Egypt #ቀይባሕር #ዓባይ\n\nስለ ኢትዮጵያ የወደብ ጥያቄ ምን ማወቅ ትፈልጋላችሁ?",
   "voice_script": "የኢትዮጵያ ወደብ ጉዳይ፤ ግብጽ ምን አስተባበለች? የግብጽ ሚኒስትር ቀይ ባሕርን ከዓባይ ጋር አያይዘዋል የተባለው መሠረተ ቢስ ነው ሲሉ አንድ ባለሥልጣን ተናግረዋል።"
+ },
+ {
+  "date": "2026-12-01",
+  "headline": "74% of this Ethiopia aid appeal: unfunded",
+  "hook": "number",
+  "id": "2026-12-01_tt_aidgap_n_en",
+  "lang": "en",
+  "slot": "10am",
+  "status": "prepped for MG",
+  "caption": "Ethiopia aid funding: 74% of this Ethiopia aid appeal was unfunded\n\nBackground: as of August 31, UNICEF's 2026 Ethiopia appeal was short US$298.6 million of US$401.5 million. Available money included funds carried over from 2025. A later US$13 million US nutrition contribution isn't counted. UNICEF also reported that insecurity restricted aid access, especially in the north.\n\nSource: UNICEF Ethiopia Situation Report No. 4, data to August 31, 2026.\n\n#Ethiopia #HumanitarianAid #UNICEF #AidFunding #EthiopiaNews\n\nWhich need is most urgent where your family lives?",
+  "voice_script": "Seventy-four percent of UNICEF's twenty twenty-six Ethiopia appeal had no funding as of August thirty-first. That's a gap of almost three hundred million dollars.",
+  "source": "Background explainer (no fresh clean human-rights/humanitarian story found): UNICEF Ethiopia Humanitarian Situation Report No. 4 (Jul-Aug 2026): 2026 appeal US$401.5M, US$298.6M (74%) gap as of Aug 31, available incl. 2025 carryover; WASH largest dollar gap about US$108M (computed from table); access restricted by insecurity, esp. north; October US$13M US nutrition contribution not reflected. TikTok version of Nov 30 1pm Facebook explainer (read via subagent summary)"
  }
 ]

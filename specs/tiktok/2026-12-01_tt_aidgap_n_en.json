@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-01_tt_aidgap_n_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "number",
+ "kicker": "AID FUNDING · ETHIOPIA",
+ "places": [],
+ "slides": [
+  {"title": "74% of this Ethiopia aid appeal: unfunded"},
+  {"text": "As of **Aug 31**, UNICEF's **2026 Ethiopia appeal** was short **$298.6 million** of **$401.5 million**."},
+  {"text": "In dollars, UNICEF's table shows the biggest gap in **water, sanitation and hygiene**: about **$108 million**."},
+  {"text": "UNICEF says **insecurity restricted aid access**, especially in the **north**. A later **$13 million** US nutrition contribution isn't counted."},
+  {"text": "**Which need is most urgent where your family lives?** Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: UNICEF Ethiopia Situation Report No. 4, data to Aug 31, 2026"
+}
