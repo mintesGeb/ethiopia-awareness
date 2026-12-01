@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-01_hivaidsday_en",
+ "lang": "en",
+ "kicker": "HEALTH · WORLD AIDS DAY",
+ "places": [],
+ "slides": [
+  {"title": "World AIDS Day: HIV in Ethiopia", "body": "Where the numbers stand in 2026."},
+  {"stat": "600,000+", "body": "people living with HIV in Ethiopia, the AIDS Healthcare Foundation (AHF) said on Nov 30."},
+  {"stat": "184,753", "body": "live in Amhara, the most of any region, per AHF. Oromia: 182,642. Addis Ababa: 119,533."},
+  {"stat": "0.85%", "body": "national HIV prevalence, per AHF, which warns new infections are rising among young people and women."},
+  {"title": "Care disrupted by conflict", "body": "AHF cited disrupted health services in conflict-affected areas, low condom use and fading awareness."},
+  {"stat": "5,000", "body": "public health worker contracts ended after US funding cuts, UNAIDS reported in Feb 2025."},
+  {"title": "Keep HIV care reaching everyone, including conflict areas.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Capital Ethiopia (AHF briefing), Nov 30, 2026 · UNAIDS, Feb 5, 2025",
+ "card": {"stat": "600,000+", "title": "people living with HIV in Ethiopia", "body": "AHF via Capital Ethiopia, Nov 30, 2026"}
+}
