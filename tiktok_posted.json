@@ -2389,5 +2389,16 @@
   "status": "prepped for MG",
   "caption": "ቃሊቲ ማረሚያ ቤት ኢትዮጵያ፦ የስምንት እስረኞች ዝውውር\n\nጠበቃ ሰለሞን ገዛኸኝ ለዶይቼ ቨለ እንደተናገሩት፣ ጋዜጠኛ ዳዊት በጋሻውን ጨምሮ በሽብር ክስ የታሰሩ ስምንት የአማራ የፖለቲካ እስረኞች “ታንከር” ወደተባለ የቅጣት ክፍል ተዛውረዋል። እስረኞቹ ለፌዴራል ከፍተኛ ፍርድ ቤት ይግባኝ ብለዋል። ማረሚያ ቤቱ በይፋ ምላሽ አልሰጠም፤ ዶይቼ ቨለ ከኢትዮጵያ ሰብዓዊ መብቶች ኮሚሽን ኃላፊ ምላሽ አላገኘም። ዘገባው በገለልተኛ ወገን አልተረጋገጠም።\n\nምንጭ፦ ዶይቼ ቨለ አማርኛ (በ Mereja በኩል)፣ ዲሴምበር 1, 2026\n\n#ኢትዮጵያ #Ethiopia #ቃሊቲ #ሰብዓዊመብት #AddisAbaba\n\nስለ እስረኞች አያያዝ ምን ማወቅ ትፈልጋላችሁ?",
   "voice_script": "ከቃሊቲ ስምንት እስረኞች ወዴት ተዛወሩ? ጠበቃቸው እንደሚሉት፣ “ታንከር” ወደተባለ የቅጣት ክፍል ነው።"
+ },
+ {
+  "date": "2026-12-01",
+  "id": "2026-12-01_tt_amendment_h_en",
+  "headline": "Constitutional amendment initiative (English): Addis Standard via AllAfrica Dec 1 - 11 regional councils approve HoF/National Dialogue Commission-based amendment initiative, unanimous except Amhara (majority); Tigray absent (no representation 6 yrs, no functioning council); articles, draft text, timetable not published. Facts taken from logged earlier reading of the article (live fetch blocked this run); first single-story TikTok on it (was one line in noon Amharic recap)",
+  "hook": "headline",
+  "lang": "en",
+  "slot": "6pm",
+  "status": "prepped for MG",
+  "caption": "Ethiopia constitution news: 11 regional councils back an amendment initiative, Tigray absent.\nAddis Standard reports 11 regional councils approved a constitutional amendment initiative on Dec 1, unanimously except Amhara, where a majority approved. Tigray was absent: it has had no representation for six years and no functioning council, per the report. The articles, draft text and timetable have not been published.\nSource: Addis Standard via AllAfrica, Dec 1, 2026.\n#Ethiopia #EthiopiaNews #Constitution #NationalDialogue #Tigray\nWhat should citizens be able to review first?",
+  "voice_script": "Eleven Ethiopian regional councils have approved a constitutional amendment initiative, Addis Standard reports. Tigray was absent, and the draft text is not yet published."
  }
 ]
