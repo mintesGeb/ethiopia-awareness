@@ -2341,5 +2341,17 @@
   "status": "prepped for MG",
   "caption": "Ethiopia news today, November 30: Moyale travel advice, Tigray vote, Nile water.\nThe UK now advises against all travel within 10 km of Kenya's border, including Moyale town. Ethiopia's election board consulted on a Tigray vote but set no date; PM Abiy wants it quickly. Egypt's foreign minister says Cairo can't stake its Nile water rights on verbal assurances; the report includes no Ethiopian response.\nSources: GOV.UK, Nov 30; Mereja, Nov 29, 2026.\n#Ethiopia #EthiopiaNews #EthiopiaToday #Moyale #Tigray\nWhat are you hearing from family in Moyale?",
   "voice_script": "The UK is telling its citizens: don't go to Moyale. Its advice covers all travel within ten kilometres of Kenya's border."
+ },
+ {
+  "date": "2026-12-01",
+  "id": "2026-12-01_tt_egyptdenial_q_am",
+  "headline": "Amharic: unnamed Egyptian official (via state news agency MENA, Nov 30) calls remarks attributed to FM Abdelatty linking Red Sea access to the Nile dispute 'completely unfounded'; says Egypt took part in no talks on Ethiopia's commercial port access; says Abdelatty said Ethiopia declined Somalia's offer; no immediate Ethiopian comment. Anadolu via Yeni Safak and Garowe Online, Dec 1; not independently verified. New official development after Nov 30 6am GERD video (read via subagent summaries)",
+  "hook": "question",
+  "hot": true,
+  "lang": "am",
+  "slot": "6am",
+  "status": "prepped for MG",
+  "caption": "የኢትዮጵያ ወደብ ጉዳይ፦ ግብጽ፣ ኢትዮጵያ ቀይ ባሕር እና ዓባይ\n\nአንድ የግብጽ ባለሥልጣን ሰኞ ዕለት፣ ውጭ ጉዳይ ሚኒስትር ባድር አብደላቲ የቀይ ባሕር መዳረሻን ከዓባይ ውዝግብ ጋር አያይዘዋል የተባለው ፍጹም መሠረተ ቢስ ነው ማለታቸውን የመንግሥት ዜና አገልግሎት ሜና ዘግቧል። ግብጽ በኢትዮጵያ የንግድ ወደብ ጉዳይ በየትኛውም ውይይት አልተሳተፈችም ብለዋል። ከኢትዮጵያ ፈጣን ምላሽ አልተዘገበም። የባለሥልጣኑ ስም አልተጠቀሰም፤ ገለጻቸው በገለልተኛ ወገን አልተረጋገጠም።\n\nምንጭ፦ Anadolu (Yeni Safak) እና Garowe Online፣ ዲሴምበር 1, 2026።\n\n#Ethiopia #ኢትዮጵያ #Egypt #ቀይባሕር #ዓባይ\n\nስለ ኢትዮጵያ የወደብ ጥያቄ ምን ማወቅ ትፈልጋላችሁ?",
+  "voice_script": "የኢትዮጵያ ወደብ ጉዳይ፤ ግብጽ ምን አስተባበለች? የግብጽ ሚኒስትር ቀይ ባሕርን ከዓባይ ጋር አያይዘዋል የተባለው መሠረተ ቢስ ነው ሲሉ አንድ ባለሥልጣን ተናግረዋል።"
  }
 ]
