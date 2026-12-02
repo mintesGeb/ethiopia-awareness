@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-02_tigrayborderfront_en",
+ "lang": "en",
+ "kicker": "OVERNIGHT · NORTHERN TIGRAY",
+ "places": ["shire", "zalambessa"],
+ "place_label": "NORTHERN TIGRAY",
+ "slides": [
+  {"title": "Tigray's border front shifts again", "body": "What was reported Nov 29 - Dec 1."},
+  {"title": "Tigrayan forces back in the northwest", "body": "ACLED (Dec 1): Tigrayan troops were seen re-entering rural areas around Adi Daero, May Hanse, Zelazil and Dedebit, reportedly arriving from Eritrea."},
+  {"title": "Federal army nears the border", "body": "Asharq Al-Awsat (Dec 1), citing RFI: the army is advancing toward Geza Tegaru and Simbel. Both sides have reinforced; heavy shelling reported near Badme."},
+  {"stat": "3", "body": "civilians killed when a federal drone hit a truck in Dewhan, Irob, on Nov 29, ACLED says. Another suspected drone strike hit Arae, Irob, on Dec 1; damage unknown."},
+  {"title": "Where both governments stand", "body": "Abiy Ahmed told parliament Ethiopia does not intend to invade Eritrea. An Eritrean official said Asmara is open to talks, with conditions."},
+  {"title": "Protect civilians on both sides of the border.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: ACLED Ethiopia Alerts, Nov 29-Dec 1 · Asharq Al-Awsat via Arab News, Dec 1, 2026",
+ "card": {"title": "Tigray's border front shifts again", "body": "ACLED · Asharq Al-Awsat, Dec 1, 2026"}
+}
