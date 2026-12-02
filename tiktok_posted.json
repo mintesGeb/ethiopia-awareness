@@ -2412,5 +2412,17 @@
   "status": "prepped for MG",
   "caption": "Ethiopia news today, December 1: The Reporter newspaper, Wag Hemra drought, constitution.\nAFP reports regulators lifted The Reporter's suspension, saying its owners and editors admitted violations and apologised. Residents tell DW Amharic, via Mereja, that families are leaving Wag Hemra villages as food aid fails to reach them; not independently verified. Addis Standard reports 11 regional councils approved a constitutional amendment initiative, with Tigray absent.\nSource: AFP, Mereja/DW Amharic, Addis Standard, December 2026.\n#Ethiopia #EthiopiaNews #EthiopiaToday #PressFreedom #Amhara\nWhich story should we follow next?",
   "voice_script": "Ethiopia's suspended newspaper, The Reporter, is back. Regulators say its owners and editors admitted violations and apologised."
+ },
+ {
+  "date": "2026-12-02",
+  "id": "2026-12-02_tt_gemhaloclaim_h_am",
+  "headline": "Amharic: army-allied Tigray Peace Forces allege Eritrean forces involved near Gemhalo, NW Tigray (Anadolu, Dec 2, citing Wazema); not independently verified; Eritrea has previously denied backing TPLF (Military Africa, Dec 2); fighting reported since Nov 29; TPLF claims it downed federal drones (Ethio News via Anadolu). Read via subagent summaries",
+  "hook": "headline",
+  "hot": true,
+  "lang": "am",
+  "slot": "6am",
+  "status": "prepped for MG",
+  "caption": "ገምሃሎ ትግራይ ኢትዮጵያ፦ የኤርትራ ወታደሮች ተሳትፈዋል የሚል ክስ\nከፌዴራል ሠራዊት ጋር የተሰለፈው የትግራይ ሰላም ኃይል፣ የኤርትራ ኃይሎች ከሕወሓት ጎን መኖራቸውን ከሷል።\nክሱ በገለልተኛ ወገን አልተረጋገጠም። ኤርትራ ሕወሓትን ትደግፋለች የሚለውን ክስ ከዚህ ቀደም አስተባብላለች።\nእንደ አናዶሉ ዘገባ፣ ከኖቬምበር 29 ጀምሮ በገምሃሎ አካባቢ ከባድ ውጊያ ቀጥሏል። ሲቪሎች ሊጠበቁ ይገባል።\nምንጭ፦ Anadolu፣ Military Africa፣ ዲሴምበር 2, 2026\n#ኢትዮጵያ #Ethiopia #ትግራይ #Tigray #Eritrea\nበድንበሩ አካባቢ ካሉ ቤተሰቦች ምን ሰማችሁ?",
+  "voice_script": "ገምሃሎ አካባቢ የኤርትራ ወታደሮች ተሳትፈዋል? የትግራይ ሰላም ኃይል አዎ ይላል፤ ክሱ ግን በገለልተኛ ወገን አልተረጋገጠም።"
  }
 ]
