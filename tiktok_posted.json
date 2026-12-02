@@ -2436,5 +2436,17 @@
   "status": "prepped for MG",
   "caption": "Ethiopia press freedom: suspended newspaper The Reporter can publish again\nEthiopia's Media Authority says it lifted the suspension after the outlet accepted legal and ethics violations, took corrective steps and apologised. Borkena reports the outlet said the lapses were unintentional editing errors. The suspension dated from November 2. AFP cites RSF: Ethiopia ranks 148th of 180 on press freedom.\nSource: AFP via Citizen Digital, December 2, 2026; Borkena, December 1.\n#Ethiopia #PressFreedom #TheReporter #AddisAbaba #EthiopiaNews\nWhat would help journalists in Ethiopia work safely?",
   "voice_script": "A suspended Ethiopian newspaper is back. The regulator says The Reporter accepted violations and apologised."
+ },
+ {
+  "date": "2026-12-02",
+  "id": "2026-12-02_tt_today15_am",
+  "headline": "Amharic daily recap Dec 2: unnamed Eritrean official (to Asharq Al-Awsat, via BBC Amharic/Borkena Nov 30; Mereja Dec 1) says talks possible if Ethiopia retracts port statements and respects sovereignty, territorial integrity and ports (Abiy Nov 26: no invasion plan; no direct Ethiopian reply); Mereja citing DW Amharic - Ziquala official says 74,000 need emergency food aid and are not getting it, not independently verified; AFP - Media Authority lifts The Reporter's suspension (outlet: unintentional editing errors). Read via subagent summaries",
+  "hook": "series",
+  "lang": "am",
+  "slot": "12pm",
+  "hot": true,
+  "status": "prepped for MG",
+  "caption": "የኢትዮጵያ ዜና ዛሬ፣ ዲሴምበር 2፦ የኤርትራ ቅድመ ሁኔታ፣ ዋግ ኽምራ ድርቅ፣ ሪፖርተር ጋዜጣ\n• አንድ ስማቸው ያልተጠቀሰ የኤርትራ ባለሥልጣን፣ ኢትዮጵያ ስለ ወደቦች የሰጠችውን መግለጫ ብትሽርና ሉዓላዊነትን ብታከብር ውይይት እንደሚቻል ተናግረዋል። ጠቅላይ ሚኒስትር ዐቢይ ቀደም ሲል ወረራ እንደማይታቀድ ገልጸው ነበር።\n• በዋግ ኽምራ ዝቋላ 74 ሺህ ሰዎች አስቸኳይ የምግብ ዕርዳታ እንዳልደረሳቸው አንድ የወረዳ ባለሙያ ተናግረዋል፤ በገለልተኛ ወገን አልተረጋገጠም።\n• የሪፖርተር ጋዜጣ እገዳ ተነስቷል፤ ጋዜጣው ጥፋቶቹ ሳይታሰቡ የተፈጠሩ የአርትዖት ስህተቶች ናቸው ብሏል።\nምንጭ፦ ቦርከና/ቢቢሲ አማርኛ፣ መረጃ/ዶይቼ ቨለ፣ ኤኤፍፒ፣ ኖቬምበር 30 - ዲሴምበር 2, 2026\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #ዜና #WagHemra\nከዋግ ኽምራ ቤተሰቦቻችሁ ምን ሰማችሁ?",
+  "voice_script": "ኤርትራ ከኢትዮጵያ ጋር ለመነጋገር ምን ጠየቀች? አንድ ስማቸው ያልተጠቀሰ ባለሥልጣን፣ ሉዓላዊነቷና ወደቦቿ እንዲከበሩ ጠይቀዋል።"
  }
 ]
