@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-02_tt_reporterback_q_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "question",
+ "hot": false,
+ "kicker": "PRESS FREEDOM · ETHIOPIA",
+ "places": [],
+ "slides": [
+  {"title": "Suspended Ethiopian newspaper is back. What changed?"},
+  {"text": "Ethiopia's **Media Authority** says **The Reporter** accepted **legal and ethics violations** and **apologised**, so the suspension is lifted."},
+  {"text": "Borkena reports the outlet said the lapses were **unintentional editing errors**, and that **some coverage was balanced**."},
+  {"text": "It was suspended on **Nov 2** over content the regulator said went against **national interests**, AFP reports."},
+  {"text": "AFP cites RSF: Ethiopia ranks **148th of 180** on press freedom. **What would help journalists work safely?**"}
+ ],
+ "source": "Source: AFP via Citizen Digital, Dec 2, 2026; Borkena, Dec 1"
+}

@@ -2424,5 +2424,17 @@
   "status": "prepped for MG",
   "caption": "ገምሃሎ ትግራይ ኢትዮጵያ፦ የኤርትራ ወታደሮች ተሳትፈዋል የሚል ክስ\nከፌዴራል ሠራዊት ጋር የተሰለፈው የትግራይ ሰላም ኃይል፣ የኤርትራ ኃይሎች ከሕወሓት ጎን መኖራቸውን ከሷል።\nክሱ በገለልተኛ ወገን አልተረጋገጠም። ኤርትራ ሕወሓትን ትደግፋለች የሚለውን ክስ ከዚህ ቀደም አስተባብላለች።\nእንደ አናዶሉ ዘገባ፣ ከኖቬምበር 29 ጀምሮ በገምሃሎ አካባቢ ከባድ ውጊያ ቀጥሏል። ሲቪሎች ሊጠበቁ ይገባል።\nምንጭ፦ Anadolu፣ Military Africa፣ ዲሴምበር 2, 2026\n#ኢትዮጵያ #Ethiopia #ትግራይ #Tigray #Eritrea\nበድንበሩ አካባቢ ካሉ ቤተሰቦች ምን ሰማችሁ?",
   "voice_script": "ገምሃሎ አካባቢ የኤርትራ ወታደሮች ተሳትፈዋል? የትግራይ ሰላም ኃይል አዎ ይላል፤ ክሱ ግን በገለልተኛ ወገን አልተረጋገጠም።"
+ },
+ {
+  "date": "2026-12-02",
+  "id": "2026-12-02_tt_reporterback_q_en",
+  "headline": "EMA lifts month-long suspension of The Reporter after it says outlet acknowledged violations and apologised (AFP via Citizen Digital, Dec 2; Borkena, Dec 1: outlet said lapses were unintentional editing errors); suspended Nov 2; RSF 148/180. First single-story TikTok on the lifting (was one line in Dec 1 11pm recap). Read via subagent summaries",
+  "hook": "question",
+  "hot": false,
+  "lang": "en",
+  "slot": "10am",
+  "status": "prepped for MG",
+  "caption": "Ethiopia press freedom: suspended newspaper The Reporter can publish again\nEthiopia's Media Authority says it lifted the suspension after the outlet accepted legal and ethics violations, took corrective steps and apologised. Borkena reports the outlet said the lapses were unintentional editing errors. The suspension dated from November 2. AFP cites RSF: Ethiopia ranks 148th of 180 on press freedom.\nSource: AFP via Citizen Digital, December 2, 2026; Borkena, December 1.\n#Ethiopia #PressFreedom #TheReporter #AddisAbaba #EthiopiaNews\nWhat would help journalists in Ethiopia work safely?",
+  "voice_script": "A suspended Ethiopian newspaper is back. The regulator says The Reporter accepted violations and apologised."
  }
 ]
