@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-02_tt_eritreansaddis_h_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": true,
+ "kicker": "HUMAN RIGHTS · ETHIOPIA-ERITREA",
+ "places": ["addis_ababa"],
+ "slides": [
+  {"title": "100,000 Eritreans in Addis: why the alarm?"},
+  {"text": "**Human Rights Concern – Eritrea** says PM Abiy cited **100,000 Eritreans** in Addis Ababa, speaking to parliament on **Nov 26**."},
+  {"text": "By its account, **not independently verified**, he suggested **sending them back** would cause **turmoil in Eritrea**. The group calls that a **threat**."},
+  {"text": "It wants Ethiopia to **rule out mass expulsion**. Its statement reports **no government response**."},
+  {"text": "Abiy also said Ethiopia **does not intend to invade** Eritrea for sea access. **How should Eritreans in Ethiopia be protected?**"}
+ ],
+ "source": "Source: HRCE statement via Meskerem, Dec 1, 2026; Africa Confidential, Nov 27"
+}

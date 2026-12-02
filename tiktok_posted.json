@@ -2459,5 +2459,17 @@
   "status": "prepped for MG",
   "caption": "አፋር ያንጉዲ ወረዳ ኢትዮጵያ፦ ነዋሪዎች የውሃ መኪና እስከ 20 ቀን እንደሚጠብቁ ይናገራሉ\n\nየወረዳው ነዋሪዎች ከመንግሥት የውሃ መኪና የሚያገኙት ውሃ ከሦስት እስከ አምስት ቀን ውስጥ እንደሚያልቅ ለዶይቼ ቬለ ተናግረዋል። የወረዳው የውሃ ጽሕፈት ቤት ኃላፊ ሼክ መሐመድ ደቶ ዋናው እንቅፋት የናፍጣ እጥረት መሆኑንና ችግሩ ሰዎችን እያፈናቀለ መሆኑን ገልጸዋል። የክልሉ የውሃና ኢነርጂ ቢሮ ኃላፊ ለስልክ ጥሪ ምላሽ አልሰጡም። የነዋሪዎቹ መረጃ በገለልተኛ ወገን አልተረጋገጠም።\n\nምንጭ፦ DW አማርኛ (በMereja በኩል)፣ ዲሴምበር 2, 2026\n\n#ኢትዮጵያ #Ethiopia #አፋር #Afar #ውሃ\n\nበአካባቢያችሁ የውሃ ሁኔታ እንዴት ነው?",
   "voice_script": "በአፋር ያንጉዲ የውሃ መኪና ለሃያ ቀን ለምን ይጠፋል? የወረዳው ኃላፊ ምክንያቱ የናፍጣ እጥረት ነው ይላሉ።"
+ },
+ {
+  "date": "2026-12-02",
+  "id": "2026-12-02_tt_eritreansaddis_h_en",
+  "headline": "Human Rights Concern - Eritrea statement (Dec 1, via Meskerem, an Eritrean news site): says PM Abiy told parliament Nov 26 about 100,000 Eritreans in Addis Ababa and that returning them would cause turmoil in Eritrea; calls it a threat (concedes no direct ultimatum); wants collective expulsion ruled out; no government response reported. Similar paraphrase in an opinion piece (Martin Plaut site, Nov 30); no transcript or news report of the remark read; not independently verified. Abiy no-invasion line: Africa Confidential, Nov 27. Read via subagent summaries",
+  "hook": "headline",
+  "hot": true,
+  "lang": "en",
+  "slot": "6pm",
+  "status": "prepped for MG",
+  "caption": "Eritreans in Addis Ababa, Ethiopia: why a rights group is concerned\n\nHuman Rights Concern - Eritrea says PM Abiy cited 100,000 Eritreans in Addis on Nov 26 and suggested returning them would cause turmoil in Eritrea. The group calls this a threat and opposes mass expulsion. Its account is not independently verified. Abiy also said Ethiopia does not intend to invade Eritrea for sea access.\n\nSource: HRCE via Meskerem, Dec 1; Africa Confidential, Nov 27, 2026.\n\n#Ethiopia #Eritrea #AddisAbaba #HumanRights #Refugees\n\nHow should Eritreans in Ethiopia be protected?",
+  "voice_script": "One hundred thousand Eritreans live in Addis, the Prime Minister reportedly said. Now a rights group is alarmed that they could be used as pressure."
  }
 ]
