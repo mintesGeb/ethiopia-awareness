@@ -2448,5 +2448,16 @@
   "status": "prepped for MG",
   "caption": "የኢትዮጵያ ዜና ዛሬ፣ ዲሴምበር 2፦ የኤርትራ ቅድመ ሁኔታ፣ ዋግ ኽምራ ድርቅ፣ ሪፖርተር ጋዜጣ\n• አንድ ስማቸው ያልተጠቀሰ የኤርትራ ባለሥልጣን፣ ኢትዮጵያ ስለ ወደቦች የሰጠችውን መግለጫ ብትሽርና ሉዓላዊነትን ብታከብር ውይይት እንደሚቻል ተናግረዋል። ጠቅላይ ሚኒስትር ዐቢይ ቀደም ሲል ወረራ እንደማይታቀድ ገልጸው ነበር።\n• በዋግ ኽምራ ዝቋላ 74 ሺህ ሰዎች አስቸኳይ የምግብ ዕርዳታ እንዳልደረሳቸው አንድ የወረዳ ባለሙያ ተናግረዋል፤ በገለልተኛ ወገን አልተረጋገጠም።\n• የሪፖርተር ጋዜጣ እገዳ ተነስቷል፤ ጋዜጣው ጥፋቶቹ ሳይታሰቡ የተፈጠሩ የአርትዖት ስህተቶች ናቸው ብሏል።\nምንጭ፦ ቦርከና/ቢቢሲ አማርኛ፣ መረጃ/ዶይቼ ቨለ፣ ኤኤፍፒ፣ ኖቬምበር 30 - ዲሴምበር 2, 2026\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #ዜና #WagHemra\nከዋግ ኽምራ ቤተሰቦቻችሁ ምን ሰማችሁ?",
   "voice_script": "ኤርትራ ከኢትዮጵያ ጋር ለመነጋገር ምን ጠየቀች? አንድ ስማቸው ያልተጠቀሰ ባለሥልጣን፣ ሉዓላዊነቷና ወደቦቿ እንዲከበሩ ጠይቀዋል።"
+ },
+ {
+  "date": "2026-12-02",
+  "id": "2026-12-02_tt_afarwater_q_am",
+  "headline": "Afar, Yangudi district: residents tell DW Amharic government water trucks take up to 20 days to return and water runs out in 3-5 days; district water office head Sheikh Mohammed Deto blames diesel shortage and confirms people have been pushed out; regional water bureau head did not answer DW. Mereja citing DW Amharic (Dec 1), published Dec 2; not independently verified (read via subagent summary)",
+  "hook": "question",
+  "lang": "am",
+  "slot": "2pm",
+  "status": "prepped for MG",
+  "caption": "አፋር ያንጉዲ ወረዳ ኢትዮጵያ፦ ነዋሪዎች የውሃ መኪና እስከ 20 ቀን እንደሚጠብቁ ይናገራሉ\n\nየወረዳው ነዋሪዎች ከመንግሥት የውሃ መኪና የሚያገኙት ውሃ ከሦስት እስከ አምስት ቀን ውስጥ እንደሚያልቅ ለዶይቼ ቬለ ተናግረዋል። የወረዳው የውሃ ጽሕፈት ቤት ኃላፊ ሼክ መሐመድ ደቶ ዋናው እንቅፋት የናፍጣ እጥረት መሆኑንና ችግሩ ሰዎችን እያፈናቀለ መሆኑን ገልጸዋል። የክልሉ የውሃና ኢነርጂ ቢሮ ኃላፊ ለስልክ ጥሪ ምላሽ አልሰጡም። የነዋሪዎቹ መረጃ በገለልተኛ ወገን አልተረጋገጠም።\n\nምንጭ፦ DW አማርኛ (በMereja በኩል)፣ ዲሴምበር 2, 2026\n\n#ኢትዮጵያ #Ethiopia #አፋር #Afar #ውሃ\n\nበአካባቢያችሁ የውሃ ሁኔታ እንዴት ነው?",
+  "voice_script": "በአፋር ያንጉዲ የውሃ መኪና ለሃያ ቀን ለምን ይጠፋል? የወረዳው ኃላፊ ምክንያቱ የናፍጣ እጥረት ነው ይላሉ።"
  }
 ]
