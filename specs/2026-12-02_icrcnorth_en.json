@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-02_icrcnorth_en",
+ "lang": "en",
+ "kicker": "HUMANITARIAN · NORTHERN ETHIOPIA",
+ "places": ["tigray", "amhara"],
+ "place_label": "TIGRAY · AMHARA · AFAR",
+ "slides": [
+  {"title": "Keeping hospitals and taps running in the north", "body": "ICRC update, published Dec 2."},
+  {"stat": "7,200", "body": "people displaced by conflict in Fatsi, Tigray, received mattresses, blankets, hygiene items and cash support, the ICRC and Ethiopian Red Cross say."},
+  {"title": "Hospitals under strain", "body": "Facilities face large numbers of patients, scarce medical supplies and fuel shortages, says ICRC delegation head Martin Thalmann."},
+  {"stat": "25", "body": "dialysis patients at Ayder Hospital, Mekelle, now have supplies for three months of treatment, the ICRC says."},
+  {"stat": "147", "body": "Ethiopian Red Cross ambulances in northern Ethiopia, mostly in Tigray, kept running with two months of ICRC support."},
+  {"stat": "77,000", "body": "people in Lalibela, Amhara, kept their water supply after a solar inverter was replaced and fuel provided."},
+  {"title": "Protect health care and keep aid flowing.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: ICRC, Ethiopia: Providing health care, clean water and essential support, Dec 2, 2026",
+ "card": {"title": "Keeping hospitals and taps running in the north", "body": "ICRC, Dec 2, 2026"}
+}
