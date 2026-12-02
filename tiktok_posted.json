@@ -2400,5 +2400,17 @@
   "status": "prepped for MG",
   "caption": "Ethiopia constitution news: 11 regional councils back an amendment initiative, Tigray absent.\nAddis Standard reports 11 regional councils approved a constitutional amendment initiative on Dec 1, unanimously except Amhara, where a majority approved. Tigray was absent: it has had no representation for six years and no functioning council, per the report. The articles, draft text and timetable have not been published.\nSource: Addis Standard via AllAfrica, Dec 1, 2026.\n#Ethiopia #EthiopiaNews #Constitution #NationalDialogue #Tigray\nWhat should citizens be able to review first?",
   "voice_script": "Eleven Ethiopian regional councils have approved a constitutional amendment initiative, Addis Standard reports. Tigray was absent, and the draft text is not yet published."
+ },
+ {
+  "date": "2026-12-01",
+  "id": "2026-12-01_tt_today15_en",
+  "headline": "English daily recap Dec 1: AFP via Citizen Digital - Media Authority lifts The Reporter's month-long suspension, says owners/editors acknowledged violations and apologised; Mereja citing DW Amharic (Dec 1) - families leaving drought-hit Wag Hemra villages as food aid not reaching them, not independently verified; Addis Standard - 11 regional councils approve constitutional amendment initiative, Tigray absent (only overlap with noon Amharic recap). Read via subagent summaries (amendment from today's earlier logged reading)",
+  "hook": "series",
+  "lang": "en",
+  "slot": "11pm",
+  "hot": true,
+  "status": "prepped for MG",
+  "caption": "Ethiopia news today, December 1: The Reporter newspaper, Wag Hemra drought, constitution.\nAFP reports regulators lifted The Reporter's suspension, saying its owners and editors admitted violations and apologised. Residents tell DW Amharic, via Mereja, that families are leaving Wag Hemra villages as food aid fails to reach them; not independently verified. Addis Standard reports 11 regional councils approved a constitutional amendment initiative, with Tigray absent.\nSource: AFP, Mereja/DW Amharic, Addis Standard, December 2026.\n#Ethiopia #EthiopiaNews #EthiopiaToday #PressFreedom #Amhara\nWhich story should we follow next?",
+  "voice_script": "Ethiopia's suspended newspaper, The Reporter, is back. Regulators say its owners and editors admitted violations and apologised."
  }
 ]
