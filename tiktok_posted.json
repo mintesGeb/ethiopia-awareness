@@ -2534,5 +2534,16 @@
   "status": "prepped for MG",
   "caption": "የኢትዮጵያ ዜና ዛሬ፣ ዲሴምበር 3፦ ሕገ መንግሥት ማሻሻያ፣ ቃሊቲ እስር ቤት፣ የኤርትራ ወደቦች\n\n• የፌዴራል ምክር ቤቶች ማሻሻያውን አጸደቁ፤ ትግራይ አልተሳተፈችም። የመገንጠል መብት መሰረዙ በስም ባልተገለጹ ምንጮች ተዘግቧል፤ ሙሉ ጽሑፉ አልተለቀቀም።\n• ስምንት የአማራ የፖለቲካ እስረኞች ምግብ መቀበል ማቆማቸውን ቤተሰቦቻቸው ተናግረዋል፤ በገለልተኛ አልተረጋገጠም፤ ማረሚያ ቤቱ አስተያየት አልሰጠም።\n• ኤርትራ ወደቦቿ የሕዝቧ ብቻ መሆናቸውን ገለጸች። ዐቢይ ቀደም ሲል ኤርትራን አስጠንቅቀው፣ የባሕር በር እንጂ ግጭት እንደማይፈልጉ ተናግረዋል።\n\nምንጭ፦ Addis Standard, The Reporter, Mereja (ዲሴ. 3, 2026)\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #ዜና #Tigray\n\nስለ ሕገ መንግሥት ማሻሻያው ምን ጥያቄ አላችሁ?",
   "voice_script": "የኢትዮጵያ ሕገ መንግሥት ማሻሻያ ዛሬ ጸደቀ፤ ትግራይ አልተሳተፈችም። የመገንጠል መብት መሰረዙን ሪፖርተር ምንጮችን ጠቅሶ ዘግቧል።"
+ },
+ {
+  "date": "2026-12-03",
+  "id": "2026-12-03_tt_tigraysafetynet_h_am",
+  "headline": "Amharic: FEWS NET El Nino/conflict special report (Dec 2): PSNP transfers largely paused since Jan 2026, all Tigray transfers suspended; driest kiremt on record in many areas; maize up to 124% above 5-yr avg; IPC 4 likely from Feb 2027 in worst drought-hit Tigray/Amhara and north Afar. New angle (safety net) vs Nov 13 FEWS NET video. Read via subagent",
+  "hook": "headline",
+  "lang": "am",
+  "slot": "2pm",
+  "status": "prepped for MG",
+  "caption": "ትግራይ ኢትዮጵያ፦ የሴፍቲኔት ድጋፍ ሙሉ በሙሉ መቋረጡ\n\nየረሃብ ማስጠንቀቂያ ተቋሙ FEWS NET እንዳለው የሴፍቲኔት ድጋፍ ከጃንዋሪ 2026 ወዲህ በአብዛኛው ቆሟል፤ በትግራይ ደግሞ ሙሉ በሙሉ ተቋርጧል። በብዙ አካባቢዎች ክረምቱ በመዝገብ ከታዩት ሁሉ ደረቁ ነበር። ተቋሙ ከፌብሩዋሪ 2027 ጀምሮ በትግራይና በአማራ ድርቅ ክፉኛ በጎዳቸው አካባቢዎች፣ እንዲሁም በሰሜን አፋር አስቸኳይ የምግብ እጥረት ሊከሰት እንደሚችል ይተነብያል። ይህ ትንበያ ነው።\n\nምንጭ፦ FEWS NET ልዩ ሪፖርት፣ ዲሴምበር 2, 2026\n\n#ኢትዮጵያ #Ethiopia #ትግራይ #Tigray #FoodSecurity\n\nበአካባቢያችሁ የምግብ ዋጋ እንዴት ነው?",
+  "voice_script": "በትግራይ የሴፍቲኔት ድጋፍ ሙሉ በሙሉ ቆሟል። ከፌብሩዋሪ ጀምሮ ደግሞ አስቸኳይ የምግብ እጥረት ሊከሰት እንደሚችል ተተንብዮአል።"
  }
 ]
