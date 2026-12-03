@@ -2512,5 +2512,16 @@
   "status": "prepped for MG",
   "caption": "የትግራይ መምህራን ደመወዝ፣ ኢትዮጵያ፦ ወደ 30,000 የሚሆኑ መምህራን ውዝፍ ደመወዝ እየጠበቁ ነው።\n\nየኢትዮጵያ መምህራን ማኅበር እንደሚለው፣ መምህራኑ የጥቅምት ደመወዝ ቢደርሳቸውም ከዓመት በላይ ውዝፍ ገና አልተከፈላቸውም። ማኅበሩ ችግሩ በ2020 ከተጀመረው ግጭት የመነጨ መሆኑን ገልጿል። ፕሬዚዳንቱ ዮሐንስ በንቲ ሁኔታው ተቀባይነት የለውም ብለዋል፤ ደመወዝ በመልቀቁም የፌዴራል መንግሥትን አመስግነዋል። መረጃው በገለልተኛ ወገን አልተረጋገጠም።\n\nምንጭ፦ Education International፣ ኖቬምበር 30, 2026\n\n#ኢትዮጵያ #Ethiopia #ትግራይ #Tigray #መምህራን\n\nየደመወዝ መዘግየት እናንተንስ ነክቷል?",
   "voice_script": "ትግራይ ውስጥ ሰላሳ ሺህ ያህል መምህራን አሁንም ደመወዛቸውን እየጠበቁ ነው። የጥቅምት ደርሷቸዋል፤ ከዓመት በላይ ውዝፍ ግን አልተከፈላቸውም።"
+ },
+ {
+  "date": "2026-12-03",
+  "id": "2026-12-03_tt_tigrayreturn_q_en",
+  "headline": "Tigray displaced (DW Amharic, Nov 30, via Mereja, Dec 1): people uprooted from western/northwestern Tigray say no one has discussed return with them; caretaker administration official Assefa Abraha says returns a main priority next phase; man in Shire says newly displaced from near Eritrean border get no support; not independently verified; DW original not read (read via subagent summary)",
+  "hook": "question",
+  "lang": "en",
+  "slot": "10am",
+  "status": "prepped for MG",
+  "caption": "Tigray displaced people, Ethiopia: six years from home, when can they return?\n\nPeople uprooted from western and northwestern Tigray told DW Amharic that no one has discussed return with them. The interim administration says returning them is a main priority for its next phase. One man in Shire says people newly displaced near the Eritrean border get no support. These accounts are not independently verified.\n\nSource: DW Amharic via Mereja, December 1, 2026.\n\n#Ethiopia #Tigray #Mekelle #Shire #Displacement\n\nWhat would help families go home safely?",
+  "voice_script": "Six years displaced in Tigray. People say nobody has talked to them about going home, though officials call returns a priority."
  }
 ]

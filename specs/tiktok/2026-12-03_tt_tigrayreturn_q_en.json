@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-03_tt_tigrayreturn_q_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "question",
+ "hot": false,
+ "kicker": "DISPLACEMENT · TIGRAY",
+ "places": ["mekelle", "shire"],
+ "slides": [
+  {"title": "Six years displaced in Tigray. Home when?"},
+  {"text": "A man in a **Mekelle camp**, uprooted from **Western Tigray six years ago**, says his **biggest hope** is going home, DW Amharic reports."},
+  {"text": "Displaced people say **no one has discussed return** with them. The interim administration says it is a **main priority**."},
+  {"text": "A man in **Shire** says people newly displaced near the **Eritrean border** get **no support at all**. Not independently verified."},
+  {"text": "**Safe returns need dialogue and aid.** What would help families go home safely?"}
+ ],
+ "source": "Source: DW Amharic via Mereja, Dec 1, 2026"
+}
