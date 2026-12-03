@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-03_elninoconflict_en",
+ "lang": "en",
+ "kicker": "FOOD SECURITY · NORTHERN ETHIOPIA",
+ "places": ["tigray", "amhara"],
+ "slides": [
+  {"title": "Drought plus conflict: worse hunger ahead", "body": "New FEWS NET report, published Dec 2."},
+  {"title": "Driest on record", "body": "El Niño brought below-average rain to northern, western and central Ethiopia, the driest on record in many areas, FEWS NET says."},
+  {"stat": "85-130%", "body": "above the five-year average: maize prices in September, according to FEWS NET."},
+  {"title": "Safety net paused", "body": "Productive Safety Net Program transfers have been largely paused since January 2026, with all transfers in Tigray suspended, FEWS NET reports."},
+  {"stat": "1.9 million+", "body": "people internally displaced across Ethiopia as of August 31, the report notes."},
+  {"title": "Emergency level from February", "body": "FEWS NET expects Emergency (IPC Phase 4) hunger to emerge in February 2027 in the worst drought-hit parts of Tigray and Amhara."},
+  {"title": "Keep aid and safety nets reaching families.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: FEWS NET, El Niño and conflict special report, Dec 2, 2026",
+ "card": {"title": "Drought plus conflict: worse hunger ahead", "body": "FEWS NET, Dec 2, 2026"}
+}
