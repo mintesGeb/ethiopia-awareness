@@ -2545,5 +2545,17 @@
   "status": "prepped for MG",
   "caption": "ትግራይ ኢትዮጵያ፦ የሴፍቲኔት ድጋፍ ሙሉ በሙሉ መቋረጡ\n\nየረሃብ ማስጠንቀቂያ ተቋሙ FEWS NET እንዳለው የሴፍቲኔት ድጋፍ ከጃንዋሪ 2026 ወዲህ በአብዛኛው ቆሟል፤ በትግራይ ደግሞ ሙሉ በሙሉ ተቋርጧል። በብዙ አካባቢዎች ክረምቱ በመዝገብ ከታዩት ሁሉ ደረቁ ነበር። ተቋሙ ከፌብሩዋሪ 2027 ጀምሮ በትግራይና በአማራ ድርቅ ክፉኛ በጎዳቸው አካባቢዎች፣ እንዲሁም በሰሜን አፋር አስቸኳይ የምግብ እጥረት ሊከሰት እንደሚችል ይተነብያል። ይህ ትንበያ ነው።\n\nምንጭ፦ FEWS NET ልዩ ሪፖርት፣ ዲሴምበር 2, 2026\n\n#ኢትዮጵያ #Ethiopia #ትግራይ #Tigray #FoodSecurity\n\nበአካባቢያችሁ የምግብ ዋጋ እንዴት ነው?",
   "voice_script": "በትግራይ የሴፍቲኔት ድጋፍ ሙሉ በሙሉ ቆሟል። ከፌብሩዋሪ ጀምሮ ደግሞ አስቸኳይ የምግብ እጥረት ሊከሰት እንደሚችል ተተንብዮአል።"
+ },
+ {
+  "date": "2026-12-03",
+  "id": "2026-12-03_tt_abiypresident_q_en",
+  "headline": "Federal houses approve constitutional amendment (Thu Dec 3): Al Jazeera/Reuters - presidential system, Abiy to be sworn in April 9, 2027 for six-year term, one re-election; Addis Standard via AllAfrica - Tigray did not take part, only functioning regional councils counted, full text not public; The Reporter - secession right reportedly removed per unnamed sources, not independently verified. New official development after Dec 1 regional-councils video; was one line in today's noon Amharic recap (read via subagent)",
+  "hook": "question",
+  "lang": "en",
+  "slot": "6pm",
+  "hot": true,
+  "status": "prepped for MG",
+  "caption": "Ethiopia constitution change: when does PM Abiy Ahmed become president?\n\nAl Jazeera and Reuters report he is to be sworn in on April 9, 2027, for a six-year term. Federal lawmakers approved the changes on Thursday. Tigray did not take part, Addis Standard reports. The full text is not public. The Reporter, citing unnamed sources, says the right to secede was removed (not independently verified).\n\nSource: Al Jazeera, Addis Standard, The Reporter, December 3, 2026.\n\n#Ethiopia #AbiyAhmed #EthiopiaNews #Constitution #Tigray\n\nWhat do you want to know before these changes take effect?",
+  "voice_script": "Ethiopia's prime minister is set to become president. When? Al Jazeera reports April ninth, twenty twenty-seven, for a six-year term."
  }
 ]
