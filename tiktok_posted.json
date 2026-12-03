@@ -2501,5 +2501,16 @@
   "stats_2026-12-02_2334": {
    "views": 109
   }
+ },
+ {
+  "date": "2026-12-03",
+  "id": "2026-12-03_tt_tigrayteachers_n_am",
+  "headline": "Amharic: Ethiopian Teachers Association says about 30,000 Tigray teachers got October 2026 pay but are still owed over a year of salaries; links arrears to conflict that began 2020; president Yohannes Benti calls it unacceptable and thanks federal government for releasing salaries (Education International, Nov 30; not independently verified; read via subagent summary)",
+  "hook": "headline",
+  "lang": "am",
+  "slot": "6am",
+  "status": "prepped for MG",
+  "caption": "የትግራይ መምህራን ደመወዝ፣ ኢትዮጵያ፦ ወደ 30,000 የሚሆኑ መምህራን ውዝፍ ደመወዝ እየጠበቁ ነው።\n\nየኢትዮጵያ መምህራን ማኅበር እንደሚለው፣ መምህራኑ የጥቅምት ደመወዝ ቢደርሳቸውም ከዓመት በላይ ውዝፍ ገና አልተከፈላቸውም። ማኅበሩ ችግሩ በ2020 ከተጀመረው ግጭት የመነጨ መሆኑን ገልጿል። ፕሬዚዳንቱ ዮሐንስ በንቲ ሁኔታው ተቀባይነት የለውም ብለዋል፤ ደመወዝ በመልቀቁም የፌዴራል መንግሥትን አመስግነዋል። መረጃው በገለልተኛ ወገን አልተረጋገጠም።\n\nምንጭ፦ Education International፣ ኖቬምበር 30, 2026\n\n#ኢትዮጵያ #Ethiopia #ትግራይ #Tigray #መምህራን\n\nየደመወዝ መዘግየት እናንተንስ ነክቷል?",
+  "voice_script": "ትግራይ ውስጥ ሰላሳ ሺህ ያህል መምህራን አሁንም ደመወዛቸውን እየጠበቁ ነው። የጥቅምት ደርሷቸዋል፤ ከዓመት በላይ ውዝፍ ግን አልተከፈላቸውም።"
  }
 ]
