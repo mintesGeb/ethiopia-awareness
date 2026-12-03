@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-03_sudanborderwarning_en",
+ "lang": "en",
+ "kicker": "OVERNIGHT · ETHIOPIA-SUDAN BORDER",
+ "places": ["gondar"],
+ "place_label": "GONDAR · AMHARA-SUDAN BORDER",
+ "slides": [
+  {"title": "Sudan's army warns of attack from Ethiopia", "body": "An unverified claim, made Dec 2."},
+  {"title": "What a Sudanese commander said", "body": "Brig. Abdelrahman al-Tayeb, border guard commander, told Gedaref businesspeople that forces are massing in Abdurafi and Gondar, Amhara, to attack Gedaref state (EFE)."},
+  {"title": "Training camps on the border", "body": "He said the army is opening camps to train fighters in Gallabat East and Al Fashaga, gave no further details, and said troops are ready for any attack."},
+  {"stat": "180", "body": "drones launched into Sudan from Ethiopian territory this year, Sudan alleges. Ethiopia flatly denies backing the RSF or launching drones (EFE)."},
+  {"stat": "43,177", "body": "Ethiopian refugees and asylum-seekers live in Gedaref state, near this border, according to UNHCR data as of Oct 31 (via Addis Standard)."},
+  {"title": "Protect civilians on both sides of the border.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: EFE via Infobae, Dec 2, 2026 · UNHCR data via Addis Standard, Nov 12, 2026",
+ "card": {"title": "Sudan's army warns of attack from Ethiopia", "body": "EFE via Infobae, Dec 2, 2026"}
+}
