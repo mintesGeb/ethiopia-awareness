@@ -252,3 +252,11 @@ and deep engagement; our viewers leave in the first 1-3 seconds.
 - English: MG adds it with TikTok text-to-speech. Amharic: MG records it himself with TikTok's Voiceover tool
   (AI Amharic voices sound unnatural), so write natural, easy-to-read spoken Amharic, no hard abbreviations,
   numbers written the way they are said.
+
+### Snapshot Dec 2, 2026 (11:34 PM)
+- Breakouts (now pinned): constitution change "11 Ethiopian regions back constitution change. Tigray absent."
+  3,991 (Dec 1, English); Amharic "Gemhalo: Eritrean soldiers allegedly involved" claim 2,068 (Dec 2 6 AM);
+  Amharic Amhara mobile health teams hit by funding gap 1,541 (Nov 13).
+- Same day, lower: Amharic recap Dec 2 325; Eritreans-in-Addis 141; English 11 PM recap 109 (just posted).
+- Pattern: big national/political stakes in a sharp one-line fact ("X regions back Y. Z absent.") and Amharic
+  hot claims break out; recaps hold steady but rarely break out.
