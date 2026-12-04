@@ -2605,5 +2605,17 @@
   "status": "prepped for MG",
   "caption": "የኢትዮጵያ ዜና ዛሬ፣ ዲሴምበር 4፦ የመሬት ባለቤትነት ማሻሻያ፣ ቃሊቲ እስር ቤት፣ የላሊበላ ውኃ\n\n• የጸደቀው የሕገ መንግሥት ማሻሻያ መሬት በግል እንዲያዝ ይፈቅዳል፤ ማሻሻያው በነጋሪት ጋዜጣ ሲታተም ተፈጻሚ ይሆናል ተብሏል።\n• በቃሊቲ ስምንት እስረኞች የርሃብ አድማ መጀመራቸውን ጠበቃቸው ተናግረዋል፤ በገለልተኛ አልተረጋገጠም።\n• ቀይ መስቀል (ICRC) የላሊበላ የውኃ አቅርቦት እንዲመለስ መደገፉን ገለጸ።\n\nምንጭ፦ Addis Standard, The Reporter, ICRC (ዲሴ. 3–4, 2026)\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #ዜና #Lalibela\n\nስለ መሬት ማሻሻያው ምን ጥያቄ አላችሁ?",
   "voice_script": "በኢትዮጵያ መሬት የመንግሥት ብቻ መሆኑ ሊያበቃ ነው። የጸደቀው ማሻሻያ መሬት በግል እንዲያዝ ይፈቅዳል ሲል አዲስ ስታንዳርድ ዘግቧል።"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "2026-12-04_tt_rayafamine_h_am",
+  "headline": "Amharic: Raya Azebo drought - deputy administrator says nearly 44,000 ha had no harvest; Southern Zone administrator says drought has passed into famine; residents/officials say no significant aid; no formal famine classification (BBC Amharic Dec 1 via Mereja, Dec 3; not independently verified). Official's claim that Tigray forces took food left out (armed-group topic, unverified).",
+  "hook": "headline",
+  "hot": true,
+  "lang": "am",
+  "slot": "2pm",
+  "status": "prepped for MG",
+  "caption": "ራያ አዘቦ ድርቅ፣ ደቡብ ትግራይ፣ ኢትዮጵያ፦ ወደ 44 ሺህ ሄክታር ምርት አልባ\nዝናብ ባለመምጣቱ ማሳው ምርት እንዳልሰጠ የወረዳው ምክትል አስተዳዳሪ ለቢቢሲ አማርኛ ተናግረዋል። የደቡባዊ ዞን አስተዳዳሪ ድርቁ ወደ ረሃብ ተሸጋግሯል ብለዋል። በኢሮብና በሌሎች የትግራይ አካባቢዎችም ማሳዎች ባዶ መቅረታቸው ተዘግቧል። ነዋሪዎችና ባለሥልጣናት ጉልህ ዕርዳታ አልደረሰም ይላሉ። ይፋዊ የረሃብ ምደባ አልተገኘም፤ መረጃው በገለልተኛ ወገን አልተረጋገጠም።\nምንጭ፦ BBC Amharic (ዲሴምበር 1) በMereja፣ ዲሴምበር 3, 2026\n#ኢትዮጵያ #Ethiopia #ትግራይ #ድርቅ #RayaAzebo\nከራያ ወይም ከኢሮብ ቤተሰብ ምን ሰማችሁ?",
+  "voice_script": "ራያ አዘቦ ውስጥ ወደ አርባ አራት ሺህ ሄክታር መሬት ምርት አልሰጠም። የዞኑ አስተዳዳሪ ድርቁ ወደ ረሃብ ተሸጋግሯል ብለዋል።"
  }
 ]
