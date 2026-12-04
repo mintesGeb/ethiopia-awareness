@@ -2617,5 +2617,17 @@
   "status": "prepped for MG",
   "caption": "ራያ አዘቦ ድርቅ፣ ደቡብ ትግራይ፣ ኢትዮጵያ፦ ወደ 44 ሺህ ሄክታር ምርት አልባ\nዝናብ ባለመምጣቱ ማሳው ምርት እንዳልሰጠ የወረዳው ምክትል አስተዳዳሪ ለቢቢሲ አማርኛ ተናግረዋል። የደቡባዊ ዞን አስተዳዳሪ ድርቁ ወደ ረሃብ ተሸጋግሯል ብለዋል። በኢሮብና በሌሎች የትግራይ አካባቢዎችም ማሳዎች ባዶ መቅረታቸው ተዘግቧል። ነዋሪዎችና ባለሥልጣናት ጉልህ ዕርዳታ አልደረሰም ይላሉ። ይፋዊ የረሃብ ምደባ አልተገኘም፤ መረጃው በገለልተኛ ወገን አልተረጋገጠም።\nምንጭ፦ BBC Amharic (ዲሴምበር 1) በMereja፣ ዲሴምበር 3, 2026\n#ኢትዮጵያ #Ethiopia #ትግራይ #ድርቅ #RayaAzebo\nከራያ ወይም ከኢሮብ ቤተሰብ ምን ሰማችሁ?",
   "voice_script": "ራያ አዘቦ ውስጥ ወደ አርባ አራት ሺህ ሄክታር መሬት ምርት አልሰጠም። የዞኑ አስተዳዳሪ ድርቁ ወደ ረሃብ ተሸጋግሯል ብለዋል።"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "2026-12-04_tt_secession_q_en",
+  "headline": "Abiy defends removal of Article 39 secession right (Dec 4, 'harms no one'; says no African constitution has it); EPRP and Enat joint statement objects (limited debate, Tigray excluded); EZEMA calls it a big victory but some proposals rejected. DNE Africa citing BBC Amharic, Fana, Dec 4 (read via subagent). New development after Dec 3 6pm amendment video (Abiy's defence and party reactions).",
+  "hook": "question",
+  "hot": true,
+  "lang": "en",
+  "slot": "6pm",
+  "status": "prepped for MG",
+  "caption": "Ethiopia constitution change: why was the right to secession removed?\nPM Abiy Ahmed defended the change on Friday, saying dropping it \"harms no one\" given equal opportunity for all. The EPRP and Enat parties object, citing limited debate and Tigray's exclusion. EZEMA calls it a big victory, though some of its proposals were rejected.\nSource: DNE Africa (citing BBC Amharic, Fana), December 4, 2026.\n#Ethiopia #Constitution #AbiyAhmed #Tigray #EthiopiaNews\nWhat questions do you have about the changes?",
+  "voice_script": "Why did Ethiopia drop the right to secede? Prime Minister Abiy says it harms no one. Two opposition parties object."
  }
 ]
