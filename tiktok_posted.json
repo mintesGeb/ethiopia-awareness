@@ -2557,5 +2557,17 @@
   "status": "prepped for MG",
   "caption": "Ethiopia constitution change: when does PM Abiy Ahmed become president?\n\nAl Jazeera and Reuters report he is to be sworn in on April 9, 2027, for a six-year term. Federal lawmakers approved the changes on Thursday. Tigray did not take part, Addis Standard reports. The full text is not public. The Reporter, citing unnamed sources, says the right to secede was removed (not independently verified).\n\nSource: Al Jazeera, Addis Standard, The Reporter, December 3, 2026.\n\n#Ethiopia #AbiyAhmed #EthiopiaNews #Constitution #Tigray\n\nWhat do you want to know before these changes take effect?",
   "voice_script": "Ethiopia's prime minister is set to become president. When? Al Jazeera reports April ninth, twenty twenty-seven, for a six-year term."
+ },
+ {
+  "date": "2026-12-03",
+  "id": "2026-12-03_tt_today15_en",
+  "headline": "English daily recap Dec 3: Al Jazeera/Reuters - Abiy to be sworn in as president April 9, 2027 (Addis Standard: Tigray did not take part) (only overlap with noon Amharic recap); BBC Amharic via Mereja, Dec 3 - Tigray officials and residents warn of famine in drought areas, no formal classification found, not independently verified; Ethiopian Teachers Association (Addis Standard, Dec 3; Education International) - about 30,000 Tigray teachers still owed over a year of salaries. Read via subagent summaries; teachers line from today's earlier logged reading",
+  "hook": "series",
+  "lang": "en",
+  "slot": "11pm",
+  "hot": true,
+  "status": "prepped for MG",
+  "caption": "Ethiopia news today, December 3: new presidency, Tigray famine warning, teachers' pay\n\nAl Jazeera and Reuters report PM Abiy is to become president on April 9, 2027. Addis Standard says Tigray did not take part in the constitutional approval. Tigray officials and residents warn of famine (BBC Amharic via Mereja; no formal classification found). A union says about 30,000 Tigray teachers are still owed salaries.\n\nSources: Al Jazeera, Mereja, Addis Standard, December 3, 2026.\n\n#Ethiopia #EthiopiaNews #EthiopiaToday #Tigray #AbiyAhmed\n\nWhat would you ask about the new system?",
+  "voice_script": "Ethiopia just rewrote who holds power. Prime Minister Abiy is set to become president on April ninth, 2027."
  }
 ]
