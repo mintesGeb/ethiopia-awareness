@@ -2581,5 +2581,17 @@
   "status": "prepped for MG",
   "caption": "ዋሽንግተን ሰልፍ፦ አርሲና ወለጋ፣ ኢትዮጵያውያን ጥቁር ለብሰው ለምን ወጡ?\n\nበአርሲና ወለጋ ሕይወታቸው አልፏል ለተባሉ ኦርቶዶክስ ክርስቲያኖች ፍትሕ ለመጠየቅ ሰልፍ መካሄዱን ዶይቼ ቬለ ዘግቧል። ሰልፎቹ በአሜሪካ ከተሞች፣ በኮሎኝ፣ በስቶክሆልምና በኖርዌይ ተካሂደዋል። ጥቁር መልበሳቸውንና ገለልተኛ ምርመራ መጠየቃቸውን አክቲቪስት ነአምን ዘለቀ ጽፈዋል። መንግሥት እስከ ረቡዕ አስተያየት አልሰጠም። መረጃው በገለልተኛ ወገን አልተረጋገጠም።\n\nምንጭ፦ Mereja (DW Amharicን ጠቅሶ)፣ ዲሴምበር 3, 2026።\n\n#ኢትዮጵያ #Ethiopia #አርሲ #ወለጋ #Washington\n\nሲቪሎችን ለመጠበቅ ምን መደረግ አለበት?",
   "voice_script": "ኢትዮጵያውያን በዋሽንግተን ጥቁር ለብሰው የወጡት ለምንድነው? በአርሲና በወለጋ ሕይወታቸው አልፏል ለተባሉ ኦርቶዶክስ ክርስቲያኖች ፍትሕ ለመጠየቅ ነው።"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "2026-12-04_tt_lalibelawater_q_en",
+  "headline": "Lalibela water: ICRC release (Dec 3, via APO Group) says a replacement solar inverter and fuel assistance supported restoration of the town's water supply, helping maintain services for about 77,000 people (Oct-Nov work); generator spare parts to Lalibela General Hospital; conflict-affected communities in northern Ethiopia still face significant challenges. First single-story TikTok on Lalibela water (was in Dec 2 Facebook ICRC reel). Read via subagent summary",
+  "hook": "question",
+  "lang": "en",
+  "slot": "10am",
+  "hot": false,
+  "status": "prepped for MG",
+  "caption": "Lalibela water Ethiopia: what helped restore supply in this Amhara town?\n\nThe Red Cross (ICRC) says a replacement solar inverter and fuel assistance supported the restoration, helping maintain services for about 77,000 people. It also gave Lalibela General Hospital generator spare parts for power outages. The ICRC says conflict-affected communities across northern Ethiopia still face significant humanitarian challenges.\n\nSource: ICRC release via APO Group, December 3, 2026.\n\n#Ethiopia #Lalibela #Amhara #Water #Humanitarian\n\nHow is the water supply where your family lives?",
+  "voice_script": "What helped restore Lalibela's water? A replacement solar inverter and fuel, helping keep water services for about seventy-seven thousand people, the Red Cross says."
  }
 ]

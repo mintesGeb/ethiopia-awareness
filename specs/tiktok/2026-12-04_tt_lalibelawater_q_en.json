@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-04_tt_lalibelawater_q_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "question",
+ "hot": false,
+ "kicker": "WATER · LALIBELA",
+ "places": ["amhara"],
+ "place_label": "LALIBELA, AMHARA",
+ "slides": [
+  {"title": "What helped restore Lalibela's water?"},
+  {"text": "A **solar inverter and fuel** helped restore **Lalibela's water**, serving about **77,000 people**, the **Red Cross (ICRC)** says."},
+  {"text": "The ICRC says **Lalibela General Hospital** also got **generator spare parts** to support power during **outages**."},
+  {"text": "Across **northern Ethiopia**, the ICRC says communities affected by conflict still face **significant humanitarian challenges**."},
+  {"text": "**Water and hospitals need steady aid access.** How is the water supply where your family lives?"}
+ ],
+ "source": "Source: ICRC release via APO Group, Dec 3, 2026"
+}
