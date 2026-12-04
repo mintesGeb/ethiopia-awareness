@@ -2569,5 +2569,17 @@
   "status": "prepped for MG",
   "caption": "Ethiopia news today, December 3: new presidency, Tigray famine warning, teachers' pay\n\nAl Jazeera and Reuters report PM Abiy is to become president on April 9, 2027. Addis Standard says Tigray did not take part in the constitutional approval. Tigray officials and residents warn of famine (BBC Amharic via Mereja; no formal classification found). A union says about 30,000 Tigray teachers are still owed salaries.\n\nSources: Al Jazeera, Mereja, Addis Standard, December 3, 2026.\n\n#Ethiopia #EthiopiaNews #EthiopiaToday #Tigray #AbiyAhmed\n\nWhat would you ask about the new system?",
   "voice_script": "Ethiopia just rewrote who holds power. Prime Minister Abiy is set to become president on April ninth, 2027."
+ },
+ {
+  "date": "2026-12-04",
+  "id": "2026-12-04_tt_arsirallies_q_am",
+  "headline": "Amharic: Ethiopians rallied Wed Dec 2 in US cities, Cologne, Stockholm and Norway seeking justice for Orthodox Christians reported to have lost their lives in Arsi and Wollega (Mereja, Dec 3, citing DW Amharic; black clothing and call for independent investigation per activist Neamin Zeleke on X); no government comment by Wednesday; not independently verified (read via subagent summary)",
+  "hook": "question",
+  "lang": "am",
+  "slot": "6am",
+  "hot": true,
+  "status": "prepped for MG",
+  "caption": "ዋሽንግተን ሰልፍ፦ አርሲና ወለጋ፣ ኢትዮጵያውያን ጥቁር ለብሰው ለምን ወጡ?\n\nበአርሲና ወለጋ ሕይወታቸው አልፏል ለተባሉ ኦርቶዶክስ ክርስቲያኖች ፍትሕ ለመጠየቅ ሰልፍ መካሄዱን ዶይቼ ቬለ ዘግቧል። ሰልፎቹ በአሜሪካ ከተሞች፣ በኮሎኝ፣ በስቶክሆልምና በኖርዌይ ተካሂደዋል። ጥቁር መልበሳቸውንና ገለልተኛ ምርመራ መጠየቃቸውን አክቲቪስት ነአምን ዘለቀ ጽፈዋል። መንግሥት እስከ ረቡዕ አስተያየት አልሰጠም። መረጃው በገለልተኛ ወገን አልተረጋገጠም።\n\nምንጭ፦ Mereja (DW Amharicን ጠቅሶ)፣ ዲሴምበር 3, 2026።\n\n#ኢትዮጵያ #Ethiopia #አርሲ #ወለጋ #Washington\n\nሲቪሎችን ለመጠበቅ ምን መደረግ አለበት?",
+  "voice_script": "ኢትዮጵያውያን በዋሽንግተን ጥቁር ለብሰው ወጥተዋል። ምክንያቱም በአርሲና በወለጋ ሕይወታቸው አልፏል ለተባሉ ኦርቶዶክስ ክርስቲያኖች ፍትሕ ለመጠየቅ ነው።"
  }
 ]
