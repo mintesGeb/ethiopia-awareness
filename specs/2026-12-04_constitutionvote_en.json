@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-04_constitutionvote_en",
+ "lang": "en",
+ "kicker": "OVERNIGHT · CONSTITUTION · NATIONWIDE",
+ "places": ["addis_ababa"],
+ "place_label": "PARLIAMENT · ADDIS ABABA",
+ "slides": [
+  {"title": "Ethiopia's lawmakers rewrite the top job", "body": "Constitutional changes approved Dec 3, 2026."},
+  {"title": "Prime minister to become president", "body": "Abiy Ahmed is due to be sworn in as president on April 9, 2027, Reuters reported. The president gains executive powers and is elected by parliament."},
+  {"stat": "6 years", "body": "per presidential term, limited to two terms, so Abiy could serve up to 12 years, AP reported. Prime ministers had no term limit."},
+  {"stat": "1 → 5", "body": "official working languages under the changes, which also partly loosen land-ownership rules (AP, Reuters)."},
+  {"title": "Tigray took no part", "body": "11 of 12 regional councils endorsed the changes; Tigray has no functioning council (KT Press). Critics cite the June vote held amid a crackdown on dissent (AP)."},
+  {"title": "Open, inclusive and peaceful dialogue for all Ethiopians.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Reuters & AP, Dec 3, 2026 · KT Press, Dec 3, 2026",
+ "card": {"title": "Ethiopia's lawmakers rewrite the top job", "body": "Reuters & AP, Dec 3, 2026"}
+}
