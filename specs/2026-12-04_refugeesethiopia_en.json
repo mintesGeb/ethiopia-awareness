@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-04_refugeesethiopia_en",
+ "lang": "en",
+ "kicker": "REFUGEES · GAMBELA & SOMALI REGION",
+ "places": ["gambela", "somali"],
+ "slides": [
+  {"title": "Over a million refugees live in Ethiopia", "body": "Latest Government of Ethiopia and UNHCR figures, as of Oct 31."},
+  {"stat": "1,022,755", "body": "refugees and asylum-seekers in Ethiopia as of October 31, 2026, per Government and UNHCR data."},
+  {"stat": "468,777", "body": "of them are from South Sudan (45.8%). Another 368,165 are from Somalia, the same data shows."},
+  {"stat": "438,572", "body": "refugees and asylum-seekers are hosted in Gambela region alone, about 43% of the national total."},
+  {"stat": "34,500", "body": "people were temporarily displaced in Gambela town in mid-October, local authorities estimated; aid work was briefly suspended (CAJ News, citing UNHCR)."},
+  {"title": "Some are heading home", "body": "UNHCR says spontaneous returns from Ethiopia to South Sudan increased in October amid localised security improvements (CAJ News)."},
+  {"title": "Protect refugees and the communities hosting them.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Govt of Ethiopia & UNHCR data, Oct 31, 2026; CAJ News, Dec 3, 2026",
+ "card": {"title": "Over a million refugees live in Ethiopia", "body": "Govt of Ethiopia & UNHCR, Oct 31, 2026"}
+}
