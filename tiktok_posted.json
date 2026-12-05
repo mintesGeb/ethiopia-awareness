@@ -2629,5 +2629,16 @@
   "status": "prepped for MG",
   "caption": "Ethiopia constitution change: why was the right to secession removed?\nPM Abiy Ahmed defended the change on Friday, saying dropping it \"harms no one\" given equal opportunity for all. The EPRP and Enat parties object, citing limited debate and Tigray's exclusion. EZEMA calls it a big victory, though some of its proposals were rejected.\nSource: DNE Africa (citing BBC Amharic, Fana), December 4, 2026.\n#Ethiopia #Constitution #AbiyAhmed #Tigray #EthiopiaNews\nWhat questions do you have about the changes?",
   "voice_script": "Why did Ethiopia drop the right to secede? Prime Minister Abiy says it harms no one. Two opposition parties object."
+ },
+ {
+  "date": "2026-12-04",
+  "id": "2026-12-04_tt_today15_en",
+  "headline": "English daily recap Dec 4: Abiy defends removal of secession right, EPRP and Enat object (DNE Africa citing BBC Amharic); eight Kality prisoners on hunger strike, lawyer says, not independently verified (Addis Standard via allAfrica; only overlap with noon Amharic recap); Ethiopia says it hosts 1.1M+ refugees and asylum-seekers, told Dec 1 UNHCR pledging conference (MFA blog, Dec 4). Read via subagent summaries",
+  "hook": "series",
+  "lang": "en",
+  "slot": "11pm",
+  "status": "prepped for MG",
+  "caption": "Ethiopia news today, December 4: secession right debate, Kality prison hunger strike, refugees.\n\nPM Abiy says removing the right to secede harms no one; opposition parties EPRP and Enat object. A lawyer says eight Kality prisoners are on hunger strike (not independently verified). Ethiopia's Foreign Ministry says the country hosts over 1.1 million refugees and asylum-seekers.\n\nSources: DNE Africa (citing BBC Amharic), Addis Standard, Ethiopia MFA, December 4, 2026.\n\n#Ethiopia #EthiopiaNews #EthiopiaToday #AddisAbaba #Refugees\n\nWhat would you ask about these changes?",
+  "voice_script": "Abiy defends ending Ethiopia's right to secede. He says it harms no one, but two opposition parties object."
  }
 ]
