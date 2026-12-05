@@ -2640,5 +2640,17 @@
   "status": "prepped for MG",
   "caption": "Ethiopia news today, December 4: secession right debate, Kality prison hunger strike, refugees.\n\nPM Abiy says removing the right to secede harms no one; opposition parties EPRP and Enat object. A lawyer says eight Kality prisoners are on hunger strike (not independently verified). Ethiopia's Foreign Ministry says the country hosts over 1.1 million refugees and asylum-seekers.\n\nSources: DNE Africa (citing BBC Amharic), Addis Standard, Ethiopia MFA, December 4, 2026.\n\n#Ethiopia #EthiopiaNews #EthiopiaToday #AddisAbaba #Refugees\n\nWhat would you ask about these changes?",
   "voice_script": "Abiy defends ending Ethiopia's right to secede. He says it harms no one, but two opposition parties object."
+ },
+ {
+  "date": "2026-12-05",
+  "id": "2026-12-05_tt_auamendment_h_am",
+  "headline": "Amharic: AU Commission chair welcomes Ethiopia's constitutional amendments ratified Dec 3 as a step forward and stresses sustained, inclusive dialogue (Fana, state-affiliated, Dec 5; AU's own statement not found, not independently verified); EPRP and Enat joint statement objects, says Tigray excluded (DNE Africa citing BBC Amharic, Dec 4). New official international response after Dec 3-4 amendment videos. Read via subagent summaries",
+  "hook": "headline",
+  "hot": true,
+  "lang": "am",
+  "slot": "6am",
+  "status": "prepped for MG",
+  "caption": "የአፍሪካ ኅብረት የኢትዮጵያን ሕገ መንግሥት ማሻሻያ በበጎ ተቀበለ | ኢትዮጵያ ዜና\nየኅብረቱ ኮሚሽን ሊቀመንበር ማህሙድ አሊ ዩሱፍ የዲሴምበር 3ቱን የማሻሻያ መጽደቅ አንድ ወደፊት የሚያራምድ እርምጃ ነው ማለታቸውን ለመንግሥት ቅርበት ያለው ፋና ዘግቧል። ቀጣይና ሁሉን አካታች ውይይት ወሳኝ መሆኑንም አንስተዋል። የኅብረቱን መግለጫ ከሌላ ምንጭ አላረጋገጥንም። ኢሕአፓና እናት ፓርቲ በበኩላቸው ማሻሻያው ትግራይን ያገለለ ነው ሲሉ ተቃውመዋል።\nምንጭ፦ ፋና (ዲሴምበር 5, 2026)፣ DNE Africa ቢቢሲ አማርኛን ጠቅሶ (ዲሴምበር 4, 2026)።\n#ኢትዮጵያ #Ethiopia #AfricanUnion #ሕገመንግሥት #Tigray\nብሔራዊ ውይይት ሁሉን አካታች እንዲሆን ምን ያስፈልጋል?",
+  "voice_script": "የአፍሪካ ኅብረት የኢትዮጵያን ሕገ መንግሥት ማሻሻያ በበጎ ተቀብሏል። ኅብረቱ፣ ሁሉን አካታች ውይይት መቀጠል አለበትም ብሏል።"
  }
 ]
