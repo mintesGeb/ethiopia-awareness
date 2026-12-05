@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-05_bordercrossings_en",
+ "lang": "en",
+ "kicker": "MIGRATION · ETHIOPIA'S LAND BORDERS",
+ "places": [],
+ "slides": [
+  {"title": "202,635 border crossings in one month", "body": "IOM counted movements at five of Ethiopia's land border points in July 2026."},
+  {"stat": "110,719", "body": "were outgoing movements (54.6%). Incoming movements numbered 91,916, IOM's snapshot shows."},
+  {"stat": "47,102", "body": "outgoing movements at Metema, on the Sudan border, against 28,890 incoming. IOM says routes there lead toward Europe and to and from Sudan."},
+  {"stat": "41,028", "body": "outgoing movements at Moyale, on the Kenya border, against 35,676 incoming."},
+  {"title": "One crossing went dark", "body": "At Kurmuk, IOM says data collection has been interrupted since February 3, 2026 due to insecurity in the border area."},
+  {"title": "Counts are indicative only", "body": "IOM counted daytime hours at selected points and changed its method in June, so it says figures should be read with caution."},
+  {"title": "Protect people on the move.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: IOM DTM Flow Monitoring Snapshot, Ethiopia, July 2026 (pub. Nov 29, 2026)",
+ "card": {"stat": "202,635", "title": "border crossings in one month", "body": "IOM, July 2026"}
+}
