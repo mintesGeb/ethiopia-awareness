@@ -2688,5 +2688,16 @@
   "status": "prepped for MG",
   "caption": "ቃሊቲ እስር ቤት አዲስ አበባ፣ ኢትዮጵያ፦ ስምንት እስረኞች የረሃብ አድማ ላይ መሆናቸውን ጠበቃቸው ገለጹ።\nጠበቃ ሰለሞን ገዛኸኝ ለአዲስ ስታንዳርድ እንደተናገሩት፣ ከእስረኞቹ መካከል ዮሐንስ ቧያለው እና ጋዜጠኛ ዳዊት በጋሻው ይገኙበታል። እስረኞቹ ለፌዴራል ማረሚያ ቤቶች ኮሚሽን በጻፉት ደብዳቤ በደል እንደደረሰባቸው ገልጸው ጣልቃ እንዲገባ ጠይቀዋል። የኮሚሽኑ ምላሽ በዘገባው አልተጠቀሰም። መረጃው በገለልተኛ አካል አልተረጋገጠም።\nምንጭ፦ Addis Standard/allAfrica, ዲሴምበር 4, 2026\n#ኢትዮጵያ #Ethiopia #AddisAbaba #ቃሊቲ #ሰብአዊመብት\nየእስረኞቹ አቤቱታ እንዴት ሊመረመር ይገባል?",
   "voice_script": "በቃሊቲ ስምንት እስረኞች ለምን ምግብ አቆሙ? በቅጣት ክፍል መያዛቸውንና በደል ደርሶብናል በማለት መሆኑን ጠበቃቸው ተናግረዋል።"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "2026-12-05_tt_fivelanguages_h_en",
+  "headline": "Federal working languages go from one to five (Amharic plus Afaan Oromo, Tigrinya, Somali, Afar) under amendments approved Dec 3 (KT Press Dec 3; Birr Metrics, Wazema Dec 4); takes effect on gazette publication (Birr Metrics); Tigray did not take part. New angle of the constitution story, not previously on TikTok",
+  "hook": "headline",
+  "lang": "en",
+  "slot": "6pm",
+  "status": "prepped for MG",
+  "caption": "Ethiopia federal working languages: from 1 to 5\nAmendments approved on Dec 3 add Afaan Oromo, Tigrinya, Somali and Afar to Amharic as federal working languages. Birr Metrics reports the changes take effect once published in the official gazette. Tigray did not take part in the vote, and other parts of the amendments face opposition.\nSource: KT Press, Dec 3; Birr Metrics and Wazema, Dec 4, 2026.\n#Ethiopia #AfaanOromo #Tigrinya #Somali #Amharic\nWhich of these five languages does your family speak?",
+  "voice_script": "Ethiopia is going from one federal working language to five. Afaan Oromo, Tigrinya, Somali and Afar join Amharic."
  }
 ]
