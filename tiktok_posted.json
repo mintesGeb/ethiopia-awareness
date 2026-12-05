@@ -2676,5 +2676,17 @@
   "status": "prepped for MG",
   "caption": "የኢትዮጵያ ዜና ዛሬ፣ ዲሴምበር 5፦ የክልል ፖሊስ ማሻሻያ፣ ሰሜን ጎንደርና ዋግ ኽምራ ድርቅ፣ ኢሮብ ትግራይ\n\n• የጸደቀው የሕገ መንግሥት ማሻሻያ የክልል ፖሊስ ሥልጠና፣ ብዛትና ትጥቅ ማዕቀፍ በሕዝብ ተወካዮች ምክር ቤት እንዲወጣ ያደርጋል ሲል ቢቢሲ አማርኛ ዘግቧል።\n• የሰሜን ጎንደርና ዋግ ኽምራ ነዋሪዎች አስቸኳይ የምግብ ዕርዳታ እንዲደርሳቸው ጠይቀዋል።\n• በኢሮብ ሐሙስ ዕለት ግጭት እንደነበር ACLED ዘግቧል።\nእነዚህ መረጃዎች በገለልተኛ ወገን አልተረጋገጡም።\n\nምንጭ፦ BBC Amharic፣ DW Amharic፣ ACLED (በMereja)፣ ዲሴምበር 4–5, 2026።\n\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #ዜና #Tigray\n\nስለ ክልል ፖሊስ ማሻሻያው ምን ጥያቄ አላችሁ?",
   "voice_script": "የክልል ፖሊስ ትጥቅ ማዕቀፍ ማን ያወጣል? በማሻሻያው መሠረት የሕዝብ ተወካዮች ምክር ቤት መሆኑን ቢቢሲ አማርኛ ዘግቧል።"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "2026-12-05_tt_kalitistrike_q_am",
+  "headline": "Amharic: eight prisoners in Kality 'Tanker' punishment unit on indefinite hunger strike over alleged abuses, incl. Yohannes Boyalew and journalist Dawit Begashaw; prison's court reason was a planned documentary, per lawyer Solomon Gezahegn; letter Nov 30 to Federal Prisons Commission (Addis Standard via allAfrica, Dec 4; not independently verified). First single-story TikTok on it (was a line in earlier recaps). Read via subagent summary",
+  "hook": "question",
+  "lang": "am",
+  "slot": "2pm",
+  "hot": false,
+  "status": "prepped for MG",
+  "caption": "ቃሊቲ እስር ቤት አዲስ አበባ፣ ኢትዮጵያ፦ ስምንት እስረኞች የረሃብ አድማ ላይ መሆናቸውን ጠበቃቸው ገለጹ።\nጠበቃ ሰለሞን ገዛኸኝ ለአዲስ ስታንዳርድ እንደተናገሩት፣ ከእስረኞቹ መካከል ዮሐንስ ቧያለው እና ጋዜጠኛ ዳዊት በጋሻው ይገኙበታል። እስረኞቹ ለፌዴራል ማረሚያ ቤቶች ኮሚሽን በጻፉት ደብዳቤ በደል እንደደረሰባቸው ገልጸው ጣልቃ እንዲገባ ጠይቀዋል። የኮሚሽኑ ምላሽ በዘገባው አልተጠቀሰም። መረጃው በገለልተኛ አካል አልተረጋገጠም።\nምንጭ፦ Addis Standard/allAfrica, ዲሴምበር 4, 2026\n#ኢትዮጵያ #Ethiopia #AddisAbaba #ቃሊቲ #ሰብአዊመብት\nየእስረኞቹ አቤቱታ እንዴት ሊመረመር ይገባል?",
+  "voice_script": "በቃሊቲ ስምንት እስረኞች ለምን ምግብ አቆሙ? በቅጣት ክፍል መያዛቸውንና በደል ደርሶብናል በማለት መሆኑን ጠበቃቸው ተናግረዋል።"
  }
 ]
