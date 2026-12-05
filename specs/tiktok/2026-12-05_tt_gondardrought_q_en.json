@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-05_tt_gondardrought_q_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "question",
+ "hot": false,
+ "kicker": "DROUGHT · NORTH GONDAR",
+ "places": ["gondar"],
+ "place_label": "NORTH GONDAR, AMHARA",
+ "slides": [
+  {"title": "North Gondar kebele: 4,800 residents, aid for 2,008?"},
+  {"text": "In **Ageta kebele, Telemt**, the food aid quota is **2,008 people** for about **4,800 residents**, a local priest told **DW Amharic**."},
+  {"text": "Two kebele chairmen in Telemt report spreading **illness** and **malaria**. Residents say **late rains** ruined their harvest."},
+  {"text": "The zone's **disaster office head** declined to comment. These accounts are **not independently verified**."},
+  {"text": "**Food aid should reach every family in need.** Is drought aid reaching your area?"}
+ ],
+ "source": "Source: DW Amharic (Dec 3) via Mereja (Dec 4, 2026)"
+}

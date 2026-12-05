@@ -2652,5 +2652,17 @@
   "status": "prepped for MG",
   "caption": "የአፍሪካ ኅብረት የኢትዮጵያን ሕገ መንግሥት ማሻሻያ በበጎ ተቀበለ | ኢትዮጵያ ዜና\nየኅብረቱ ኮሚሽን ሊቀመንበር ማህሙድ አሊ ዩሱፍ የዲሴምበር 3ቱን የማሻሻያ መጽደቅ አንድ ወደፊት የሚያራምድ እርምጃ ነው ማለታቸውን ለመንግሥት ቅርበት ያለው ፋና ዘግቧል። ቀጣይና ሁሉን አካታች ውይይት ወሳኝ መሆኑንም አንስተዋል። የኅብረቱን መግለጫ ከሌላ ምንጭ አላረጋገጥንም። ኢሕአፓና እናት ፓርቲ በበኩላቸው ማሻሻያው ትግራይን ያገለለ ነው ሲሉ ተቃውመዋል።\nምንጭ፦ ፋና (ዲሴምበር 5, 2026)፣ DNE Africa ቢቢሲ አማርኛን ጠቅሶ (ዲሴምበር 4, 2026)።\n#ኢትዮጵያ #Ethiopia #AfricanUnion #ሕገመንግሥት #Tigray\nብሔራዊ ውይይት ሁሉን አካታች እንዲሆን ምን ያስፈልጋል?",
   "voice_script": "የአፍሪካ ኅብረት የኢትዮጵያን ሕገ መንግሥት ማሻሻያ በበጎ ተቀብሏል። ኅብረቱ፣ ሁሉን አካታች ውይይት መቀጠል አለበትም ብሏል።"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "2026-12-05_tt_gondardrought_q_en",
+  "headline": "North Gondar drought (Telemt, Ageta kebele): priest tells DW Amharic food-aid quota is 2,008 people for about 4,800 residents; two kebele chairmen report illness and malaria; zone disaster office head declined to comment; not independently verified. DW Amharic Dec 3 via Mereja Dec 4 (read via subagent summary; DW original not read)",
+  "hook": "question",
+  "hot": false,
+  "lang": "en",
+  "slot": "10am",
+  "status": "prepped for MG",
+  "caption": "North Gondar drought food aid, Telemt, Amhara, Ethiopia\nIn Ageta kebele, a local priest told DW Amharic the food aid quota covers 2,008 people, while about 4,800 live there. Two kebele chairmen in Telemt also report illness and malaria, and residents say late rains ruined harvests. The zone's disaster office head declined to comment. These accounts are not independently verified.\nSource: DW Amharic (Dec 3) via Mereja, Dec 4, 2026.\n#Ethiopia #NorthGondar #Amhara #Drought #FoodAid\nIs drought aid reaching your area?",
+  "voice_script": "In one North Gondar kebele, about four thousand eight hundred people live. A priest says food aid was set for just two thousand and eight."
  }
 ]
