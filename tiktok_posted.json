@@ -2699,5 +2699,16 @@
   "status": "prepped for MG",
   "caption": "Ethiopia federal working languages: from 1 to 5\nAmendments approved on Dec 3 add Afaan Oromo, Tigrinya, Somali and Afar to Amharic as federal working languages. Birr Metrics reports the changes take effect once published in the official gazette. Tigray did not take part in the vote, and other parts of the amendments face opposition.\nSource: KT Press, Dec 3; Birr Metrics and Wazema, Dec 4, 2026.\n#Ethiopia #AfaanOromo #Tigrinya #Somali #Amharic\nWhich of these five languages does your family speak?",
   "voice_script": "Ethiopia is going from one federal working language to five. Afaan Oromo, Tigrinya, Somali and Afar join Amharic."
+ },
+ {
+  "date": "2026-12-05",
+  "id": "2026-12-05_tt_today15_en",
+  "headline": "English daily recap Dec 5: Abiy says amendment passed 'without a single violation of law', EPRP and Enat say rushed and excluded Tigray (Mereja citing BBC Amharic/Wazema, Dec 5; not in noon Amharic recap); eight Kality prisoners on hunger strike (Addis Standard via allAfrica, Dec 4; not independently verified); North Gondar/Wag Hemra drought food-aid calls (DW Amharic via Mereja; only overlap with noon recap). Read via subagent summary",
+  "hook": "series",
+  "lang": "en",
+  "slot": "11pm",
+  "status": "prepped for MG",
+  "caption": "Ethiopia news today, Dec 5: Abiy and opposition on the constitutional amendment, Kality prison hunger strike, North Gondar drought aid\nPM Abiy says the amendment passed \"without a single violation of law\"; EPRP and Enat say it was rushed and excluded Tigray (Mereja, citing BBC Amharic and Wazema). A lawyer says eight Kality prisoners are on hunger strike (Addis Standard), and residents of North Gondar and Wag Hemra seek urgent food aid (DW Amharic). Not independently verified.\nSource: Mereja, Addis Standard, DW Amharic, Dec 3-5, 2026.\n#Ethiopia #EthiopiaNews #EthiopiaToday #Tigray #Gondar\nWhat do you want to know about the amendment?",
+  "voice_script": "Prime Minister Abiy says Ethiopia's constitutional amendment broke no law, but opposition parties say it was rushed and left out Tigray. Also today: a prison hunger strike and drought aid calls."
  }
 ]
