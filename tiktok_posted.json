@@ -2754,5 +2754,16 @@
   "status": "prepped for MG",
   "caption": "የፕሬስ ነፃነት ኢትዮጵያ፦ 6 ጋዜጠኞች ታስረዋል፣ 5ቱ በፀረ-ሽብር ሕግ\nየአፍሪካ ጋዜጠኞች ኮንግረስ (CAJ) ዲሴምበር 3 ባወጣው መግለጫ፣ በኢትዮጵያ 6 ጋዜጠኞች እንደታሰሩና 5ቱ በፀረ-ሽብር ሕግ እንደሆነ ገልጿል። በገለልተኛ አልተረጋገጠም። በመላው አፍሪካ ቢያንስ 67 ጋዜጠኞች ታስረዋል፤ በዓለም 361፤ ይህ ሁለተኛው ከፍተኛ ቁጥር ነው ብሏል።\nምንጭ፦ Congress of African Journalists, ዲሴምበር 3, 2026።\n#ኢትዮጵያ #Ethiopia #PressFreedom #ጋዜጠኞች #EthiopiaNews\nበኢትዮጵያ ስለ ፕሬስ ነፃነት ምን ትላላችሁ?",
   "voice_script": "በኢትዮጵያ ስድስት ጋዜጠኞች ታስረዋል፤ አምስቱ በፀረ-ሽብር ሕግ ናቸው። የአፍሪካ ጋዜጠኞች ኮንግረስ እንዳለው፣ በአፍሪካ ስልሳ ሰባት ጋዜጠኞች ታስረዋል።"
+ },
+ {
+  "date": "2026-12-06",
+  "id": "2026-12-06_tt_policeclause_h_en",
+  "headline": "English: constitutional amendment lets the federal House of Peoples' Representatives set training, number and armament of regional police; federal oversight; text silent on what standards cover; takes effect Dec 8 (BBC Amharic via Mereja, Dec 5; Wazema Dec 4; single-source on the clause, not independently verified). New angle, first single-story TikTok on the police clause (was a recap line Dec 5). Read via subagent summary",
+  "hook": "question",
+  "lang": "en",
+  "slot": "6pm",
+  "status": "prepped for MG",
+  "caption": "Ethiopia regional police numbers: who decides under the new constitution amendment?\nBBC Amharic reports that the amended constitution lets the federal House of Peoples' Representatives set the training, number and armament of regional police, with the federal government overseeing compliance. The text does not say what the standards will cover, BBC Amharic notes. Wazema reports the amendment takes effect Dec 8.\nSource: BBC Amharic via Mereja, Dec 5, 2026.\n#Ethiopia #EthiopiaNews #Constitution #AddisAbaba #RegionalPolice\nDo you think police standards should be national or regional?",
+  "voice_script": "Who will set regional police numbers in Ethiopia? The federal parliament, BBC Amharic reports: it will set training, number and armament of regional police under the amendment."
  }
 ]
