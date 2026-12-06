@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-06_hungerhotspots_en",
+ "lang": "en",
+ "kicker": "FOOD SECURITY · ETHIOPIA",
+ "places": [],
+ "slides": [
+  {"title": "New UN hunger warning flags Ethiopia", "body": "FAO and WFP's early-warning report for December 2026 to May 2027, published November 27."},
+  {"stat": "16", "body": "hunger hotspots named worldwide. Ethiopia is not one of them, but it is listed among eight situations requiring close monitoring."},
+  {"title": "No recent national figures", "body": "Recent nationwide estimates of acute food insecurity in Ethiopia are not available, the agencies say. Conflict, climate shocks and economic pressures could worsen hunger and malnutrition."},
+  {"title": "War disrupts aid in the north", "body": "Renewed conflict in northern Ethiopia is disrupting livelihoods and humanitarian operations and may drive more displacement, the report says."},
+  {"title": "A weak harvest in places", "body": "Rain deficits cut crop prospects in central and eastern areas and hurt livestock in pastoral areas. The October meher harvest brings only temporary relief."},
+  {"stat": "14.1%", "body": "annual food inflation in October 2026, squeezing what families can buy. The report warns funding gaps may limit aid."},
+  {"title": "Keep aid reaching civilians.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: FAO-WFP Hunger Hotspots, Dec 2026-May 2027 outlook (Nov 27, 2026)",
+ "card": {"stat": "14.1%", "title": "annual food inflation in Ethiopia, Oct 2026", "body": "FAO-WFP Hunger Hotspots"}
+}
