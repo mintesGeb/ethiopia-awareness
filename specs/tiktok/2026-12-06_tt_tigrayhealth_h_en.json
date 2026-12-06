@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-06_tt_tigrayhealth_h_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": false,
+ "kicker": "HEALTH · TIGRAY",
+ "places": ["tigray"],
+ "place_label": "TIGRAY",
+ "slides": [
+  {"title": "Tigray hospitals face medicine and fuel shortages"},
+  {"text": "**Martin Thalmann**, head of the **ICRC** delegation in Ethiopia, says several **northern health facilities** face **large numbers of patients**, scarce **medical supplies** and **fuel shortages**."},
+  {"text": "The ICRC says it delivered medicines and equipment to hospitals in **Adigrat, Axum, Wukro, Abiy Adi** and **Mekelle's Ayder Hospital**."},
+  {"text": "It also reports household items for about **7,200 displaced people in Fatsi**, and **dialysis supplies** for **25 patients** at Ayder."},
+  {"text": "**Health care must stay open to everyone who needs it.** How are clinics in your area coping?"}
+ ],
+ "source": "Source: ICRC update on Oct-Nov 2026 work (reported Dec 2026)"
+}
