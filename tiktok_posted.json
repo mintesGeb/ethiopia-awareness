@@ -2743,5 +2743,16 @@
   "status": "prepped for MG",
   "caption": "የኢትዮጵያ ዜና ዛሬ፣ ዲሴምበር 6፦ ትግራይ በሕገ መንግሥት ማሻሻያው ላይ የቬቶ ሥልጣን አለኝ አለ\nየትግራይ መንግሥት ማሻሻያው ሕጋዊ መሠረት የለውም ብሎ በአንቀጽ 105 የቬቶ ሥልጣን እንዳለው ገልጿል፤ በገለልተኛ አልተረጋገጠም።\nማሻሻያው ዲሴምበር 8 እንደሚጸና ተዘግቧል።\nማሻሻያው የተቀላቀለ የምርጫ ሥርዓትና ሕገ መንግሥት ፍርድ ቤት እንደሚያካትት ተዘግቧል።\nምንጭ፦ Daily News Egypt፣ ዲሴምበር 4 እና 6, 2026።\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #ዜና #ትግራይ\nማሻሻያው ሲጸና ምን ይለወጣል ትላላችሁ?",
   "voice_script": "የትግራይ መንግሥት በሕገ መንግሥት ማሻሻያው ላይ የቬቶ ሥልጣን አለኝ ብሏል። ማሻሻያው ዲሴምበር ስምንት ይጸናል ተብሏል።"
+ },
+ {
+  "date": "2026-12-06",
+  "id": "2026-12-06_tt_cajjournalists_h_am",
+  "headline": "Amharic: Congress of African Journalists (CAJ, Dec 3 press release via Del Report) says 6 journalists jailed in Ethiopia, 5 under anti-terror laws; at least 67 jailed across Africa of 361 globally, second-highest ever. Single source, not independently verified; CAJ's 'Reporter suspended' line left out (EMA lifted suspension Dec 1). Read via subagent summary",
+  "hook": "headline",
+  "lang": "am",
+  "slot": "2pm",
+  "status": "prepped for MG",
+  "caption": "የፕሬስ ነፃነት ኢትዮጵያ፦ 6 ጋዜጠኞች ታስረዋል፣ 5ቱ በፀረ-ሽብር ሕግ\nየአፍሪካ ጋዜጠኞች ኮንግረስ (CAJ) ዲሴምበር 3 ባወጣው መግለጫ፣ በኢትዮጵያ 6 ጋዜጠኞች እንደታሰሩና 5ቱ በፀረ-ሽብር ሕግ እንደሆነ ገልጿል። በገለልተኛ አልተረጋገጠም። በመላው አፍሪካ ቢያንስ 67 ጋዜጠኞች ታስረዋል፤ በዓለም 361፤ ይህ ሁለተኛው ከፍተኛ ቁጥር ነው ብሏል።\nምንጭ፦ Congress of African Journalists, ዲሴምበር 3, 2026።\n#ኢትዮጵያ #Ethiopia #PressFreedom #ጋዜጠኞች #EthiopiaNews\nበኢትዮጵያ ስለ ፕሬስ ነፃነት ምን ትላላችሁ?",
+  "voice_script": "በኢትዮጵያ ስድስት ጋዜጠኞች ታስረዋል፤ አምስቱ በፀረ-ሽብር ሕግ ናቸው። የአፍሪካ ጋዜጠኞች ኮንግረስ እንዳለው፣ በአፍሪካ ስልሳ ሰባት ጋዜጠኞች ታስረዋል።"
  }
 ]
