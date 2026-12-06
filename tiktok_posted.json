@@ -2710,5 +2710,16 @@
   "status": "prepped for MG",
   "caption": "Ethiopia news today, Dec 5: Abiy and opposition on the constitutional amendment, Kality prison hunger strike, North Gondar drought aid\nPM Abiy says the amendment passed \"without a single violation of law\"; EPRP and Enat say it was rushed and excluded Tigray (Mereja, citing BBC Amharic and Wazema). A lawyer says eight Kality prisoners are on hunger strike (Addis Standard), and residents of North Gondar and Wag Hemra seek urgent food aid (DW Amharic). Not independently verified.\nSource: Mereja, Addis Standard, DW Amharic, Dec 3-5, 2026.\n#Ethiopia #EthiopiaNews #EthiopiaToday #Tigray #Gondar\nWhat do you want to know about the amendment?",
   "voice_script": "Prime Minister Abiy says Ethiopia's constitutional amendment broke no law, but opposition parties say it was rushed and left out Tigray. Also today: a prison hunger strike and drought aid calls."
+ },
+ {
+  "date": "2026-12-06",
+  "id": "2026-12-06_tt_tigraycouncil_h_am",
+  "headline": "Amharic: why Tigray was not counted among 12 regional councils - Horn Review (Bethelhem Fikru, Dec 5): Council of Constitutional Inquiry and HoF read 'all State Councils' as functioning councils only; Tigray council not operating since Nov 2022 Pretoria agreement (not independently verified); amendment in force only on Negarit Gazette publication; nine-member Constitutional Court within a year",
+  "hook": "question",
+  "lang": "am",
+  "slot": "6am",
+  "status": "prepped for MG",
+  "caption": "ትግራይ ሕገ መንግሥት ማሻሻያ ኢትዮጵያ፦ ትግራይ ከ12 ምክር ቤቶች ለምን አልተቆጠረችም?\nሆርን ሪቪው እንደዘገበው የሕገ መንግሥት አጣሪ ጉባኤና የፌዴሬሽን ምክር ቤት «ሁሉም የክልል ምክር ቤቶች» የሚለውን የሚሠሩትን ብቻ ማለት እንደሆነ በሙሉ ድምፅ ተርጉመዋል። የትግራይ ምክር ቤት ከ2022 የፕሪቶሪያ ስምምነት ወዲህ እንዳልሠራ ዘገባው ገልጿል፤ በገለልተኛ ወገን አልተረጋገጠም። ማሻሻያው በነጋሪት ጋዜጣ እስኪታተም የ1995 ሕገ መንግሥት ይሠራል።\nምንጭ፦ Horn Review፣ ዲሴምበር 5, 2026።\n#ኢትዮጵያ #Ethiopia #Tigray #EthiopiaNews #ሕገመንግሥት\nስለ ማሻሻያው ሂደት ምን ያስባሉ?",
+  "voice_script": "የሕገ መንግሥት አጣሪ ጉባኤና የፌዴሬሽን ምክር ቤት «ሁሉም የክልል ምክር ቤቶች» ማለት የሚሠሩትን ብቻ እንደሆነ ተርጉመዋል ሲል ሆርን ሪቪው ዘግቧል። ታዲያ የትግራይ ምክር ቤት ከሁለት ሺህ ሃያ ሁለት ወዲህ አልሠራም ይላል ዘገባው።"
  }
 ]
