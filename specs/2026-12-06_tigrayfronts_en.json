@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-06_tigrayfronts_en",
+ "lang": "en",
+ "kicker": "OVERNIGHT · CENTRAL & NW TIGRAY",
+ "places": ["adwa", "shire"],
+ "place_label": "CENTRAL & NORTHWESTERN TIGRAY",
+ "slides": [
+  {"title": "Fighting spreads deeper into Tigray", "body": "What residents told Wazema Radio, Dec 3-4."},
+  {"title": "Central Zone: Adet district", "body": "Residents said fighting between the federal army (ENDF) and TPLF forces intensified this week, disrupting transport and other services."},
+  {"title": "Northwestern Zone", "body": "Fighting continued in Aheferom district. In Tahtay Adyabo, residents reported repeated drone strikes on Thursday, Dec 3."},
+  {"title": "Homes and farms hit", "body": "In Ahsea district, residents said several houses and farms were destroyed in repeated drone strikes. No casualty figures were given."},
+  {"title": "Not independently verified", "body": "These are residents' accounts. The federal army had not commented when Wazema reported."},
+  {"title": "Protect civilians and keep roads open.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Wazema Radio, Dec 3 & Dec 4, 2026",
+ "card": {"title": "Fighting spreads deeper into Tigray", "body": "Wazema Radio, Dec 3-4, 2026"}
+}
