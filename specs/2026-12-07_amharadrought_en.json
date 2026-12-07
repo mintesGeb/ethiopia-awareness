@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-07_amharadrought_en",
+ "lang": "en",
+ "kicker": "OVERNIGHT · DROUGHT & CONFLICT · AMHARA",
+ "places": ["amhara"],
+ "place_label": "WAG HIMRA & NORTH GONDAR, AMHARA",
+ "slides": [
+  {"title": "Failed harvests, fighting, and no aid", "body": "Voices from northern Amhara, reported by Ethiopia Observer on Dec 5."},
+  {"title": "Wag Himra: no harvest", "body": "A farmer in Debre Selam, a father of six, says he may have no harvest this year after two years of poor rains."},
+  {"title": "Aid has not arrived", "body": "Residents in Sehala Seyent, Telemt and Janamora say no humanitarian support has reached them. One called aid promises \"just words.\""},
+  {"title": "Fighting slows the response", "body": "Fighting between Fano forces and federal troops has hampered relief. A North Gondar resident says travellers pay large sums at checkpoints run by both sides."},
+  {"stat": "15.8M", "body": "people in Ethiopia facing acute food insecurity, according to FAO estimates cited in the report"},
+  {"title": "Let aid reach every village safely.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Ethiopia Observer (incl. DW Amharic), Dec 5, 2026",
+ "card": {"stat": "15.8M", "title": "Drought and fighting in northern Amhara", "body": "Ethiopia Observer, Dec 5, 2026"}
+}
