@@ -2765,5 +2765,16 @@
   "status": "prepped for MG",
   "caption": "Ethiopia regional police numbers: who decides under the new constitution amendment?\nBBC Amharic reports that the amended constitution lets the federal House of Peoples' Representatives set the training, number and armament of regional police, with the federal government overseeing compliance. The text does not say what the standards will cover, BBC Amharic notes. Wazema reports the amendment takes effect Dec 8.\nSource: BBC Amharic via Mereja, Dec 5, 2026.\n#Ethiopia #EthiopiaNews #Constitution #AddisAbaba #RegionalPolice\nDo you think police standards should be national or regional?",
   "voice_script": "Who will set regional police numbers in Ethiopia? The federal parliament, BBC Amharic reports: it will set training, number and armament of regional police under the amendment."
+ },
+ {
+  "date": "2026-12-06",
+  "id": "2026-12-06_tt_today15_en",
+  "headline": "English daily recap Dec 6: AP - draft deletes Article 39 secession right, House of Federation says changes can proceed without Tigray (Dec 4); BBC Amharic via Mereja - federal parliament to set regional police training/number/armament (Dec 5, not independently verified; also today's 6pm video); ICRC - northern hospitals short of supplies and fuel (also 10am video). No overlap with noon Amharic recap. Read via subagent summaries; ICRC from earlier log",
+  "hook": "series",
+  "lang": "en",
+  "slot": "11pm",
+  "status": "prepped for MG",
+  "caption": "Ethiopia news today, Dec 6: secession right dropped from constitution, regional police rules, northern hospitals short of supplies\nAP reports the draft amendment deletes the right to secede from Article 39, and the House of Federation says changes can proceed without Tigray. BBC Amharic reports the federal parliament will set regional police training, numbers and armament (not independently verified). The ICRC says hospitals in northern Ethiopia face scarce supplies and fuel shortages.\nSource: AP (Dec 4), Mereja citing BBC Amharic (Dec 5), ICRC (Dec 2026).\n#Ethiopia #EthiopiaNews #EthiopiaToday #Tigray #Constitution\nWhich story should we explain next?",
+  "voice_script": "Ethiopia drops the secession right from its constitution, and Tigray is absent. Also today: who sets regional police rules, and why northern hospitals are short of supplies."
  }
 ]
