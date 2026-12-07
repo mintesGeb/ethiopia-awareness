@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-07_tselemti_en",
+ "lang": "en",
+ "kicker": "HUNGER & DISPLACEMENT · NORTHWESTERN TIGRAY",
+ "places": ["shire"],
+ "place_label": "TSELEMTI, NORTHWESTERN TIGRAY",
+ "slides": [
+  {"title": "Drought deaths reported in Tselemti", "body": "A local association reports deaths, mass displacement and hunger in northwestern Tigray."},
+  {"stat": "11", "body": "people, including eight children, have died from drought and food shortages, the Tselemti Development Association says, citing community reports (not independently verified)"},
+  {"stat": "33,700+", "body": "people have fled their homes in seven kebeles because of hunger, Wazema Radio reported on Dec 5"},
+  {"stat": "72,000", "body": "people affected, according to the association; Meida, Fiyel-Weha, Midre-Hamsho and Degebray are among the hardest hit"},
+  {"title": "Aid is hard to deliver", "body": "The association says insecurity and the lack of a working civil administration are blocking access. It also reports disease and little health care."},
+  {"title": "No official response yet", "body": "Neither the Tigray interim administration nor the federal government had commented on the figures by Saturday evening, Mereja reported."},
+  {"title": "Let food, water and health care reach Tselemti safely.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Mereja (citing Tigrai TV, Wazema Radio), Dec 6, 2026",
+ "card": {"stat": "33,700+", "title": "Fleeing hunger in Tselemti, Tigray", "body": "Mereja, Dec 6, 2026"}
+}
