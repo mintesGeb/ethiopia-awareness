@@ -2776,5 +2776,16 @@
   "status": "prepped for MG",
   "caption": "Ethiopia news today, Dec 6: secession right dropped from constitution, regional police rules, northern hospitals short of supplies\nAP reports the draft amendment deletes the right to secede from Article 39, and the House of Federation says changes can proceed without Tigray. BBC Amharic reports the federal parliament will set regional police training, numbers and armament (not independently verified). The ICRC says hospitals in northern Ethiopia face scarce supplies and fuel shortages.\nSource: AP (Dec 4), Mereja citing BBC Amharic (Dec 5), ICRC (Dec 2026).\n#Ethiopia #EthiopiaNews #EthiopiaToday #Tigray #Constitution\nWhich story should we explain next?",
   "voice_script": "Ethiopia drops the secession right from its constitution, and Tigray is absent. Also today: who sets regional police rules, and why northern hospitals are short of supplies."
+ },
+ {
+  "date": "2026-12-07",
+  "id": "2026-12-07_tt_tselemti_h_am",
+  "headline": "Amharic: Tselemti (Tigray) drought/hunger displacement: Tselemti Development Association says 33,700+ displaced, 72,000 affected, aid access hindered by insecurity and no civil administration, asks for emergency food/water/health care; no official response reported (Tigrai TV via Mereja, Dec 5-6; single source, not independently verified; death figures deliberately left out). First TikTok on it.",
+  "hook": "headline",
+  "lang": "am",
+  "slot": "6am",
+  "status": "prepped for MG",
+  "caption": "ጸለምቲ ትግራይ ኢትዮጵያ፦ 33,700 ሰዎች በድርቅና በረሃብ ተፈናቀሉ\nትግራይ ቴሌቪዥን እንደዘገበው፣ የጸለምቲ ልማት ማኅበር ከ33,700 በላይ ሰዎች እንደተፈናቀሉና 72,000 ሰዎች እንደተጎዱ ገልጿል። ማኅበሩ የጸጥታ ችግርና የሲቪል አስተዳደር አለመኖር ዕርዳታ ማድረስን እንዳከበደ ጠቅሶ አስቸኳይ ምግብ፣ ውሃና የጤና አገልግሎት ጠይቋል። ይፋዊ ምላሽ አልተዘገበም፤ ዘገባው በገለልተኛ አልተረጋገጠም።\nምንጭ፦ Tigrai TV (በ Mereja በኩል)፣ ዲሴምበር 5-6, 2026።\n#ኢትዮጵያ #Ethiopia #ትግራይ #Tigray #ድርቅ\nስለ ትግራይ ድርቅ ምን ሰማችሁ?",
+  "voice_script": "ሠላሳ ሦስት ሺህ ሰባት መቶ ሰዎች ከጸለምቲ፣ ትግራይ ከረሃብ ሸሽተዋል። ትግራይ ቴሌቪዥን እንደዘገበው ማኅበሩ ዕርዳታ ጠይቋል፤ ዘገባው በገለልተኛ አልተረጋገጠም።"
  }
 ]
