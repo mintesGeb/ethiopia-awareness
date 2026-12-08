@@ -260,3 +260,13 @@ and deep engagement; our viewers leave in the first 1-3 seconds.
 - Same day, lower: Amharic recap Dec 2 325; Eritreans-in-Addis 141; English 11 PM recap 109 (just posted).
 - Pattern: big national/political stakes in a sharp one-line fact ("X regions back Y. Z absent.") and Amharic
   hot claims break out; recaps hold steady but rarely break out.
+
+## Viral hashtags (MG, Dec 8, 2026) — standing rule, applies to every caption
+MG: hashtag reach matters a lot. Do not use only story-related tags; also add broad, high-reach tags that pull big
+audiences from wherever they are, so more people see the story. Every caption now carries two groups:
+- Story tags (as before): #Ethiopia plus topic/region (and #ኢትዮጵያ on Amharic posts).
+- Reach tags (always add 5-6): pick from #fyp #foryou #foryoupage #viral #news #worldnews #breakingnews #africa
+  #trending #fypシ #explore, and add any broad tag that is clearly trending that day when a quick search shows one.
+  Rotate the mix a little between videos. Reach tags must be general and honest: never tags that falsely describe
+  the content (no celebrity, disaster or unrelated-event tags). Total hashtags per caption: about 10-12.
+- This overrides the older "4-5 hashtags" limit. The last line stays the neutral comment question.
