@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-08_tigrayhunger_en",
+ "lang": "en",
+ "kicker": "HUNGER · EASTERN & CENTRAL TIGRAY",
+ "places": ["tigray"],
+ "place_label": "EASTERN & CENTRAL TIGRAY",
+ "slides": [
+  {"title": "Drought and war meet in Tigray", "body": "Failed harvests, dying livestock and renewed fighting are deepening hunger, Addis Standard reports."},
+  {"stat": "800,000+", "body": "of about 900,000 people in 11 rural districts of Eastern Tigray urgently need food aid, Tigrai TV reported Dec 3 (not independently verified)"},
+  {"stat": "3.9 million", "body": "people in Tigray need emergency food aid for Sept-Dec 2026, a joint assessment led by the regional disaster commission found"},
+  {"stat": "17.9%", "body": "acute malnutrition among screened displaced people, above the WHO 15% emergency threshold"},
+  {"title": "Families are leaving", "body": "Residents in Irob and Central Tigray told Addis Standard that no aid is reaching them. One mother said she pulled three children out of school because she could not feed them."},
+  {"title": "Two different pictures", "body": "PM Abiy told parliament Nov 26 that El Niño passed without major national pressure. FEWS NET projects Crisis (IPC 3) in eastern Tigray into January 2027."},
+  {"title": "Let food and medicine reach every community safely.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Addis Standard via allAfrica, Dec 7, 2026",
+ "card": {"stat": "800,000+", "title": "Need food aid in Eastern Tigray", "body": "Addis Standard, Dec 7, 2026"}
+}
