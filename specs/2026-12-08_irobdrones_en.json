@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-08_irobdrones_en",
+ "lang": "en",
+ "kicker": "OVERNIGHT · EASTERN TIGRAY",
+ "places": ["zalambessa"],
+ "place_label": "IROB, EASTERN TIGRAY",
+ "slides": [
+  {"title": "Irob: clashes and drones, day after day", "body": "What the monitor ACLED reported, Dec 5-7."},
+  {"title": "Dec 5: drone strike hits Dewhan", "body": "ACLED: a federal (ENDF) drone strike hit the Masanu Dega area of Dewhan, Irob's administrative centre. An unspecified number of people were injured."},
+  {"title": "Dec 7: fighting on a mountain road", "body": "ACLED: Tigrayan forces (TDF) and the ENDF clashed in Enda Mosa kebele, on the corridor linking Adigrat and Asimba."},
+  {"title": "Drones over Adigrat", "body": "ACLED: a drone flew over Adigrat toward Irob on the morning of Dec 7, after similar activity on Dec 6. The operator was not identified."},
+  {"title": "No casualty figures yet", "body": "EEPA (Dec 7) says local sources report clashes continuing. No death or injury toll has been independently verified."},
+  {"title": "Protect civilians in Irob.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: ACLED Ethiopia alerts, Dec 5-7 · EEPA, Dec 7, 2026",
+ "card": {"title": "Irob: clashes and drones, day after day", "body": "ACLED, Dec 5-7, 2026"}
+}
