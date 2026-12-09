@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-09_tt_unhcrgap_h_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "number",
+ "hot": false,
+ "kicker": "REFUGEE AID · ETHIOPIA",
+ "places": [],
+ "slides": [
+  {"stat": "$89.5M", "title": "UNHCR got this of $341M for Ethiopia"},
+  {"text": "Borkena reports UNHCR asked for **$341 million** for **2026** in Ethiopia and secured **$89.5 million**."},
+  {"text": "For **2027**, UNHCR now seeks **$267 million** to support **over 1.2 million** refugees and asylum seekers."},
+  {"text": "The plan sets aside **$128 million** for emergency response and **$107 million** for protection, registration and legal support."},
+  {"text": "**Protect refugees, keep aid access open.** What should donors prioritise? Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Borkena, Dec 7, 2026 (figures attributed to UNHCR; not independently verified)"
+}
