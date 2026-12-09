@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-09_moyaleappeal_en",
+ "lang": "en",
+ "kicker": "DISPLACEMENT · MOYALE BORDER",
+ "places": ["borana"],
+ "place_label": "MOYALE, ETHIOPIA-KENYA BORDER",
+ "slides": [
+  {"title": "Seven weeks on, Moyale's displaced still wait", "body": "Families who fled fighting in southern Ethiopia into Kenya need far more help, UN agencies say."},
+  {"stat": "33,804", "body": "people profiled in 10,591 households across seven sites in Moyale, Kenya, as of Nov 30"},
+  {"stat": "$21.6 million", "body": "unmet: partners need $28.9 million through April 2027 but have $7.3 million"},
+  {"stat": "98%", "body": "of assessed households ranked food among their top three needs; 44% lacked safe drinking water"},
+  {"stat": "759", "body": "unaccompanied and separated children identified in protection records"},
+  {"title": "Aid waiting in a warehouse", "body": "A Dec 3 donor mission found about $1 million in shelter and household items ready, while families still stay in schools and heavy rain hit a temporary site."},
+  {"title": "Shelter and safety for every displaced family.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: UNHCR-led inter-agency updates, Dec 2026",
+ "card": {"stat": "$21.6M", "title": "Unmet needs for Moyale's displaced", "body": "UNHCR-led inter-agency update, Dec 2026"}
+}
