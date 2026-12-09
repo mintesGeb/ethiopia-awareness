@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-09_tt_tigrayfood_h_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "number",
+ "hot": false,
+ "kicker": "FOOD CRISIS · TIGRAY",
+ "places": ["tigray"],
+ "slides": [
+  {"stat": "3.9 million", "title": "in Tigray need emergency food aid"},
+  {"text": "Addis Standard reports a joint assessment estimates **about 3.9 million** people in **Tigray** need emergency food aid, **Sept to Dec 2026**."},
+  {"text": "Residents of **Irob** and **Abergelle** told Addis Standard that **no aid** has reached them and families are leaving villages to find food."},
+  {"text": "PM Abiy told parliament on **Nov 26** that El Niño passed **without significant pressure**; FEWS NET sees **Crisis-level** hunger in parts of Tigray until **Jan 2027**."},
+  {"text": "**Protect civilians, open aid access.** What would help families in Tigray most right now? Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Addis Standard, Dec 7, 2026 (assessment figures not independently verified; no famine declared)"
+}
