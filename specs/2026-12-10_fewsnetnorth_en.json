@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-10_fewsnetnorth_en",
+ "lang": "en",
+ "kicker": "FOOD SECURITY · TIGRAY, AMHARA & AFAR",
+ "places": ["tigray", "afar"],
+ "place_label": "TIGRAY, AMHARA & AFAR",
+ "slides": [
+  {"title": "The harvest is in. Hunger isn't over.", "body": "A new FEWS NET update warns northern Ethiopia faces worse months ahead."},
+  {"title": "Emergency hunger expected", "body": "Emergency (IPC Phase 4) conditions are expected to emerge in parts of Tigray, Amhara and Afar in early 2027, driven by severe drought and conflict."},
+  {"title": "Near-total crop failure", "body": "Along the Tekeze River catchment in Northwest and Central Tigray, and in Wag Himra and North Gondar zones of Amhara."},
+  {"stat": "140%", "body": "above the five-year average: maize in Sekota hit a record 9,080 birr per 100 kg in October"},
+  {"stat": "21%", "body": "rise in therapeutic feeding admissions in Afar from August to September. Tigray's drop likely reflects disrupted health services, not better nutrition."},
+  {"title": "Relief won't last", "body": "The meher harvest helps through January, but FEWS NET expects conditions to worsen to Crisis (IPC Phase 3) from February 2027."},
+  {"title": "Let food and medicine reach every community safely.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: FEWS NET Key Message Update, Dec 9, 2026",
+ "card": {"stat": "140%", "title": "Sekota maize price above 5-year average", "body": "FEWS NET, Dec 9, 2026"}
+}
