@@ -2957,5 +2957,17 @@
   "status": "prepped for MG",
   "caption": "Ethiopia news today, Dec 9: Tigray archbishops, Addis Ababa transport rule, Wag Hemra food shortages\nBorkena reports the Orthodox Holy Synod lifted its 2023 excommunication of four Tigray archbishops. The Tigray National Movement had alleged they were briefly detained in Addis Ababa (not independently verified). A new Addis rule bans political and religious activity at transport hubs. An archbishop says over 500,000 in Wag Hemra face food shortages (unverified).\nSource: Borkena, Dec 8-9, 2026.\n#Ethiopia #EthiopiaNews #EthiopiaToday #Tigray #AddisAbaba #Amhara #fyp #foryou #news #worldnews #africa\nWhich story matters most to you?",
   "voice_script": "The Orthodox Church lifts its excommunication of four Tigray archbishops. The Holy Synod restored their ranks and dioceses, Borkena reports."
+ },
+ {
+  "date": "2026-12-10",
+  "id": "2026-12-10_tt_amharaidps_q_am",
+  "headline": "Amharic 6am: more than 332,000 IDPs remain in sites across Amhara; UNHCR (Gondar factsheets Jul-Oct 2026, pub Dec 8) says conflict/insecurity limit food, health care, education; Woyinshet camp resident told Addis Standard (Oct) food comes about once every four months (not independently verified); agencies ending or preparing to end operations over funding (Addis Standard via allAfrica, Dec 9). First TikTok on it (was a Dec 9 Facebook Amharic reel). Picked over constitution/Synod items already covered. Read via subagent summary",
+  "hook": "question",
+  "lang": "am",
+  "slot": "6am",
+  "status": "prepped for MG",
+  "caption": "አማራ ተፈናቃዮች ኢትዮጵያ፦ ከ332 ሺህ በላይ ሰዎች አሁንም በመጠለያ ናቸው።\nዩኤንኤችሲአር ከጁላይ እስከ ኦክቶበር 2026 ባለው መረጃ፣ ግጭትና የፀጥታ ችግር ምግብ፣ ሕክምናና ትምህርት ማግኘትን እየገደበ መሆኑን ገልጿል። አዲስ ስታንዳርድ በገንዘብ እጥረት ርዳታ ሰጪ ድርጅቶች ሥራ እያቆሙ ወይም ሊያቆሙ መሆኑን ዘግቧል። ጽሑፉ የመንግሥት ምላሽ አልያዘም።\nምንጭ፦ አዲስ ስታንዳርድ (allAfrica)፣ ዩኤንኤችሲአር፣ ዲሴምበር 9, 2026\n#ኢትዮጵያ #Ethiopia #አማራ #Amhara #fyp #foryou #viral #news #africa #worldnews\nከተፈናቃይ ቤተሰቦች ምን ሰማችሁ?",
+  "voice_script": "አማራ ውስጥ ከሦስት መቶ ሠላሳ ሁለት ሺህ በላይ ተፈናቃዮች ምን ጎደላቸው? ዩኤንኤችሲአር እንዳለው፣ ምግብ፣ ሕክምናና ትምህርት ማግኘት አስቸግሯል።",
+  "hot": false
  }
 ]
