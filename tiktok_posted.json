@@ -3003,5 +3003,17 @@
   "status": "prepped for MG",
   "caption": "አዲስ አበባ መናኸሪያ አዲስ መመሪያ ኢትዮጵያ፦ በመናኸሪያ 25 ሺህ ብር የሚያስቀጣው ምንድነው?\nቦርከና እንደዘገበው፣ የከተማው ትራንስፖርት ቢሮ መመሪያ በመናኸሪያዎች፣ በታክሲ ማቆሚያዎችና በአውቶቡስ መጠለያዎች የፖለቲካና የሃይማኖት እንቅስቃሴን ይከለክላል፤ ቅጣቱ ከ5 ሺህ እስከ 25 ሺህ ብር ነው። ጫት መቃም፣ መጠጣትና ማጨስ ደግሞ ከ2 ሺህ እስከ 7 ሺህ ብር ያስቀጣል ተብሏል። መረጃው በገለልተኛ አካል አልተረጋገጠም።\nምንጭ፦ Borkena፣ ዲሴምበር 9, 2026\n#ኢትዮጵያ #Ethiopia #አዲስአበባ #AddisAbaba #ዜና #fyp #foryou #viral #news #africa #trending\nስለዚህ መመሪያ ሰምታችሁ ነበር?",
   "voice_script": "አዲስ አበባ ውስጥ በመናኸሪያ የፖለቲካ ወይም የሃይማኖት እንቅስቃሴ ማድረግ፣ እስከ ሃያ አምስት ሺህ ብር ያስቀጣል ተብሏል።"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "2026-12-10_tt_eritreadraft_q_en",
+  "headline": "English 6pm: young Eritreans reported fleeing into deserts to escape a widening military draft as tensions with Ethiopia grow; Southern zone order to mobilize men up to 70; BBC Tigrinya could not reach officials or verify accounts (Borkena, Dec 9, citing BBC; BBC original blocked, not independently verified). First TikTok on it. Read via subagent summary.",
+  "hook": "question",
+  "hot": true,
+  "lang": "en",
+  "slot": "6pm",
+  "status": "prepped for MG",
+  "caption": "Eritrea Ethiopia news: why are young Eritreans fleeing into deserts?\nBorkena, citing BBC reporting, says they are escaping a widening military draft as border tensions with Ethiopia grow. BBC Tigrinya says it could not reach Eritrean officials or independently verify the individual accounts.\nSource: Borkena, Dec 9, 2026.\n#Ethiopia #Eritrea #HornOfAfrica #HumanRights #news #worldnews #africa #breakingnews #fyp #foryou #viral\nWhat are you hearing from family in Eritrea?",
+  "voice_script": "Why are young Eritreans fleeing into the desert? Reports say they are escaping a widening military draft, as tensions with Ethiopia grow."
  }
 ]

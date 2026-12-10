@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-10_tt_eritreadraft_q_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "question",
+ "hot": true,
+ "kicker": "HUMAN RIGHTS · ERITREA",
+ "places": [],
+ "place_label": "ERITREA, NORTH OF ETHIOPIA",
+ "slides": [
+  {"title": "Why are young Eritreans fleeing into deserts?"},
+  {"text": "To escape a **widening military draft**, as tensions with **Ethiopia** grow, **Borkena** reports, citing BBC accounts."},
+  {"text": "In Eritrea's **Southern zone**, the report says, authorities ordered local officials to mobilize **men up to age 70**."},
+  {"text": "**BBC Tigrinya** says it could not reach **Eritrean officials** or independently verify the individual accounts."},
+  {"text": "**Protect civilians, choose dialogue.** What are you hearing from family in Eritrea? Follow for sourced updates."}
+ ],
+ "source": "Source: Borkena, Dec 9, 2026, citing BBC reporting (not independently verified)"
+}
