@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-10_sudanunrights_en",
+ "lang": "en",
+ "kicker": "OVERNIGHT · ETHIOPIA-SUDAN BORDER",
+ "places": ["gondar"],
+ "place_label": "AMHARA-SUDAN BORDER",
+ "slides": [
+  {"title": "Sudan takes border alarm to UN rights chief", "body": "Allegations, not verified facts."},
+  {"title": "A meeting in Geneva", "body": "Sudan's UN envoy Hassan Hamid Hassan raised alleged RSF troop build-ups in Ethiopia's Amhara region with UN rights chief Volker Türk on Sunday, Sudan's Foreign Ministry said."},
+  {"stat": "187", "body": "one-way attack drones Sudan says were launched from Ethiopia in 70 attacks, mid-February to late October. Not independently verified."},
+  {"title": "Ethiopia rejects the claims", "body": "Ethiopia denies preparing or facilitating aggression against Sudan. Türk cautioned against wider regional escalation, according to Sudan's ministry."},
+  {"title": "Prevent escalation. Protect civilians on both sides of the border.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Addis Standard, citing Sudan Tribune, Dec 10, 2026",
+ "card": {"title": "Sudan takes border alarm to UN rights chief", "body": "Addis Standard, Dec 10, 2026"}
+}
