@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-10_tt_janamora_h_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": false,
+ "kicker": "DROUGHT · AMHARA",
+ "places": ["gondar"],
+ "place_label": "JANAMORA, NORTH GONDAR",
+ "slides": [
+  {"title": "Janamora food rations cut: 15kg to 5kg"},
+  {"text": "In drought-hit **Janamora, Amhara**, rations were cut to **5kg per person** to stretch limited aid, an official told **Tikvah Ethiopia**."},
+  {"text": "Officials estimate **more than 130,000 people** there need help; the regional grain allocation reached **20,000**, Borkena reports."},
+  {"text": "In **Beyeda**, also in Amhara, officials say about **85% of expected harvests** were damaged and **91,000 people** need aid."},
+  {"text": "**Food aid must reach families.** What are you hearing from family in North Gondar? Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Borkena, Dec 8, 2026, citing officials via Tikvah Ethiopia (not independently verified)"
+}
