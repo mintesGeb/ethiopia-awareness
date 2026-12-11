@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-11_hrwshelling_en",
+ "lang": "en",
+ "kicker": "OVERNIGHT · SOUTHERN TIGRAY",
+ "places": ["alamata"],
+ "place_label": "ALAMATA & MAICHEW, TIGRAY",
+ "slides": [
+  {"title": "New report: shelling hit two Tigray towns", "body": "Human Rights Watch, Dec 11"},
+  {"stat": "62", "body": "civilians at least were killed or wounded when Ethiopian military and allied forces shelled Alamata and Maichew in late September, HRW says."},
+  {"stat": "44", "body": "civilians at least were killed by shelling in Alamata on Sept 26-27, residents and medical workers told HRW. A noon strike hit the busy market."},
+  {"title": "TPLF forces also faulted", "body": "HRW says they deployed in populated areas, used schools as bases and later shelled Alamata. Neither the government nor the TPLF responded."},
+  {"title": "Investigate all parties. Protect civilians.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Human Rights Watch, Dec 11, 2026",
+ "card": {"title": "New report: shelling hit two Tigray towns", "body": "Human Rights Watch, Dec 11, 2026"}
+}
