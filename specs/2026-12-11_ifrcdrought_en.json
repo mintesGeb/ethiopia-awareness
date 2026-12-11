@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-11_ifrcdrought_en",
+ "lang": "en",
+ "kicker": "DROUGHT & DISPLACEMENT · NATIONWIDE",
+ "places": [],
+ "place_label": "ACROSS ETHIOPIA",
+ "slides": [
+  {"title": "6 million hit by drought in Ethiopia", "body": "A new Red Cross appeal maps overlapping crises across seven regions."},
+  {"stat": "9.1 million", "body": "people face overlapping risks: hunger, displacement, flooding and disease, according to the IFRC"},
+  {"stat": "90+", "body": "drought-affected districts (woredas) across Amhara, Oromia, Tigray, South Ethiopia, Afar and Sidama"},
+  {"stat": "3.5 million", "body": "people in need in Tigray, the most of any region. Amhara: 2.68 million. Oromia: about 1.7 million."},
+  {"title": "Disease and hard choices", "body": "Cholera, malaria and measles are major concerns. Families are turning to irregular migration, child labour and child marriage."},
+  {"stat": "CHF 20M", "body": "sought by the IFRC to help 911,050 people, about one in ten of those in need"},
+  {"title": "Let aid reach every family in need.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Addis Standard, citing IFRC appeal, Dec 10, 2026",
+ "card": {"stat": "9.1 million", "title": "Ethiopians facing overlapping humanitarian risks", "body": "IFRC via Addis Standard, Dec 10, 2026"}
+}
