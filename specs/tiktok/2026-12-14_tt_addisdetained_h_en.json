@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-14_tt_addisdetained_h_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": false,
+ "kicker": "HUMAN RIGHTS · ADDIS ABABA",
+ "places": ["addis_ababa"],
+ "slides": [
+  {"title": "Addis: one politician freed, one still held"},
+  {"text": "Two opposition parties say police took an official from each in **Addis Ababa** on **Dec 7**, **without a summons**."},
+  {"text": "**EZEMA** says its official **Tariku Dinberu** was freed **Dec 12**, after about five days without a court appearance."},
+  {"text": "**NaMA's Ermias Tegegne** was **still held** as of Dec 13, reports say. No police statement was available."},
+  {"text": "**Did you know Ethiopia's constitution sets a 48-hour deadline to appear in court?** Follow for sourced updates."}
+ ],
+ "source": "Source: Borkena and DNE Africa, Dec 12; Meskerem, Dec 13, 2026"
+}
