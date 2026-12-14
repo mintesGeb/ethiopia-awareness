@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-14_puntlandmigrants_en",
+ "lang": "en",
+ "kicker": "MIGRATION · EASTERN ROUTE",
+ "places": [],
+ "place_label": "ETHIOPIA → RED SEA",
+ "slides": [
+  {"title": "Deported migrants left on Puntland's coast", "body": "Most were Ethiopian, according to Puntland's administration."},
+  {"title": "Arrived without notice", "body": "Migrants deported from Saudi Arabia and Yemen reached the Puntland coast on Saturday, its presidency said on Dec 13."},
+  {"title": "Unknown numbers, unknown condition", "body": "Puntland did not say how many people arrived, what state they are in, or who organised the transport."},
+  {"stat": "50,600", "body": "people estimated to have left Ethiopia on the Eastern Route in the first quarter of 2026"},
+  {"stat": "91%", "body": "of the 13,687 migrants recorded arriving in Yemen in July were Ethiopian, according to IOM figures"},
+  {"stat": "20,000+", "body": "journeys from Ethiopia toward Yemen recorded in about three weeks after Sept 10"},
+  {"title": "Protect migrants at every border.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Addis Standard, citing Puntland presidency & IOM, Dec 14, 2026",
+ "card": {"stat": "91%", "title": "of migrants arriving in Yemen in July were Ethiopian", "body": "IOM via Addis Standard, Dec 14, 2026"}
+}
