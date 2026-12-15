@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-15_wollostrike_en",
+ "lang": "en",
+ "kicker": "OVERNIGHT · WOLLO, AMHARA",
+ "places": ["dessie"],
+ "place_label": "NORTH & SOUTH WOLLO, AMHARA",
+ "slides": [
+  {"title": "Drone strike hits a health center in Wollo", "body": "Fighting returns to North and South Wollo"},
+  {"stat": "6 killed", "body": "and 7 wounded in a drone strike on Girana Health Center, Harbu woreda, North Wollo, on Saturday, per multiple sources cited by Ethiopia Observer."},
+  {"stat": "5", "body": "people harvesting crops were killed by artillery fire in Wereilu, South Wollo, on Friday, DW Amharic reported, citing local sources."},
+  {"title": "Main highway closed", "body": "Fighting around Chefe Robit continued through Monday, keeping the Dessie–Woldiya road closed, DW reported."},
+  {"title": "Not yet verified", "body": "The report does not say who operated the drone. No government or Fano response was reported. Figures are not independently confirmed."},
+  {"title": "Health facilities must be protected.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Ethiopia Observer (citing DW Amharic), Dec 15, 2026",
+ "card": {"stat": "6 killed", "title": "Drone strike hits a health center in Wollo", "body": "Girana Health Center, North Wollo, Saturday"}
+}
