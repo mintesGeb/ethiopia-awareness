@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-15_tt_moyaleaid_h_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": true,
+ "kicker": "AID ACCESS · MOYALE",
+ "places": ["borana"],
+ "slides": [
+  {"title": "$1M of aid sits stuck in Moyale"},
+  {"text": "**MSF** says shelter and household supplies worth about **$1 million** wait for **Kenyan approval** while about **60,000 displaced people** sleep outside or in classrooms."},
+  {"text": "MSF also reports **measles spreading** in the temporary sites; a **vaccination campaign** ran **Dec 9 to Dec 13**."},
+  {"text": "MSF told Mereja on **Dec 14** that approval is **still pending**. Kenya had not publicly replied as of **Dec 11**."},
+  {"text": "**What do families in Moyale need most right now?** Follow for sourced updates."}
+ ],
+ "source": "Source: MSF via Mereja Media (Dec 12, updated Dec 14, 2026), AFP; not independently verified",
+ "place_label": "MOYALE"
+}
