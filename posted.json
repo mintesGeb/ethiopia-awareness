@@ -3111,5 +3111,12 @@
   "headline": "skipped: Zapier connector failed to connect (CONNECT_TIMEOUT, ~25 min of retries); reel rendered but NOT published - UNICEF HAC 2027 Ethiopia appeal ($360.2M, 26.4% Tigray proxy GAM, 769,184 SAM children, 7.2M out of school); media/2026-12-15_unicefhac_en.mp4 + caption in specs/",
   "source": "UNICEF, Humanitarian Action for Children 2027: Ethiopia, Dec 2026",
   "url": "https://www.unicef.org/media/186761/file/2027-HAC-Appeal-Ethiopia.pdf"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "4pm",
+  "lang": "am",
+  "type": "skipped",
+  "headline": "skipped: Zapier connector sign-in refused (needs re-authorization in claude.ai connector settings); nothing published"
  }
 ]
