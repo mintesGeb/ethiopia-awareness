@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-15_unicefhac_en",
+ "lang": "en",
+ "kicker": "CHILDREN · AID APPEAL 2027",
+ "places": [],
+ "place_label": "ETHIOPIA",
+ "slides": [
+  {"title": "Ethiopia's children head into a harder 2027", "body": "UNICEF's new appeal, in numbers"},
+  {"stat": "$360.2M", "body": "what UNICEF says it needs in 2027 to reach 10 million people in Ethiopia, including 7.2 million children"},
+  {"stat": "26.4%", "body": "proxy acute malnutrition rate in screened areas of Tigray; 19% in Zone 1 of Afar"},
+  {"stat": "769,184", "body": "children with severe wasting UNICEF plans to admit for treatment"},
+  {"stat": "3.9M", "body": "people in Tigray who need emergency food assistance, UNICEF says, with 1.83 million needing water and sanitation help"},
+  {"stat": "7.2M", "body": "children estimated to have been out of school in 2025"},
+  {"title": "Keep aid reaching children in every region", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: UNICEF, Humanitarian Action for Children 2027: Ethiopia, Dec 2026",
+ "card": {"stat": "$360.2M", "title": "UNICEF's 2027 appeal for Ethiopia's children", "body": "UNICEF, Dec 2026"}
+}
