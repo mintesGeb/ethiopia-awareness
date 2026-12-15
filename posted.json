@@ -3102,5 +3102,14 @@
   "source": "Wazema Briefings Dec 15 2026; US Embassy Addis Ababa Dec 15 2026; Al Jazeera Nov 11 2026",
   "url": "https://wazema.substack.com/p/national-dialogue-commission-secretariat",
   "post_id": "105052697572360_1197792099496907"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "1pm",
+  "lang": "en",
+  "type": "skipped",
+  "headline": "skipped: Zapier connector failed to connect (CONNECT_TIMEOUT, ~25 min of retries); reel rendered but NOT published - UNICEF HAC 2027 Ethiopia appeal ($360.2M, 26.4% Tigray proxy GAM, 769,184 SAM children, 7.2M out of school); media/2026-12-15_unicefhac_en.mp4 + caption in specs/",
+  "source": "UNICEF, Humanitarian Action for Children 2027: Ethiopia, Dec 2026",
+  "url": "https://www.unicef.org/media/186761/file/2027-HAC-Appeal-Ethiopia.pdf"
  }
 ]
