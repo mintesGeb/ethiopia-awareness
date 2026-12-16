@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-16_tt_shireaid_h_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": false,
+ "kicker": "AID GAP · SHIRE, TIGRAY",
+ "places": ["shire"],
+ "slides": [
+  {"title": "New arrivals in Shire: no aid yet"},
+  {"text": "Displaced people from the **Badme area** told **DW Amharic** that newly arrived families have **received no emergency aid**."},
+  {"text": "About **750 household heads** registered at **one site in Shire**; a camp coordinator cited more than **900** from one woreda."},
+  {"text": "Some aid reached **Adi Hageray** on **Dec 13**; drought is also cited, and the caretaker administration had **no immediate comment**."},
+  {"text": "**Aid access for displaced families matters.** What would help new arrivals most? Follow for sourced updates."}
+ ],
+ "source": "Source: DW Amharic (Dec 14) via Mereja Media (Dec 15, 2026); not independently verified"
+}
