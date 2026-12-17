@@ -3153,5 +3153,12 @@
   "lang": "am",
   "type": "skipped",
   "headline": "skipped: Zapier connector sign-in refused (needs re-authorization in claude.ai connector settings); nothing published"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "7pm",
+  "lang": "en",
+  "type": "skipped",
+  "headline": "skipped: Zapier connector sign-in refused (needs re-authorization in claude.ai connector settings); nothing published"
  }
 ]
