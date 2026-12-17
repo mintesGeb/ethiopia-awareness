@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-17_tt_g7border_q_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "question",
+ "hot": true,
+ "kicker": "DIPLOMACY · ETHIOPIA-SUDAN BORDER",
+ "places": ["amhara"],
+ "slides": [
+  {"title": "Why are G7 envoys watching Ethiopia's Sudan border?"},
+  {"text": "In a joint statement on **Dec 16**, **G7 and partner envoys** voiced concern over reports of a **build-up along the Ethiopia-Sudan border**."},
+  {"text": "They urged **all parties** to avoid provocations and **urgently pursue dialogue** to reduce tensions, without naming anyone."},
+  {"text": "Sudan accuses Ethiopia of backing the RSF; **Addis Standard** says **Ethiopia rejects** the claims, which are **not independently established**."},
+  {"text": "**Protect civilians, choose dialogue.** What would calm the border region? Follow for sourced updates."}
+ ],
+ "source": "Source: Addis Standard via allAfrica; The Reporter (Dec 16, 2026)"
+}
