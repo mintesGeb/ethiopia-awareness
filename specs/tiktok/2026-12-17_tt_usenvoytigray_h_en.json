@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-17_tt_usenvoytigray_h_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": true,
+ "kicker": "US AID & DIALOGUE · TIGRAY",
+ "places": ["tigray"],
+ "slides": [
+  {"title": "US ambassador heads to Tigray; aid in focus"},
+  {"text": "The **US Embassy** says Ambassador **Ervin Massinga** will meet **caretaker officials, parties, faith leaders** and aid groups."},
+  {"text": "He will review US aid it calls **\"targeted and temporary\"** and link it to **safe, voluntary return** of displaced people."},
+  {"text": "The release names **inclusive dialogue, civilian protection** and religious freedom as keys to preventing **renewed displacement**."},
+  {"text": "**Protect civilians, keep aid flowing.** What should returns for displaced families look like? Follow for sourced updates."}
+ ],
+ "source": "Source: US Embassy Addis Ababa press release via allAfrica (Dec 15, 2026); no dates given"
+}
