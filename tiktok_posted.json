@@ -3222,5 +3222,16 @@
   "status": "prepped for MG",
   "caption": "Ethiopia press freedom news: 5 journalists face terrorism charges over Amhara coverage, CPJ says\nThe Committee to Protect Journalists says five Ethiopian reporters, Gobeze Sisay, Meskerem Abera, Genet Asmamaw, Dawit Begashaw and Abay Zewdu, await trial on terrorism charges punishable by death, tied to coverage of the Amhara conflict.\nCPJ counts 45 jailed journalists in sub-Saharan Africa. Borkena reported no government response; not independently verified.\nSource: Borkena, relaying CPJ, Dec 16, 2026.\n#Ethiopia #EthiopiaNews #PressFreedom #Amhara #CPJ #fyp #foryou #foryoupage #news #worldnews #africa\nWhat should a fair trial process look like?",
   "voice_script": "Five Ethiopian journalists face capital terrorism charges, the Committee to Protect Journalists says. They are awaiting trial over their Amhara conflict coverage."
+ },
+ {
+  "date": "2026-12-16",
+  "id": "2026-12-16_tt_today15_en",
+  "headline": "English daily recap Dec 16: IRC says Ethiopia third most at risk of worsening humanitarian crisis in 2027 (Addis Standard/allAfrica Dec 16, headline-level only); Addis Standard commentary on human cost of Moyale conflict (Dec 16, title only); Martin Plaut commentary on looming famine in Tigray/Amhara/Afar (Dec 16, title only, not independently verified). No overlap with noon Amharic recap. All fetches blocked this run; facts limited to what search results showed.",
+  "hook": "series",
+  "lang": "en",
+  "slot": "11pm",
+  "status": "prepped for MG",
+  "caption": "Ethiopia news today, Dec 16: IRC 2027 risk ranking, Moyale human cost, famine warning\nEthiopia is third among countries most at risk of a worsening humanitarian crisis in 2027, the IRC warns, citing renewed conflict, tensions with Eritrea and drought (Addis Standard). An Addis Standard commentary urges confronting the human cost of the Moyale conflict. Analyst Martin Plaut writes that famine looms in Tigray, Amhara and Afar (commentary, not independently verified).\nSource: Addis Standard, allAfrica, Martin Plaut, Dec 16, 2026.\n#Ethiopia #EthiopiaNews #EthiopiaToday #Moyale #Tigray #fyp #foryou #foryoupage #news #worldnews #africa #trending\nWhich story matters most to you?",
+  "voice_script": "Ethiopia is ranked third on the IRC's 2027 list of countries most at risk of a worsening humanitarian crisis, citing renewed conflict, tensions with Eritrea and drought."
  }
 ]
