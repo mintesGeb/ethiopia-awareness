@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-18_tt_tigrayrehire_h_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": true,
+ "kicker": "TIGRAY GOVERNANCE · CIVIL SERVICE",
+ "places": ["tigray"],
+ "slides": [
+  {"title": "Tigray opens civil service to some ex-officials"},
+  {"text": "Critical Threats reports that on **Dec 7**, Tigray's interim administration told offices to **reintegrate former TPLF-government officials**."},
+  {"text": "The condition: they must be **not aligned with the TPLF** and **not facing legal action**. Single source, not independently verified."},
+  {"text": "Talks led by federal overseer **Getachew Reda** ended **Dec 12**; he says the focus is **drought, returns of displaced people** and recovery."},
+  {"text": "**Protect civilians, choose dialogue.** What would help Tigray's families most right now? Follow for sourced updates."}
+ ],
+ "source": "Source: Critical Threats, Ethiopia War Security Review (Dec 15, 2026)"
+}
