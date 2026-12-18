@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-18_tt_ifrcregions_h_en",
+ "lang": "en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "kicker": "HUMANITARIAN NEEDS · TIGRAY, AMHARA, OROMIA",
+ "places": ["tigray", "amhara"],
+ "place_label": "TIGRAY · AMHARA · OROMIA",
+ "source": "Source: IFRC assessment; Addis Standard via allAfrica, Dec 10-11, 2026",
+ "slides": [
+  {"title": "Tigray tops Ethiopia's aid-need list: 3.5 million"},
+  {"text": "The IFRC counts **3.5 million people in need in Tigray**, the most of any region, reports Addis Standard."},
+  {"text": "Next come **Amhara with 2.68 million** and **Oromia with about 1.7 million**, per the same assessment."},
+  {"text": "Across **seven regions**, **9.1 million people** face overlapping risks; the Red Cross plans to reach **911,050**."},
+  {"text": "**Aid needs safe access for civilians.** Which region's needs do you hear about most? Follow for sourced updates from across Ethiopia."}
+ ],
+ "hook": "headline",
+ "hot": false
+}

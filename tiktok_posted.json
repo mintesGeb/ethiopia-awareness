@@ -3313,5 +3313,16 @@
   "status": "prepped for MG",
   "caption": "አማራ አፋር ድንበር ኢትዮጵያ፦ ተፈናቃይ ቤተሰቦች ስጋት ላይ\nቦርከና ዲሴምበር 17 እንደዘገበው፣ በአማራና አፋር ድንበር በተደጋጋሚ የሚከሰቱ ግጭቶች ተፈናቃይ ቤተሰቦችን ለአደጋ እያጋለጡ ነው፤ ዝርዝሩ በገለልተኛ ወገን አልተረጋገጠም። ፌውስ ኔት በ2027 መጀመሪያ በትግራይ፣ አማራና አፋር የተወሰኑ አካባቢዎች የድንገተኛ ደረጃ የምግብ እጦት እንደሚኖር ይጠብቃል። የተባበሩት መንግሥታት የስደተኞች ድርጅት ደግሞ በአማራ ያለው አለመረጋጋት ለተፈናቃዮች ምግብና እንክብካቤ እንዳይደርስ እንደሚገድብ ተናግሯል።\nምንጭ፦ Borkena፣ ዲሴምበር 17፤ FEWS NET እና Addis Standard፣ ዲሴምበር 9።\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #Afar #Amhara #fyp #foryou #news #worldnews #africa #viral\nተፈናቃዮች ምን ድጋፍ ያስፈልጋቸዋል ብላችሁ ታስባላችሁ?",
   "voice_script": "በአማራና አፋር ድንበር የሚደጋገሙ ግጭቶች ተፈናቃይ ቤተሰቦችን ስጋት ላይ ጥለዋል ሲል ቦርከና ዘግቧል። በሚቀጥለው ዓመት መጀመሪያ በአካባቢው የምግብ እጦት ሊባባስ ይችላል ተብሏል።"
+ },
+ {
+  "date": "2026-12-18",
+  "id": "2026-12-18_tt_ifrcregions_h_en",
+  "headline": "English 10am: IFRC assessment (Addis Standard via allAfrica, Dec 10-11) regional breakdown of 9.1M in need: Tigray 3.5M, Amhara 2.68M, Oromia ~1.7M; Red Cross plans to reach 911,050. Different angle from Dec 11 IFRC appeal video (7 days ago, English; regional breakdown, headline hook). Chosen as fallback: fresh Dec 16-17 stories already used (HRW migrants Amharic, G7 border, US envoy, TPLF) or casualty-focused (Rama); Borkena/allAfrica homepage/Addis Standard fetches blocked; allAfrica article read in full via subagent.",
+  "hook": "headline",
+  "lang": "en",
+  "slot": "10am",
+  "status": "prepped for MG",
+  "caption": "Tigray Amhara Oromia Ethiopia aid needs: where are the 9.1 million?\n\nThe IFRC counts 3.5 million people in need in Tigray, 2.68 million in Amhara and about 1.7 million in Oromia, reports Addis Standard. Across seven regions, 9.1 million face overlapping risks. The Red Cross plans to reach 911,050 people. Figures are as reported, not independently verified.\n\nSource: IFRC assessment; Addis Standard via allAfrica, Dec 10-11, 2026.\n\n#Ethiopia #Tigray #Amhara #Oromia #HumanitarianAid #RedCross #fyp #foryou #news #worldnews #africa #trending\n\nWhich region's needs do you hear about most?",
+  "voice_script": "Tigray tops Ethiopia's aid-need list. The Red Cross counts three and a half million people in need there, and nine point one million across seven regions."
  }
 ]
