@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-19_ircwatchlist_en",
+ "lang": "en",
+ "kicker": "HUMANITARIAN OUTLOOK · 2027",
+ "places": [],
+ "place_label": "ETHIOPIA",
+ "slides": [
+  {"title": "Ethiopia ranked 3rd most at-risk crisis for 2027", "body": "The IRC's new Emergency Watchlist"},
+  {"stat": "#3", "body": "of 20 countries the IRC sees at greatest risk of a worsening crisis in 2027, after Sudan and Yemen"},
+  {"stat": "750,000", "body": "people in Tigray still displaced, the IRC estimates, who would be hit hardest if fighting spreads"},
+  {"stat": "1 million", "body": "refugees already hosted by Ethiopia, while neighbours Sudan and South Sudan face crises of their own"},
+  {"title": "One of the driest seasons on record", "body": "The IRC says El Niño drought in 2026 sets up a below-average harvest in 2027"},
+  {"stat": "$1.1 billion", "body": "in aid the IRC estimates Ethiopia lost between 2023 and 2026, as it remains one of the deadliest countries for aid workers"},
+  {"title": "Protect civilians and keep aid moving", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: International Rescue Committee, Emergency Watchlist 2027, Dec 15 2026",
+ "card": {"stat": "#3", "title": "Ethiopia on the IRC's 2027 crisis watchlist", "body": "IRC, Dec 15 2026"}
+}
