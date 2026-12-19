@@ -3221,5 +3221,15 @@
     "lang": "am",
     "type": "skipped",
     "headline": "skipped: Zapier connector sign-in refused (needs re-authorization in claude.ai connector settings); nothing published"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "7pm",
+    "lang": "en",
+    "type": "card",
+    "headline": "Accountability: HRW (Dec 17) says apparent Ethiopian government drone strike in Rama, northern Tigray, Oct 30 killed 14 civilians gathering sorghum from a grain truck, at least 18 wounded; witnesses say no military presence (TPLF left days earlier); HRW calls it unlawfully indiscriminate, possible war crime; MoD no response to Dec 14 letter; HRW also cites TPLF abuses; urges investigation, compensation, AU/UN pressure on all parties",
+    "source": "Human Rights Watch, Dec 17 2026",
+    "url": "https://www.hrw.org/news/2026/12/17/ethiopia-drone-strike-in-tigray-kills-civilians",
+    "post_id": "105052697572360_1201514325791351"
   }
 ]
