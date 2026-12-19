@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-18_tt_today15_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "series",
+ "hot": true,
+ "kicker": "ETHIOPIA TODAY · 15 SEC",
+ "places": ["tigray"],
+ "slides": [
+  {"title": "Tigray's TPLF asks AU to rethink", "body": "Dec 18, 2026"},
+  {"text": "In a **Dec 16** statement, the **TPLF** asks the **AU Commission chair** to reconsider his welcome of Ethiopia's **constitutional amendments**."},
+  {"text": "**Critical Threats** reports Tigray's interim administration told offices on **Dec 7** to **reintegrate former officials** not aligned with the TPLF."},
+  {"text": "**Anadolu** reports a letter attributed to Ethiopia's Foreign Ministry seeks **direct talks with Eritrea** on **Red Sea access**. Not verified."},
+  {"text": "**Protect civilians, choose dialogue.** Back tomorrow at 11 PM. **Which story matters most to you?**"}
+ ],
+ "source": "Source: Addis Standard, Critical Threats, Anadolu (Dec 2026)"
+}
