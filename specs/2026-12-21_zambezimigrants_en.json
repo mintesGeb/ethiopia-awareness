@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-21_zambezimigrants_en",
+ "lang": "en",
+ "kicker": "MIGRATION · SOUTHERN ROUTE",
+ "places": [],
+ "place_label": "ETHIOPIA → ZAMBIA",
+ "slides": [
+  {
+   "title": "Zambezi: six Ethiopian migrants found dead",
+   "body": "Southern Zambia"
+  },
+  {
+   "stat": "7",
+   "body": "bodies recovered from the river in Kazungula District on Dec 14: six Ethiopians and one Zambian, police said"
+  },
+  {
+   "stat": "19 to 38",
+   "body": "the ages of the six Ethiopians, identified from ID cards found on them"
+  },
+  {
+   "title": "Others may have drowned",
+   "body": "A human leg was also recovered. Police believe the deaths happened on the night of Dec 12; the cause is under investigation."
+  },
+  {
+   "title": "Buried near the river",
+   "body": "Police said the bodies were badly decomposed and were buried in a nearby village. They suspect the Zambian man was helping the group cross."
+  },
+  {
+   "stat": "10",
+   "body": "Ethiopians were feared drowned in July when a canoe carrying 15 capsized on the Zambezi, Zambian officials said (AFP)"
+  },
+  {
+   "title": "Protect migrants on every route.",
+   "body": "Follow for sourced updates from across Ethiopia."
+  }
+ ],
+ "source": "Source: AP, citing Zambia Police, Dec 15, 2026; AFP, Jul 15, 2026",
+ "card": {
+  "stat": "7",
+  "title": "bodies recovered from the Zambezi, six of them Ethiopian migrants",
+  "body": "AP, Dec 15, 2026"
+ }
+}
