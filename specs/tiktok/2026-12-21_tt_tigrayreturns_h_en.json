@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-21_tt_tigrayreturns_h_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "question",
+ "hot": true,
+ "kicker": "DISPLACEMENT · TIGRAY",
+ "places": ["humera"],
+ "slides": [
+  {"title": "Who decides when Tigray's displaced go home?"},
+  {"text": "TPLF chairman **Debretsion Gebremichael** accuses the federal government of pressing displaced people to return to **Western Tigray** without **security guarantees**."},
+  {"text": "Tigray's interim administration says the federal government will **lead the returns** to **Welkait and Humera**, according to Addis Standard and BBC Amharic."},
+  {"text": "These accounts come second-hand via a news roundup and are **not independently verified**; no figures were given for returns."},
+  {"text": "**Voluntary, safe returns need guarantees.** What are you hearing from displaced families? Follow for sourced updates."}
+ ],
+ "source": "Source: Addis Standard, BBC Amharic via Ethiopia Observatory / Meskerem roundup, Dec 20, 2026"
+}
