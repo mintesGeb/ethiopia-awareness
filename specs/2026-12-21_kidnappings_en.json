@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-21_kidnappings_en",
+ "lang": "en",
+ "kicker": "KIDNAPPINGS · SOUTH ETHIOPIA & OROMIA",
+ "places": ["south", "oromia"],
+ "place_label": "KORE ZONE & ARSI ZONE",
+ "slides": [
+  {"title": "22 women seized on a market road", "body": "Kidnappings for ransom are hitting civilians"},
+  {"stat": "22", "body": "Women abducted this week on their way home from Arba Minch market, a Kore official told AFP. He blamed the OLA; the group was not quoted."},
+  {"stat": "15", "body": "Freed after three days, Mereja reported citing DW Amharic. Families paid 30,000 birr each. Seven were still missing. Not independently verified."},
+  {"stat": "1.1M birr", "body": "Paid by relatives of two bus passengers taken in Oromia's Arsi Zone. Gunmen later said both were killed, DW Amharic reported via Mereja."},
+  {"title": "Protect civilians on Ethiopia's roads and markets", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: AFP via Africanews, Dec 17; Mereja/DW Amharic, Dec 18-20, 2026",
+ "card": {"stat": "22", "title": "Women abducted on a market road in Kore Zone", "body": "AFP via Africanews, Dec 17, 2026"}
+}
