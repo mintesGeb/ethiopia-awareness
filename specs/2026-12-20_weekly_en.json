@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-20_weekly_en",
+ "lang": "en",
+ "kicker": "WEEKLY ROUNDUP · ACROSS ETHIOPIA",
+ "places": [],
+ "place_label": "ACROSS ETHIOPIA",
+ "slides": [
+  {"title": "This week across Ethiopia", "body": "Four sourced developments, Dec. 14-20"},
+  {"stat": "14", "title": "civilians killed in a drone strike in Rama, Tigray", "body": "HRW (Dec. 17) says the Oct. 30 strike was apparently by government forces and urges an independent investigation."},
+  {"stat": "6", "title": "killed in a drone strike on a North Wollo health center", "body": "Seven wounded at Girana Health Center on Dec. 12 (Ethiopia Observer, Dec. 15). Who carried it out was not stated."},
+  {"stat": "~110,000", "title": "migrants crossed into Yemen in 2025, 97% Ethiopian", "body": "HRW (Dec. 16) documents trafficker abuse and Saudi border-guard attacks on the Eastern Route."},
+  {"stat": "769,184", "title": "children with severe acute malnutrition", "body": "UNICEF's 2027 appeal for Ethiopia (Dec. 2026) seeks $360.2 million to reach 10 million people."},
+  {"title": "Protect civilians. Investigate abuses by all parties.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Sources: HRW, Ethiopia Observer, UNICEF · Dec 15-17, 2026"
+}
