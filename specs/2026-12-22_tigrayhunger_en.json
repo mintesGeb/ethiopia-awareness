@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-22_tigrayhunger_en",
+ "lang": "en",
+ "kicker": "FOOD SECURITY · TIGRAY",
+ "places": ["tigray"],
+ "slides": [
+  {"title": "Drought and war deepen Tigray's hunger", "body": "What the latest assessments show"},
+  {"stat": "3.9 million", "body": "People in Tigray estimated to need emergency food aid from September to December 2026, a joint mid-season assessment found."},
+  {"stat": "32%", "body": "Acute malnutrition found in screened host communities in a November 2026 assessment. In surveyed displacement sites it was 23%."},
+  {"stat": "252,500", "body": "Hectares of planted crops scorched, regional assessments reported, with near-total crop failure along the Tekeze River catchment."},
+  {"stat": "44%", "body": "Of Tigray's prime farmland was inaccessible in October, an assessment found, largely due to displacement from Western Tigray."},
+  {"stat": "72,000+", "body": "Residents of Atsbi district at risk of starvation, a local official told Tigrai TV. Seven hunger deaths were reported; not independently verified."},
+  {"title": "Open safe access for aid to every civilian", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Addis Standard via allAfrica, Dec 22, 2026",
+ "card": {"stat": "3.9 million", "title": "People in Tigray needing emergency food aid", "body": "Addis Standard via allAfrica, Dec 22, 2026"}
+}
