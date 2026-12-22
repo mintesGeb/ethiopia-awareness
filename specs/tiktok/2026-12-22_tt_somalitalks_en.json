@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-22_tt_somalitalks_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "question",
+ "hot": true,
+ "kicker": "ETHIOPIA · SOMALIA TALKS",
+ "places": ["addis_ababa"],
+ "slides": [
+  {"title": "Somalia's president flew to Addis. Why?"},
+  {"text": "Ethiopian state media ENA says PM **Abiy** received Somalia's president **Hassan Sheikh Mohamud** in **Addis Ababa** on **Dec 21** to discuss **bilateral ties**."},
+  {"text": "Garowe Online reports the talks **reportedly touched on tensions** in Somalia's **South West State**; this is **not independently verified**."},
+  {"text": "Garowe says **neither government** has disclosed details or announced any **outcome** of the meeting."},
+  {"text": "**Dialogue, not escalation.** What should both leaders prioritise for ordinary people? Follow for sourced updates."}
+ ],
+ "source": "Source: ENA (state media), Dec 21, 2026; Garowe Online, Dec 21, 2026"
+}

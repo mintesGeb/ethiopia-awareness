@@ -3611,5 +3611,17 @@
   "status": "prepped for MG",
   "caption": "የኢትዮጵያ ዜና ዛሬ፦ ኢትዮጵያ ከ2023 እስከ 2026 ግምታዊ 1.1 ቢሊዮን ዶላር የዕርዳታ ገንዘብ አጥታለች\nዓለም አቀፉ የነፍስ አድን ኮሚቴ (IRC) በዲሴምበር 15 ባወጣው የ2027 ዝርዝር ኢትዮጵያን በሰብዓዊ ስጋት ሦስተኛ ደረጃ አስቀምጧል። በ114 ወረዳዎች የድርቅ ማስጠንቀቂያ ዕርዳታ እንዲጀምር ያደረገ ሲሆን እነዚህ ቦታዎች 9.3 ሚሊዮን ሰዎች ይኖሩባቸዋል። የመኸር ምርትም ከአማካይ በታች እንደሚሆን ይጠበቃል።\nምንጭ፦ IRC Emergency Watchlist 2027፣ ዲሴምበር 15, 2026።\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #ዜና #Oromia #fyp #foryou #foryoupage #news #worldnews #africa #trending\nበአካባቢያችሁ የዝናቡና የምርቱ ሁኔታ እንዴት ነው?",
   "voice_script": "ኢትዮጵያ ከሁለት ሺህ ሃያ ሦስት እስከ ሁለት ሺህ ሃያ ስድስት አንድ ነጥብ አንድ ቢሊዮን ዶላር የዕርዳታ ገንዘብ አጥታለች ሲል የነፍስ አድን ኮሚቴ ገልጿል። ዘጠኝ ነጥብ ሦስት ሚሊዮን ሰዎች በድርቅ ማስጠንቀቂያ ወረዳዎች ይኖራሉ።"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "2026-12-22_tt_somalitalks_en",
+  "headline": "English 6pm hot story: Abiy received Somali President Hassan Sheikh Mohamud in Addis Ababa Dec 21 (ENA state media, via allAfrica Dec 22, read in full: discussed bilateral ties, no outcome); Garowe Online (Dec 21, read in full): talks reportedly touched on South West State tensions, neither government disclosed details. Troop/casualty claims from Somali Digest deliberately left out (single-source). Only previously in the Dec 22 noon Amharic recap, not a single-story video. Fresh Borkena/Addis Standard pages could not be opened this run.",
+  "hook": "question",
+  "hot": true,
+  "lang": "en",
+  "slot": "6pm",
+  "status": "prepped for MG",
+  "caption": "Ethiopia Somalia talks Addis Ababa: Somalia's president meets Abiy\nEthiopian state media ENA says PM Abiy Ahmed received Somali President Hassan Sheikh Mohamud in Addis Ababa on Dec 21 to discuss bilateral ties. Garowe Online reports the talks reportedly touched on tensions in Somalia's South West State; this is not independently verified. Neither government has disclosed details or announced an outcome.\nSource: ENA (state media), Garowe Online, Dec 21, 2026.\n#Ethiopia #Somalia #AddisAbaba #EthiopiaNews #HornOfAfrica #fyp #foryou #foryoupage #news #worldnews #africa #trending\nWhat should both leaders prioritise for ordinary people?",
+  "voice_script": "Somalia's president flew to Addis Ababa on Monday. Ethiopian state media says he and Prime Minister Abiy discussed bilateral ties; neither side has announced any outcome."
  }
 ]
