@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-22_tt_tigraydroughtfunding_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": false,
+ "kicker": "DROUGHT AID · TIGRAY",
+ "places": ["tigray"],
+ "slides": [
+  {"title": "Tigray needs $627M for drought. Has $3M."},
+  {"text": "The Rio Times reports Tigray's disaster commission plan needs **$626.8 million** for **3.7 million people** in **50 districts**, with **$3.38 million** secured."},
+  {"text": "It also reports FAO seeks **$50 million** to help **4.66 million people** through **March 2027**, across **114 districts** where early action was triggered."},
+  {"text": "FEWS NET expects **Crisis-level (IPC 3)** hunger through **January 2027**; the funding figures date from **August** and may have changed."},
+  {"text": "**Aid access and funding matter.** Which relief updates should we cover next? Follow for sourced updates."}
+ ],
+ "source": "Source: The Rio Times, Nov 24, 2026 (citing Tigray DRMC, FAO, FEWS NET)"
+}
