@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-22_gambella_en",
+ "lang": "en",
+ "kicker": "CIVILIAN SAFETY · GAMBELLA",
+ "places": ["gambela"],
+ "place_label": "GAMBELLA",
+ "slides": [
+  {"title": "A deadly weekend in Gambella", "body": "Residents say they fear targeted attacks"},
+  {"stat": "6+", "body": "People killed in separate incidents around Gambella on Dec 19-20, residents told Addis Standard. One said the toll may be higher."},
+  {"stat": "4", "body": "Victims buried together at a church in Gambella town on Dec 20, without individual identification, a resident said."},
+  {"title": "Weapons and protests banned", "body": "The regional security task force banned unauthorized demonstrations and carrying firearms or sharp objects, then announced an arrest. It gave no evidence."},
+  {"stat": "20+", "body": "Deaths in Gambella city since Oct 10, Addis Standard reported earlier. A night curfew has been in force since Nov 6."},
+  {"title": "Protect civilians in Gambella", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Addis Standard via allAfrica, Dec 21, 2026",
+ "card": {"stat": "6+", "title": "Killed in a weekend of violence around Gambella", "body": "Addis Standard via allAfrica, Dec 21, 2026"}
+}
