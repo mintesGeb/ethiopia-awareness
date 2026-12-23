@@ -3635,5 +3635,17 @@
   "status": "prepped for MG",
   "caption": "Ethiopia news today, Dec 22: new criminal law, Gambella protest ban, UN Secretary-General candidate in Addis Ababa\nBorkena reports Ethiopia's new Criminal Procedure and Evidence Law took effect Dec 21, replacing the 1961 code. Borkena also reports Gambella's security task force banned unauthorized protests and group movements in a Dec 19 statement, and that UAE candidate Lana Nusseibeh met AU and Ethiopian leaders in Addis Ababa.\nSource: Borkena, Dec 22, 2026.\n#Ethiopia #EthiopiaNews #EthiopiaToday #Gambella #AddisAbaba #fyp #foryou #foryoupage #news #worldnews #africa\nWhich of these stories matters most to you?",
   "voice_script": "Ethiopia's 1961 criminal code is replaced. A new law took effect December twenty-first. Also today: a protest ban in Gambella, and a UN Secretary-General candidate in Addis Ababa."
+ },
+ {
+  "date": "2026-12-23",
+  "id": "2026-12-23_tt_consult_h_am",
+  "headline": "Amharic 6am (not a fresh-hour story; most news sites blocked for fetching this run, so built from two articles read in full): Saudi Gazette (Dec 9, agencies; single-source figure, not independently verified) - government defends the constitutional amendments as the result of nationwide consultation with 220,000+ public representatives; Addis Standard via africa.com (Dec 17) - government says process was constitutional because Tigray's regional council is not operating, TPLF says it violates the constitution; amendments bring a constitutional court and executive presidency, Abiy expected to assume it in 2027. New angle (who was consulted vs who took part) vs Dec 3 English presidency video, Dec 6/22 Amharic council and proportional-seat videos, Dec 17 TPLF-AU video. Armed-group coalition part of the Saudi Gazette piece left out.",
+  "hook": "headline",
+  "lang": "am",
+  "slot": "6am",
+  "status": "prepped for MG",
+  "caption": "የሕገ መንግሥት ማሻሻያ ኢትዮጵያ፦ 220 ሺህ ተወካዮች ተመክረዋል፣ ትግራይ ግን አልተሳተፈችም።\nሳዑዲ ጋዜጣ እንደዘገበው፣ መንግሥት ማሻሻያው ከ220 ሺህ በላይ የሕዝብ ተወካዮች ጋር ከተደረገ ምክክር የመጣ ነው ይላል። አዲስ ስታንዳርድ እንደዘገበው፣ መንግሥት የትግራይ ምክር ቤት ሥራ ላይ ስለሌለ ሂደቱ ሕጋዊ ነው ሲል ሕወሓት ግን ሕገ መንግሥቱን የሚጥስ ነው ይላል። ቁጥሩ ከአንድ ምንጭ ነው፤ በገለልተኛ አካል አልተረጋገጠም።\nምንጭ፦ ሳዑዲ ጋዜጣ (ዲሴምበር 9)፣ አዲስ ስታንዳርድ (ዲሴምበር 17)።\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #ትግራይ #Tigray #fyp #foryou #foryoupage #viral #news #worldnews #africa\nሁሉም ወገን የሚሳተፍበት ውይይት እንዴት ሊሆን ይችላል?",
+  "voice_script": "220 ሺህ ተወካዮች ተመክረዋል ይላል መንግሥት፤ ትግራይ ግን አልተሳተፈችም። ሕወሓት ሂደቱን ይቃወማል፤ መንግሥት የትግራይ ምክር ቤት ሥራ ላይ የለም ይላል።",
+  "hot": false
  }
 ]
