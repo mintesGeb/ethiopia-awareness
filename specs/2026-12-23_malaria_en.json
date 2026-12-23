@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-23_malaria_en",
+ "lang": "en",
+ "kicker": "HEALTH · NATIONWIDE",
+ "places": [],
+ "slides": [
+  {"title": "Malaria: Ethiopia among the biggest increases", "body": "What WHO's World Malaria Report 2026 shows"},
+  {"title": "Nearly half of the world's cases", "body": "Nigeria, DR Congo and Ethiopia together accounted for nearly half of global malaria cases in 2025, and just over half of deaths, WHO says."},
+  {"stat": "8.1 million", "body": "Additional cases in Ethiopia's figures, nearly all of the global rise, Il Foglio reported. Partly a calendar effect: Ethiopia reports on a July-June year."},
+  {"stat": "20%", "body": "On a calendar-year basis, Ethiopia's cases peaked in 2024 and fell by around 20% in 2025, according to the same report."},
+  {"stat": "38%", "body": "Share of the money needed for malaria control that was funded worldwide in 2025, leaving a gap of almost $6 billion (WHO via Reuters)."},
+  {"title": "Vaccines and new threats", "body": "Ethiopia began malaria vaccination in 2025, WHO says. Conflict, displacement and extreme weather are disrupting health services, health agencies warn."},
+  {"title": "Keep health care within reach of every civilian", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: WHO World Malaria Report 2026; Reuters; Il Foglio, Dec 9, 2026",
+ "card": {"stat": "8.1 million", "title": "Additional malaria cases in Ethiopia's figures", "body": "WHO World Malaria Report 2026, via Il Foglio, Dec 9, 2026"}
+}
