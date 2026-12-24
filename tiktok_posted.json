@@ -3716,5 +3716,17 @@
   "hot": true,
   "caption": "ትግራይ ድርቅ ረሃብ ሕወሓት ኢትዮጵያ፦ ድርቁ ወደ ረሃብ እየተቀየረ ነው ተባለ\nአዲስ ስታንዳርድ እንደዘገበው፣ ሕወሓት በዲሴምበር 21 ባወጣው መግለጫ ድርቁ ወደ ረሃብ እየተቀየረ ነው ሲል አስጠንቅቆ ገለልተኛ የእርዳታ አቅርቦት ጠይቋል። ወደ 3.9 ሚሊዮን የትግራይ ነዋሪዎች አስቸኳይ የምግብ እርዳታ እንደሚፈልጉ ዘገባው ይጠቅሳል። ሕወሓት የፌዴራል መንግሥቱን ከበባና ኢኮኖሚያዊ ማዕቀብ ጥሏል ሲል ይከሳል፤ የመንግሥት ምላሽ በዘገባው አልተካተተም (ባለአንድ ምንጭ፣ በገለልተኛ ወገን አልተረጋገጠም)።\nምንጭ፦ Addis Standard via allAfrica፣ ዲሴምበር 22, 2026።\n#ኢትዮጵያ #Ethiopia #Tigray #ትግራይ #EthiopiaNews #fyp #foryou #foryoupage #news #worldnews #africa\nእርዳታ በፍጥነት እንዲደርስ ምን ያስፈልጋል?",
   "voice_script": "ሕወሓት በትግራይ ድርቁ ወደ ረሃብ እየተቀየረ ነው ሲል አስጠንቅቋል። አዲስ ስታንዳርድ እንደዘገበው፣ ወደ ሦስት ነጥብ ዘጠኝ ሚሊዮን ሰዎች አስቸኳይ የምግብ እርዳታ ይፈልጋሉ።"
+ },
+ {
+  "date": "2026-12-24",
+  "id": "2026-12-24_tt_elnino_h_en",
+  "headline": "English 10am humanitarian: Addis Standard via allAfrica (Dec 23, 2026, read in full via subagent; single outlet) - WMO Dec 22 outlook: exceptional El Niño peaks ~Jan 2027, effects well into 2027; parts of Ethiopia face worsening drought after below-average May-Oct 2026 rain; FEWS NET (cited) IPC 4 risk for parts of Tigray, Amhara, Afar early 2027. Deaths/TPLF claims left out.",
+  "hook": "headline",
+  "lang": "en",
+  "slot": "10am",
+  "status": "prepped for MG",
+  "hot": false,
+  "caption": "Ethiopia drought El Niño 2027 food security: WMO warns the drought may last into 2027\nThe WMO says an \"exceptional El Niño\" will peak around January 2027, and Addis Standard reports parts of Ethiopia face worsening drought after below-average rain from May to October 2026. FEWS NET, cited in the report, warns parts of Tigray, Amhara and Afar could reach Emergency (IPC 4) food insecurity in early 2027 (figures not independently verified by us).\nSource: Addis Standard, Dec 23, 2026.\n#Ethiopia #EthiopiaNews #Drought #ElNino #FoodSecurity #fyp #foryou #foryoupage #news #worldnews #africa\nHow is the drought affecting your area?",
+  "voice_script": "Ethiopia's drought may last into twenty twenty-seven. The World Meteorological Organization warns an exceptional El Niño will peak around January, with effects lasting well into the year."
  }
 ]
