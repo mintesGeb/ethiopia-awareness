@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-24_elnino_en",
+ "lang": "en",
+ "kicker": "CLIMATE & FOOD · NATIONWIDE",
+ "places": [],
+ "slides": [
+  {"title": "Drought in the north, floods in the south", "body": "UN weather agency warns El Niño's impact will last into 2027"},
+  {"title": "Peak expected in January 2027", "body": "The World Meteorological Organization called it \"an exceptional El Niño\" and said its effects will continue well into 2027."},
+  {"title": "Crop losses in the north", "body": "Below-average rain from May to October 2026 drove drought and crop losses in northern and central Ethiopia, Addis Standard reported."},
+  {"title": "Flood risk in the south", "body": "Heavy rain has already hit southern and southeastern Ethiopia, WMO says. More rain is likely in parts of East Africa in January-March 2027."},
+  {"stat": "3.9 million", "body": "People in Tigray estimated to need emergency food aid between September and December 2026 (joint mid-season assessment)."},
+  {"title": "Emergency hunger possible", "body": "FEWS NET warned parts of Tigray, Amhara and Afar could reach IPC Phase 4 (Emergency) in early 2027."},
+  {"title": "Early action and aid access save lives", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Addis Standard, citing WMO outlook, Dec 23, 2026",
+ "card": {"stat": "3.9 million", "title": "People in Tigray estimated to need emergency food aid", "body": "Addis Standard, Dec 23, 2026"}
+}
