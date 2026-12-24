@@ -3704,5 +3704,17 @@
   "status": "prepped for MG",
   "caption": "Ethiopia news today, Dec 23: Kenya court ruling on Ethiopian asylum seekers, WHO malaria report, OLF on constitution\nThe Reporter says Kenya's High Court voided a 2025 directive that suspended registration of Ethiopian and Eritrean asylum seekers. Reuters reports WHO's 2026 malaria report lists Ethiopia among the largest case increases in 2025. Addis Standard reports the OLF demands the constitutional amendments be withdrawn; the government cites a 4-year National Dialogue.\nSource: The Reporter, Addis Standard via allAfrica, Dec 22-23; Reuters, Dec 9.\n#Ethiopia #EthiopiaNews #EthiopiaToday #Kenya #Oromia #fyp #foryou #foryoupage #news #worldnews #africa\nWhich of these stories matters most to you?",
   "voice_script": "Ethiopia today in fifteen seconds. A Kenyan court cancels a block on Ethiopian asylum seekers; WHO lists Ethiopia among the biggest malaria increases; and the OLF rejects the constitutional changes."
+ },
+ {
+  "date": "2026-12-24",
+  "id": "2026-12-24_tt_tplffamine_h_am",
+  "headline": "Amharic 6am hot story: Addis Standard via allAfrica (Dec 22, 2026, read in full via subagent; single-source, not independently verified) - TPLF Dec 21 statement warns Tigray drought is developing into famine, calls for independently monitored aid delivery; joint mid-season assessment ~3.9M need emergency food aid; Oct assessment ~44% of prime cultivable land inaccessible; TPLF accuses federal government of siege/economic embargo, federal response not in the article. Deaths/child-harm detail (Atsbi) deliberately left out. Most other pages blocked this run.",
+  "hook": "headline",
+  "lang": "am",
+  "slot": "6am",
+  "status": "prepped for MG",
+  "hot": true,
+  "caption": "ትግራይ ድርቅ ረሃብ ሕወሓት ኢትዮጵያ፦ ድርቁ ወደ ረሃብ እየተቀየረ ነው ተባለ\nአዲስ ስታንዳርድ እንደዘገበው፣ ሕወሓት በዲሴምበር 21 ባወጣው መግለጫ ድርቁ ወደ ረሃብ እየተቀየረ ነው ሲል አስጠንቅቆ ገለልተኛ የእርዳታ አቅርቦት ጠይቋል። ወደ 3.9 ሚሊዮን የትግራይ ነዋሪዎች አስቸኳይ የምግብ እርዳታ እንደሚፈልጉ ዘገባው ይጠቅሳል። ሕወሓት የፌዴራል መንግሥቱን ከበባና ኢኮኖሚያዊ ማዕቀብ ጥሏል ሲል ይከሳል፤ የመንግሥት ምላሽ በዘገባው አልተካተተም (ባለአንድ ምንጭ፣ በገለልተኛ ወገን አልተረጋገጠም)።\nምንጭ፦ Addis Standard via allAfrica፣ ዲሴምበር 22, 2026።\n#ኢትዮጵያ #Ethiopia #Tigray #ትግራይ #EthiopiaNews #fyp #foryou #foryoupage #news #worldnews #africa\nእርዳታ በፍጥነት እንዲደርስ ምን ያስፈልጋል?",
+  "voice_script": "ሕወሓት በትግራይ ድርቁ ወደ ረሃብ እየተቀየረ ነው ሲል አስጠንቅቋል። አዲስ ስታንዳርድ እንደዘገበው፣ ወደ ሦስት ነጥብ ዘጠኝ ሚሊዮን ሰዎች አስቸኳይ የምግብ እርዳታ ይፈልጋሉ።"
  }
 ]
