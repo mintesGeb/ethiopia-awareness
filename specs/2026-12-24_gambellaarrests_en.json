@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-24_gambellaarrests_en",
+ "lang": "en",
+ "kicker": "SECURITY & RIGHTS · GAMBELLA",
+ "places": ["gambela"],
+ "place_label": "GAMBELLA",
+ "slides": [
+  {"title": "Gambella: a police chief detained", "body": "An update after last weekend's killings"},
+  {"title": "Acting commander arrested", "body": "The regional security task force said on Dec 22 it detained an acting woreda police commander, accusing him of tipping off suspects and helping them escape."},
+  {"stat": "30", "body": "Suspects in custody and under investigation, the task force said. It did not say whether formal charges have been filed."},
+  {"title": "Few details given", "body": "The task force did not link the officer to the Dec 19-20 killings. Addis Standard sources alleged security forces were involved in that violence."},
+  {"stat": "6+", "body": "People killed in separate incidents around Abobo and Elya Dura that weekend, local sources told Addis Standard."},
+  {"title": "Fair process, safe civilians", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Addis Standard via allAfrica, Dec 22, 2026",
+ "card": {"stat": "30", "title": "Suspects detained in Gambella security operation", "body": "Addis Standard via allAfrica, Dec 22, 2026"}
+}
