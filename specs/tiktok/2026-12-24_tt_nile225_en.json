@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-24_tt_nile225_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "number",
+ "hot": true,
+ "kicker": "NILE · ETHIOPIA & EGYPT",
+ "places": ["addis_ababa"],
+ "slides": [
+  {"stat": "$22.5 billion", "title": "Ethiopia's bill to Egypt over the Nile"},
+  {"text": "Ethiopia's water minister **Habtamu Itefa** says Egypt obstructed **more than 23 Nile water projects** and owes **over $22.5 billion**."},
+  {"text": "Addis Standard says the ministry gave **no detailed breakdown** of the figure; Al Jazeera says it comes from an **unpublished draft study**."},
+  {"text": "Al Jazeera reports **no official response from Cairo**; a researcher calls the claim a possible **political bargaining chip**."},
+  {"text": "**Dialogue, not escalation.** Follow for sourced updates. **Can the Nile talks restart?**"}
+ ],
+ "source": "Source: Addis Standard, Al Jazeera (Dec 22-24, 2026)"
+}
