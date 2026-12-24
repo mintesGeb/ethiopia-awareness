@@ -3739,5 +3739,17 @@
   "status": "prepped for MG",
   "caption": "የኢትዮጵያ ዜና ዛሬ፣ ዲሴምበር 24፡ የሱዳን ድንበር ክስ፣ የኤል ኒኞ ማስጠንቀቂያ፣ የኬንያ ፍርድ ቤት ውሳኔ\n• ኢትዮጵያ በሱዳን ድንበር የቀረበባትን ክስ አስተባበለች፤ ለሁሉን አቀፍ የሱዳን ውይይት ዝግጁ መሆኗን ገልጻለች (ከአንድ ምንጭ፣ በገለልተኛ ወገን አልተረጋገጠም)።\n• የዓለም ሜትሮሎጂ ድርጅት ልዩ የኤል ኒኞ ክስተት በጃንዋሪ 2027 ከፍተኛ ደረጃ እንደሚደርስ አስጠንቅቋል።\n• የኬንያ ከፍተኛ ፍርድ ቤት የኢትዮጵያውያንና ኤርትራውያን ጥገኝነት ጠያቂዎችን ምዝገባ ያገደውን የ2025 መመሪያ ሽሯል።\nምንጭ፦ Borkena, Addis Standard, The Reporter (ዲሴምበር 23-24, 2026)\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #ዜና #Sudan #fyp #foryou #foryoupage #news #worldnews #africa\nከሦስቱ ዜናዎች የትኛውን ይበልጥ ትከታተላላችሁ?",
   "voice_script": "ኢትዮጵያ በሱዳን ድንበር የቀረበባትን ክስ አስተባብላለች። ዛሬ ሦስት ዋና ዋና ዜናዎችን በአስራ አምስት ሰከንድ እንመልከት።"
+ },
+ {
+  "date": "2026-12-24",
+  "id": "2026-12-24_tt_senateborder_q_am",
+  "headline": "Amharic 2pm (Facebook story from Dec 23 7pm rewritten for TikTok; page fetching was blocked this run so facts come from the Facebook log entry, read in full earlier): US Senate Foreign Relations Committee Sens. Risch & Coons Dec 21 statement 'deeply concerned' about military buildup on the Ethiopia-Sudan border, urge foreign actors to stop facilitating Sudan conflict, no country named; Sudan army closes 265-km border stretch (Addis Standard Dec 23); Sudan accuses Ethiopia, Ethiopia denies, unverified; no clashes reported. Different from noon recap lead (PMO denial) and from Dec 17 G7 envoys video.",
+  "hook": "question",
+  "hot": true,
+  "lang": "am",
+  "slot": "2pm",
+  "status": "prepped for MG",
+  "caption": "የአሜሪካ ሴናተሮች ስለ ኢትዮጵያ–ሱዳን ድንበር ምን አሉ? ኢትዮጵያ ሱዳን ድንበር ዜና\nየአሜሪካ ሴኔት ሴናተሮች ሪሽና ኩንስ በዲሴምበር 21 መግለጫቸው በኢትዮጵያና ሱዳን ድንበር ስላለው ወታደራዊ ክምችት መጨነቃቸውን ገልጸዋል። የውጭ አካላት የሱዳንን ግጭት ማገዝ እንዲያቆሙ ጠይቀዋል፤ ማንኛውንም አገር በስም አልጠቀሱም። ሱዳን ክስ ስታቀርብ ኢትዮጵያ ታስተባብላለች፤ ክሱ በገለልተኛ ወገን አልተረጋገጠም።\nምንጭ፦ US Senate Foreign Relations Committee (ዲሴምበር 21, 2026)፣ Addis Standard (ዲሴምበር 23, 2026)።\n#ኢትዮጵያ #Ethiopia #Sudan #EthiopiaNews #ዜና #fyp #foryou #foryoupage #news #worldnews #africa #trending\nከድንበር አካባቢ ምን ሰማችሁ?",
+  "voice_script": "ሁለት የአሜሪካ ሴናተሮች ስለ ኢትዮጵያና ሱዳን ድንበር ምን አሉ? ድንበር አካባቢ ስላለው ወታደራዊ ክምችት መጨነቃቸውን ገልጸው፣ የውጭ አካላት የሱዳንን ግጭት ማገዝ እንዲያቆሙ ጠይቀዋል።"
  }
 ]
