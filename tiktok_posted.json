@@ -3774,5 +3774,17 @@
   "status": "prepped for MG",
   "caption": "Ethiopia news today, Dec 24: Nile $22.5bn demand on Egypt, Tigray famine warning, Sudan border closure.\nAddis Standard reports Ethiopia's water minister demands over $22.5bn from Egypt, which had not responded. The TPLF warns Tigray's drought could become famine, citing 3.9 million people needing food aid. Sudan's army closed a 265 km border stretch; Ethiopia denies any attacks. Claims are attributed, not independently verified.\nSource: Addis Standard via allAfrica, Dec 22-23; Al Jazeera, Dec 22.\n#Ethiopia #EthiopiaNews #EthiopiaToday #Nile #Tigray #fyp #foryou #news #worldnews #africa #trending\nWhich of these stories matters most to you?",
   "voice_script": "Ethiopia demands twenty-two point five billion dollars from Egypt over the Nile. Also today: a famine warning for Tigray, and a closed border with Sudan."
+ },
+ {
+  "date": "2026-12-25",
+  "id": "2026-12-25_tt_aidstop_h_am",
+  "headline": "Amharic 6am hot humanitarian story: Wazema Radio (Dec 24, 2026, read in full via subagent; single source citing anonymous sources, no government confirmation in the article, not independently verified; Borkena Telegram relayed a similar claim Dec 24) - Ethiopia reportedly preparing to stop receiving foreign humanitarian aid from Jan 2027; article cites UNICEF ~3.9M in Tigray needing urgent food aid. Deaths/armed-group claims left out.",
+  "hook": "headline",
+  "lang": "am",
+  "slot": "6am",
+  "status": "prepped for MG",
+  "hot": true,
+  "caption": "የውጭ እርዳታ ኢትዮጵያ ጃንዋሪ 2027፦ ኢትዮጵያ እርዳታ መቀበል ልታቆም ነው ተብሏል\nዋዜማ ራዲዮ በስም ያልተጠቀሱ ምንጮችን ጠቅሶ እንደዘገበው፣ ኢትዮጵያ ከጃንዋሪ 2027 ጀምሮ የውጭ ለጋሾችንና ዓለም አቀፍ ድርጅቶችን እርዳታ መቀበል ልታቆም ነው። በዘገባው የመንግሥት ማረጋገጫ ወይም ምላሽ አልተካተተም፤ ዘገባው ባለአንድ ምንጭ ሲሆን በገለልተኛ ወገን አልተረጋገጠም። ዘገባው ዩኒሴፍ ወደ 3.9 ሚሊዮን የትግራይ ነዋሪዎች አስቸኳይ የምግብ እርዳታ እንደሚሹ ማስታወቁን ይጠቅሳል።\nምንጭ፦ Wazema Radio፣ ዲሴምበር 24, 2026።\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #HumanitarianAid #ዜና #fyp #foryou #foryoupage #news #worldnews #africa\nእርዳታ ለሁሉም ተረጂዎች እንዲደርስ ምን ያስፈልጋል?",
+  "voice_script": "ኢትዮጵያ ከጃንዋሪ ጀምሮ የውጭ እርዳታ መቀበል ልታቆም ነው ተብሏል። ዋዜማ ራዲዮ ስማቸው ያልተጠቀሰ ምንጮችን ጠቅሶ ዘግቧል፤ መንግሥት ግን እስካሁን አላረጋገጠም።"
  }
 ]
