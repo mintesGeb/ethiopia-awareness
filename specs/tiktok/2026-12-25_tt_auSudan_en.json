@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-25_tt_auSudan_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": false,
+ "kicker": "DIPLOMACY · ETHIOPIA & SUDAN",
+ "places": ["addis_ababa"],
+ "slides": [
+  {"title": "African Union steps into Ethiopia–Sudan tensions"},
+  {"text": "AU Commission chair **Mahmoud Ali Youssouf** welcomed **\"signs of de-escalation\"** and urged both governments to **build on them**."},
+  {"text": "Sudan's government claims **Ethiopia** has backed the **Rapid Support Forces**; **Ethiopia denies** it."},
+  {"text": "**Abiy Ahmed** reaffirmed support for **Sudan's sovereignty** and said Ethiopia is ready to **host a Sudanese dialogue**."},
+  {"text": "**Protect civilians, choose dialogue.** Follow for sourced updates. **Can talks keep tensions down?**"}
+ ],
+ "source": "Source: Xinhua, state media (Dec 25, 2026)"
+}
