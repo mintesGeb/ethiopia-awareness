@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-25_aidgap_en",
+ "lang": "en",
+ "kicker": "AID FUNDING · NATIONWIDE",
+ "places": [],
+ "slides": [
+  {"title": "Ethiopia's child aid appeal: 69% unfunded", "body": "UNICEF's latest report, covering September and October 2026"},
+  {"stat": "$277.6M", "body": "Funding gap at the end of October in UNICEF's $401.5 million 2026 appeal for children in Ethiopia."},
+  {"stat": "107,079", "body": "Children with severe acute malnutrition admitted for treatment in September and October alone."},
+  {"stat": "34%", "body": "Of the year's safe-water target reached by end-October: 1.22 million of 3.57 million people."},
+  {"stat": "3.9 million", "body": "People in Tigray who need emergency food assistance, the report says. More than 3.5 million need aid in Amhara."},
+  {"title": "Report: new limits on foreign aid?", "body": "Wazema (Dec 24), citing unnamed sources, says licences for foreign aid groups may stop from January. No official confirmation; not independently verified."},
+  {"title": "Humanitarian access saves lives", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Ethiopian Business Review (UNICEF report), Dec 18; Wazema, Dec 24, 2026",
+ "card": {"stat": "69%", "title": "of UNICEF's 2026 child aid appeal for Ethiopia unfunded", "body": "Ethiopian Business Review, Dec 18, 2026"}
+}
