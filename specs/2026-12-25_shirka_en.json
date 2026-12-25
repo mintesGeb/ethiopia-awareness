@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-25_shirka_en",
+ "lang": "en",
+ "kicker": "ATTACK ON CIVILIANS · ARSI, OROMIA",
+ "places": ["oromia"],
+ "place_label": "SHIRKA, ARSI, OROMIA",
+ "slides": [
+  {"title": "Overnight: deadly attack on an Arsi village", "body": "Shirka woreda, Oromia, Thursday Dec 24"},
+  {"stat": "5", "body": "At least five people were killed early Thursday in Zenbaba kebele, Shirka woreda, residents and eyewitnesses told DW Amharic."},
+  {"title": "Civilians among the dead", "body": "A resident said four of the victims were civilians. A local militia member was also reported killed. Reports say all were Orthodox Christians."},
+  {"title": "Homes burned, cattle taken", "body": "An eyewitness said five farmers' homes were burned and livestock was driven off. Officials have not confirmed this."},
+  {"title": "Blame and silence", "body": "Victims' families blamed the OLA, which has not commented. Shirka's chief administrator declined to comment to DW Amharic."},
+  {"stat": "40+", "body": "People killed in Shirka in October, residents said. Thursday's toll has not been independently verified."},
+  {"title": "Protect civilians. Investigate independently.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: DW Amharic via Mereja, Dec 25, 2026",
+ "card": {"stat": "5", "title": "Killed in attack in Shirka, Arsi", "body": "DW Amharic via Mereja, Dec 25, 2026"}
+}
