@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-25_tt_unicefgap_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "number",
+ "hot": false,
+ "kicker": "AID · ETHIOPIA",
+ "places": [],
+ "slides": [
+  {"stat": "69%", "title": "of UNICEF's Ethiopia child appeal is unfunded"},
+  {"text": "UNICEF's **2026 Ethiopia appeal** asks for **$401.5 million**; the gap at end-October was **$277.6 million**, Ethiopian Business Review reports."},
+  {"text": "The same UNICEF report says **107,079 children** were admitted for severe malnutrition treatment in **September–October**."},
+  {"text": "On safe water, UNICEF reports **34%** of its target met: **1.22 million** against **3.57 million**."},
+  {"text": "**Aid access matters most.** Follow for sourced updates. **Which need worries you most?**"}
+ ],
+ "source": "Source: Ethiopian Business Review, citing UNICEF (Dec 18, 2026)"
+}
