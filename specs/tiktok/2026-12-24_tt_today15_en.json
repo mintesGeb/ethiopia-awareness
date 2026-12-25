@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-24_tt_today15_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "series",
+ "hot": true,
+ "kicker": "ETHIOPIA TODAY · 15 SEC",
+ "places": [],
+ "slides": [
+  {"title": "Ethiopia demands $22.5bn from Egypt", "body": "Dec 24, 2026"},
+  {"text": "Addis Standard reports Ethiopia's water minister accuses Egypt of obstructing **23 water projects**; Egypt had not responded, and the figures are **not independently verified**."},
+  {"text": "Addis Standard reports the **TPLF** warns **Tigray** drought could become famine, citing **3.9 million** people needing emergency food aid; the federal response is not reported."},
+  {"text": "Addis Standard reports **Sudan's army closed** a **265 km** stretch of its border with Ethiopia; **Ethiopia denies** any attacks, and no clashes are reported."},
+  {"text": "**Protect civilians, choose dialogue.** Back tomorrow at 11 PM. **Which of these stories matters most to you?**"}
+ ],
+ "source": "Source: Addis Standard via allAfrica (Dec 22-23); Al Jazeera (Dec 22)"
+}
