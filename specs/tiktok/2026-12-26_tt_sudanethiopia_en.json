@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-26_tt_sudanethiopia_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": true,
+ "kicker": "DIPLOMACY · ETHIOPIA & SUDAN",
+ "places": ["addis_ababa"],
+ "slides": [
+  {"title": "Sudan accuses Ethiopia. Ethiopia says no."},
+  {"text": "Sudan's Foreign Minister **Mohieddin Salem** called it **\"aggression\"** and urged **international intervention** to prevent escalation."},
+  {"text": "Ethiopia's Foreign Ministry **\"categorically rejected\"** any link to the **RSF** and asked Sudan's army to **expel armed groups**."},
+  {"text": "Ethiopia urged an **immediate ceasefire** in Sudan and offered its **\"good offices\"** for talks. Claims are **not independently verified**."},
+  {"text": "**Protect civilians, choose dialogue.** Follow for sourced updates. **Can talks calm the border?**"}
+ ],
+ "source": "Source: Al Jazeera, Capital Ethiopia (Dec 26, 2026)"
+}
