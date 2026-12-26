@@ -3820,5 +3820,16 @@
   "status": "prepped for MG",
   "caption": "Ethiopia aid funding gap: 69% of UNICEF's Ethiopia child appeal is unfunded\nUNICEF's 2026 Ethiopia appeal asks for $401.5 million; the gap at the end of October was $277.6 million, Ethiopian Business Review reports. The same UNICEF report says 107,079 children were admitted for severe malnutrition treatment in September-October. Single outlet, not freshly re-verified.\nSource: Ethiopian Business Review, citing UNICEF, Dec 18, 2026.\n#Ethiopia #EthiopiaNews #UNICEF #HumanitarianAid #fyp #foryou #foryoupage #news #worldnews #africa\nWhich need worries you most?",
   "voice_script": "Sixty-nine percent of UNICEF's Ethiopia child appeal is unfunded. That is a gap of two hundred seventy-seven million dollars at the end of October."
+ },
+ {
+  "date": "2026-12-25",
+  "id": "2026-12-25_tt_today15_en",
+  "headline": "11pm English daily recap Dec 25: (1) Sudan asks AU for emergency PSC session + fact-finding mission, Ethiopia denies any role (Al Jazeera/Reuters Dec 25, from the repo's 7pm Facebook log entry; page fetching blocked this run so not freshly re-verified); (2) Metema Yohannes crossing closed, residents moving to Shehdi/Kokit (Ethiopia Observer citing BBC, Dec 25; single outlet; this is the ONE overlap with the noon Amharic recap); (3) UNICEF 2026 Ethiopia appeal 69% unfunded, $277.6M gap at end-Oct (Ethiopian Business Review citing UNICEF, Dec 18; same facts as the 6pm video, recap exempt). Fresh primary pages (Addis Standard, Borkena, t.me, Reporter) were blocked this run. Casualty/armed-group claims skipped.",
+  "hook": "series",
+  "lang": "en",
+  "slot": "11pm",
+  "status": "prepped for MG",
+  "caption": "Ethiopia news today, Dec 25: Sudan asks African Union to probe Ethiopia border, Metema crossing closed, UNICEF funding gap.\nAl Jazeera reports Sudan asked the African Union for an emergency session and a fact-finding mission; Ethiopia denies any role. Ethiopia Observer, citing BBC, reports the Metema Yohannes crossing is closed. Ethiopian Business Review reports 69% of UNICEF's 2026 Ethiopia appeal is unfunded. Claims are attributed and not independently verified.\nSource: Al Jazeera, Ethiopia Observer (citing BBC), Dec 25; Ethiopian Business Review (citing UNICEF), Dec 18, 2026.\n#Ethiopia #EthiopiaNews #EthiopiaToday #Sudan #Metema #fyp #foryou #foryoupage #news #worldnews #africa #trending\nWhich of these stories matters most to you?",
+  "voice_script": "Sudan asks the African Union to look into the Ethiopia border. Ethiopia denies any role. Also today: the Metema crossing is closed, and UNICEF's Ethiopia appeal is sixty-nine percent unfunded."
  }
 ]
