@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-26_refugeefood_en",
+ "lang": "en",
+ "kicker": "REFUGEES · TIGRAYANS IN EASTERN SUDAN",
+ "places": ["tigray"],
+ "place_label": "TIGRAYAN REFUGEES IN EASTERN SUDAN",
+ "slides": [
+  {"title": "Food aid cut for Tigrayan refugees in Sudan", "body": "Tigray regional government statement, Dec 25"},
+  {"stat": "70,000+", "body": "Tigrayan refugees in eastern Sudan have lost WFP food aid, Tigray's regional government said in a Dec 25 statement."},
+  {"title": "Six years displaced", "body": "They fled the war that began in Tigray in November 2020. Camps named include Um Rakuba and Tunaydbah, in an area now hit by Sudan's own war."},
+  {"title": "No explanation yet", "body": "The statement says WFP aid continues elsewhere in Sudan. WFP has not publicly explained the reported cut, but has reported funding-driven cuts across Sudan."},
+  {"title": "Keep food reaching refugees. Protect civilians.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Eastleigh Voice; Dawan Africa, Dec 26, 2026",
+ "card": {"stat": "70,000+", "title": "Tigrayan refugees in Sudan said to lose WFP food aid", "body": "Eastleigh Voice, Dec 26, 2026"}
+}
