@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-26_telemtdrought_en",
+ "lang": "en",
+ "kicker": "DROUGHT · NORTH GONDAR, AMHARA",
+ "places": ["gondar"],
+ "place_label": "TELEMT (DEJACH MEDA), NORTH GONDAR",
+ "slides": [
+  {"title": "Drought empties villages in North Gondar", "body": "Dejach Meda (Telemt) woreda, Amhara region"},
+  {"stat": "1,200", "body": "Households once lived in Dereba kebele. Its administrator told DW Amharic almost all have fled, and only a handful remain."},
+  {"stat": "2-3 a day", "body": "People dying in the area, according to the same kebele administrator. Rabies deaths add to the toll. Not independently verified."},
+  {"stat": "700", "body": "Household heads have left neighbouring Negade Megenagna kebele in search of food and work, its administrator said."},
+  {"title": "Leaving with nowhere to go", "body": "A couple from Agata kebele told DW Amharic they ran out of food and left home for an unfamiliar destination."},
+  {"title": "Food and water must reach drought-hit families", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Ethiopia Observer (citing DW Amharic), Dec 23, 2026",
+ "card": {"stat": "1,200", "title": "households in one North Gondar kebele; almost all have fled drought", "body": "Ethiopia Observer / DW Amharic, Dec 23, 2026"}
+}
