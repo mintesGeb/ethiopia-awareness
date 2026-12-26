@@ -3855,5 +3855,17 @@
   "caption": "Tigray refugees Sudan food aid WFP Ethiopia: Tigray says aid to 70,000+ refugees stopped\nTigray's regional government says, in a statement dated Dec 25, that the UN World Food Programme stopped food aid to more than 70,000 Tigrayan refugees in eastern Sudan, including camps at Um Rakuba and Tunaydbah. It asks WFP for an immediate explanation. No WFP response was reported; Kenya Today notes WFP faces severe funding shortfalls. Not independently verified.\nSource: Kenya Today, Dec 26, 2026.\n#Ethiopia #Tigray #Sudan #WFP #EthiopiaNews #fyp #foryou #foryoupage #news #worldnews #africa\nWho should explain aid cuts to refugees?",
   "voice_script": "Tigray's regional government says food aid to more than seventy thousand Tigrayan refugees in Sudan has stopped. No response from the World Food Programme has been reported.",
   "hot": false
+ },
+ {
+  "date": "2026-12-26",
+  "id": "2026-12-26_tt_today15_am",
+  "headline": "Amharic daily recap Dec 26 (noon): (1) Sudan asks AU for emergency PSC session + fact-finding mission, Ethiopia says neutral/denies (Al Jazeera/Reuters Dec 25, via repo Facebook log); (2) Tigray regional govt says WFP stopped aid to 70,000+ Tigrayan refugees in Sudan, WFP no response, unverified (Eastleigh Voice Dec 26, via repo log); (3) Marsabit commissioner gives Ethiopians in Kenyan school shelters 10 days to leave (Guardian Dec 22, via repo log; older than 24h but newly used). Live page fetching (Al Jazeera, Guardian, Eastleigh, Addis Standard, Borkena, Reliefweb) was blocked this run, so facts rest on the repo's earlier-verified log entries, not re-read. Casualty/armed-group items skipped.",
+  "hook": "series",
+  "lang": "am",
+  "slot": "12pm",
+  "status": "prepped for MG",
+  "caption": "የኢትዮጵያ ዜና ዛሬ፣ ዲሴምበር 26፦ ሱዳን ለአፍሪካ ኅብረት አመለከተች፣ የትግራይ ስደተኞች እርዳታ፣ የኬንያ ትምህርት ቤት መጠለያዎች\nአልጀዚራ እንደዘገበው ሱዳን የአፍሪካ ኅብረት አስቸኳይ ስብሰባና የማጣራት ተልዕኮ ጠይቃለች፤ ኢትዮጵያ ገለልተኛ መሆኗን ገልጻ ሚና እንደሌላት ትናገራለች።\nየትግራይ ክልላዊ መንግሥት የዓለም ምግብ ፕሮግራም በሱዳን ለሚገኙ ከ70,000 በላይ የትግራይ ስደተኞች እርዳታ አቋርጧል ብሏል (ያልተረጋገጠ)።\nዘ ጋርዲያን እንደዘገበው የኬንያ ማርሳቢት ኮሚሽነር በትምህርት ቤቶች የተጠለሉ ኢትዮጵያውያን በ10 ቀናት ውስጥ እንዲለቁ ጠይቀዋል።\nምንጭ፦ Al Jazeera (ዲሴምበር 25)፣ Eastleigh Voice (ዲሴምበር 26)፣ The Guardian (ዲሴምበር 22)።\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #ዜና #Sudan #fyp #foryou #foryoupage #news #worldnews #africa #trending\nከሦስቱ ዜናዎች የትኛውን ይበልጥ ትከታተላላችሁ?",
+  "voice_script": "ሱዳን ጉዳዩን ለአፍሪካ ኅብረት አቅርባለች፤ ኢትዮጵያ ሚና የለኝም ትላለች። በተጨማሪም የትግራይ ስደተኞች እርዳታ ተቋርጧል መባሉንና በኬንያ የተጠለሉ ኢትዮጵያውያን እንዲለቁ መጠየቃቸውን እንዘግባለን።",
+  "hot": true
  }
 ]
