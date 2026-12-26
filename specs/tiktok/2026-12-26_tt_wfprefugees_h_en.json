@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-26_tt_wfprefugees_h_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": false,
+ "kicker": "AID · TIGRAY REFUGEES IN SUDAN",
+ "places": ["tigray"],
+ "slides": [
+  {"title": "Tigray says food aid to 70,000 refugees stopped"},
+  {"text": "In a statement dated **Dec 25**, Tigray's regional government says the **UN World Food Programme** stopped food aid to **70,000+ Tigrayan refugees** in **eastern Sudan**."},
+  {"text": "The statement names camps including **Um Rakuba** and **Tunaydbah**, and says about **half the refugees are children**."},
+  {"text": "It asks WFP for **an immediate explanation** and urges the **UN, UNHCR and donors** to restore aid. **No WFP response was reported.**"},
+  {"text": "**Not independently verified.** Kenya Today reports WFP faces **severe funding shortfalls**. **Who should explain aid cuts to refugees?**"}
+ ],
+ "source": "Source: Kenya Today, citing Tigray regional government statement (Dec 26, 2026)"
+}
