@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-27_aidhalt_en",
+ "lang": "en",
+ "kicker": "HUMANITARIAN AID · NATIONWIDE",
+ "places": [],
+ "slides": [
+  {"title": "Will Ethiopia stop accepting foreign aid?", "body": "A report says yes. The government has not confirmed it."},
+  {"title": "What Wazema Radio reported", "body": "Citing unnamed sources, it said on Dec 24 that Ethiopia is preparing to stop receiving humanitarian aid from foreign donors and international organizations from January 2027."},
+  {"title": "No new licences, per the report", "body": "Foreign aid groups seeking to respond to drought, floods or conflict would no longer have licence applications accepted from January."},
+  {"stat": "3.9 million", "body": "People in Tigray who need urgent food aid, and over 3.5 million in Amhara need help, according to UNICEF figures cited in the report."},
+  {"stat": "20 million", "body": "At least this many people across Ethiopia need humanitarian aid, mainly due to conflict and drought, Wazema reported."},
+  {"title": "Not yet official", "body": "No government statement has been published. Wazema said PM Abiy Ahmed is expected to announce the decision in the coming days."},
+  {"title": "Aid must keep reaching people in need", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Wazema Radio, Dec 24, 2026 (unconfirmed report)",
+ "card": {"stat": "20 million", "title": "Ethiopians need humanitarian aid, as a report says foreign aid may end", "body": "Wazema Radio, Dec 24, 2026 (unconfirmed)"}
+}
