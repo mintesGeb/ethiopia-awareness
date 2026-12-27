@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-27_tt_gallabatflee_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": true,
+ "kicker": "DISPLACEMENT · SUDAN–ETHIOPIA BORDER",
+ "places": ["gondar"],
+ "place_label": "Gallabat–Metema border",
+ "slides": [
+  {"title": "Thousands flee Gallabat, beside Ethiopia's border"},
+  {"text": "The UN migration agency **IOM** estimates **4,975 people** fled **Gallabat, Sudan**, on Friday alone and says the situation remains **tense**."},
+  {"text": "Sudan's Foreign Ministry **accuses Ethiopia** of aiding the RSF; Ethiopia says it is **committed to preventing** attacks from its territory."},
+  {"text": "Ethiopia calls for an **immediate ceasefire** and a negotiated settlement. Claims are **not independently verified**."},
+  {"text": "**Protect civilians, choose dialogue.** Follow for sourced updates. **What are you hearing from the border?**"}
+ ],
+ "source": "Source: Al Jazeera/Anadolu, IOM (Dec 27, 2026)"
+}
