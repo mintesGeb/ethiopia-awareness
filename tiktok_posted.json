@@ -3925,5 +3925,17 @@
   "caption": "የኢትዮጵያ ዜና ዛሬ፣ ዲሴምበር 27፦ የድንበር ተኩስ አቁም ጥሪ፣ መተማ፣ እስክንድር ነጋ\n1) ቦርከና እንደዘገበው፣ የውጭ ጉዳይ ሚኒስቴር ተኩስ አቁም እና ድርድር ጠይቋል።\n2) በመተማ አካባቢ ከባድ ተኩስ ተሰምቷል የተባለው በገለልተኛ ወገን አልተረጋገጠም።\n3) የእስክንድር ነጋ ባለቤት ለሕይወቱ እንደምትሰጋ ተናግራለች።\nምንጭ፦ Borkena (BBC Amharic ጠቅሶ)፣ ዲሴምበር 26-27, 2026።\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #ዜና #Metema #fyp #foryou #foryoupage #news #worldnews #africa #trending\nከሦስቱ ዜናዎች የትኛውን ይበልጥ ትከታተላላችሁ?",
   "voice_script": "ኢትዮጵያ በድንበር ጉዳይ ተኩስ አቁም ጠየቀች። የውጭ ጉዳይ ሚኒስቴር ድርድር ጠይቋል፤ ቦርከና የመተማን ተኩስ እና የእስክንድር ነጋ ባለቤት ስጋትንም ዘግቧል።",
   "hot": true
+ },
+ {
+  "date": "2026-12-27",
+  "id": "2026-12-27_tt_usborder_am",
+  "headline": "Amharic 2pm hot story (diplomacy): Capital (Dec 27, 2026; read in full via subagent; single outlet, not independently verified) - US State Dept Bureau of African Affairs voices deep concern over renewed cross-border violence near Metema/Gallabat, calls for immediate end to hostilities and for all neighbouring/regional states to halt material support, names no country; Ethiopia MFA (Dec 26) categorically rejects Sudan's accusations and calls for ceasefire; Sudan FM asks AU emergency meeting + fact-finding mission. New angle (US reaction) not previously a single video; attack/casualty/armed-group details left out. Addis Standard page unreadable this run.",
+  "hook": "headline",
+  "lang": "am",
+  "slot": "2pm",
+  "status": "prepped for MG",
+  "caption": "መተማ ድንበር ኢትዮጵያ ሱዳን አሜሪካ፦ ጎረቤት አገሮች ድጋፍ እንዲያቆሙ ጥሪ\nካፒታል እንደዘገበው፣ የአሜሪካ የአፍሪካ ጉዳዮች ቢሮ በድንበር አካባቢ ባለው ሁኔታ ጥልቅ ስጋት ገልጿል፤ ተኩስ በአስቸኳይ እንዲቆም እና የጎረቤት አገሮች ቁሳዊ ድጋፍ እንዲያቆሙ ጠይቋል። ኢትዮጵያ የሱዳንን ክስ ውድቅ አድርጋ ተኩስ አቁም ጠይቃለች፤ ሱዳን የአፍሪካ ሕብረት ስብሰባ እና ገለልተኛ ምርመራ ጠይቃለች። ዘገባው ባለአንድ ምንጭ ነው፤ በገለልተኛ ወገን አልተረጋገጠም።\nምንጭ፦ Capital፣ ዲሴምበር 27, 2026።\n#ኢትዮጵያ #Ethiopia #EthiopiaNews #Metema #Sudan #fyp #foryou #foryoupage #news #worldnews #africa #trending\nከመተማ አካባቢ ምን ሰማችሁ?",
+  "voice_script": "አሜሪካ በመተማ ድንበር ጉዳይ ጥልቅ ስጋት ገለጸች። ተኩስ እንዲቆም እና የጎረቤት አገሮች ድጋፍ እንዲያቆሙ ጠይቃለች።",
+  "hot": true
  }
 ]
