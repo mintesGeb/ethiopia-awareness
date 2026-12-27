@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-27_gallabatflee_en",
+ "lang": "en",
+ "kicker": "DISPLACEMENT · ETHIOPIA-SUDAN BORDER",
+ "places": ["gondar"],
+ "place_label": "GALLABAT, ACROSS FROM METEMA",
+ "slides": [
+  {"title": "Thousands flee fighting at the Ethiopia border", "body": "Gallabat, Sudan, across from Metema, Ethiopia"},
+  {"stat": "4,975", "body": "People estimated to have fled Gallabat on Friday, Dec 25, alone, according to the UN migration agency IOM."},
+  {"stat": "5,750", "body": "People displaced within Sudan's Basunda locality since Dec 5, IOM said. Radio Dabanga reported about 500 more fled Douka."},
+  {"title": "Rival claims, no confirmation", "body": "Sudan's army says it repelled an RSF attack on Gallabat. The RSF claims it holds the town. Neither claim is independently verified."},
+  {"title": "Accusation and denial", "body": "Sudan accuses Ethiopia of backing the RSF. Ethiopia denies it, says it will stop attacks from its soil, and calls for a ceasefire."},
+  {"title": "Protect civilians on both sides of the border.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Al Jazeera / Anadolu (citing IOM), Dec 27, 2026",
+ "card": {"stat": "4,975", "title": "people fled Gallabat in one day, IOM estimates", "body": "Al Jazeera / Anadolu, Dec 27, 2026"}
+}
