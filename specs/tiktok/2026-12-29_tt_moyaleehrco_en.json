@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-29_tt_moyaleehrco_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": false,
+ "kicker": "HUMAN RIGHTS · MOYALE, BORANA",
+ "places": ["borana"],
+ "place_label": "Moyale",
+ "slides": [
+  {"title": "Moyale families in Kenya: 10 days to move", "body": "What a rights group is asking"},
+  {"text": "Ethiopian Human Rights Council (EHRCO) says a **Marsabit County** order gives families in **seven schools** in Kenya **10 days** to relocate."},
+  {"text": "EHRCO urges an **independent investigation** into the roots of the **Moyale** dispute, Borkena reports."},
+  {"text": "It also asks federal forces to set up a **neutral buffer zone** and says a **Nov 19** peace deal let some families return."},
+  {"text": "**Protect civilians, choose dialogue.** **What are you hearing from family in Moyale?**"}
+ ],
+ "source": "Source: Borkena, Dec 28, 2026 (single source, not independently verified)"
+}
