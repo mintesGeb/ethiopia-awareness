@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-29_metemawounded_en",
+ "lang": "en",
+ "kicker": "OVERNIGHT · ETHIOPIA-SUDAN BORDER",
+ "places": ["gondar"],
+ "place_label": "METEMA, AMHARA",
+ "slides": [
+  {"title": "Border fighting fills a hospital in Metema", "body": "Overnight update from the Ethiopian side of the Sudan border"},
+  {"stat": "150+", "body": "People treated at Metema General Hospital, including 50+ seriously wounded civilians, hospital sources told Addis Standard. Not independently verified."},
+  {"stat": "9", "body": "Ethiopians reported wounded by a drone strike near Delber, Metema, while travelling to Kokit kebele. Who carried it out was not stated."},
+  {"title": "UN talks held behind closed doors", "body": "The Security Council met privately on Dec 28. Sudan objected. Ethiopia denies backing the RSF and accuses Sudan's army of drone attacks."},
+  {"title": "UN chief: end cross-border attacks", "body": "Guterres called for an immediate end to hostilities and direct talks, offering help with the African Union."},
+  {"title": "Protect civilians on both sides of the border.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Addis Standard via Dabanga, Dec 27; Garowe Online, Dec 29, 2026"
+}
