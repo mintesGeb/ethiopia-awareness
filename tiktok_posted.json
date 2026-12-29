@@ -4016,5 +4016,16 @@
   "status": "prepped for MG",
   "caption": "Zuqualla monastery Oromia Ethiopia: monks say they were not informed about a project on the mountain.\nBorkena reports the Zuqualla monastery administration says it was not informed about a project on the mountain. It asks the government for clarity and protection and objects to a local administration's Facebook posts about the mountain. Single source, not independently verified.\nSource: Borkena (Telegram), Dec 28, 2026.\n#Ethiopia #Zuqualla #Oromia #EthiopiaNews #fyp #foryou #foryoupage #news #worldnews #africa #trending\nWho should communities hear from first?",
   "voice_script": "Monks at Ethiopia's Zuqualla monastery say they were not told about a project on their mountain. Borkena reports they are asking the government for clarity and protection."
+ },
+ {
+  "date": "2026-12-28",
+  "id": "2026-12-28_tt_today15_en",
+  "headline": "11pm English daily recap Dec 28: (1) EHRCO urges independent probe into Moyale conflict + federal buffer zone (Borkena Telegram headline, Dec 28; article page blocked, so headline-level only, single source, not independently verified); (2) AU, EU, IGAD urge restraint on Sudan-Ethiopia border, EU says Ethiopia's assurance 'must be upheld' (The Defense Post Dec 28, from repo log, not re-read this run); (3) Zuqualla monastery says it was not informed of a mountain project, asks government for protection (Borkena Telegram Dec 28, single source). Zero overlap with noon Amharic recap headlines (aggressor state, IOM Gallabat, UNSC briefing). Casualty items (Fogera strike) skipped; UNSC outcome not reported by any source read.",
+  "hook": "series",
+  "lang": "en",
+  "slot": "11pm",
+  "status": "prepped for MG",
+  "caption": "Moyale rights probe, Sudan border restraint, Zuqualla monastery: Ethiopia news today, Dec 28\nBorkena reports the rights group EHRCO urges an independent probe into the Moyale conflict and a federal buffer zone. The Defense Post: the AU, EU and IGAD urged restraint on the Sudan-Ethiopia border. Borkena: Zuqualla monastery says it was not informed of a mountain project. Single-source items are not independently verified.\nSource: Borkena, The Defense Post, Dec 28, 2026.\n#Ethiopia #EthiopiaNews #EthiopiaToday #Moyale #Sudan #fyp #foryou #foryoupage #news #worldnews #africa\nWhich of these stories matters most to you?",
+  "voice_script": "A rights group urges an independent probe in Moyale. The African Union, EU and IGAD urge restraint on the Sudan border. Here is Ethiopia today, in fifteen seconds."
  }
 ]
