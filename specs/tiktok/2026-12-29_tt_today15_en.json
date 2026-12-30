@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-29_tt_today15_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "series",
+ "hot": true,
+ "kicker": "ETHIOPIA TODAY · 15 SEC",
+ "places": [],
+ "slides": [
+  {"title": "No UN statement after Sudan–Ethiopia border meeting", "body": "Dec 29, 2026"},
+  {"text": "Sudan Tribune reports, citing **diplomatic sources**, that **Russia and China** reportedly blocked a **Security Council statement** naming Ethiopia."},
+  {"text": "In **Al Jazeera**, Foreign Minister **Gedion Timothewos** says Ethiopia has offered to **host talks** between Sudan's army and the **RSF**."},
+  {"text": "A **Borkena** headline says Ethiopia rejects Sudan's **'aggressor country'** label and reaffirms its **neutrality**."},
+  {"text": "**Protect civilians, choose dialogue.** Back tomorrow at 11 PM. **Can talks calm the Ethiopia–Sudan border?**"}
+ ],
+ "source": "Source: Sudan Tribune (Dec 29); Al Jazeera (Dec 29); Borkena (Dec 29)"
+}
