@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-30_metemacivilians_en",
+ "lang": "en",
+ "kicker": "OVERNIGHT · ETHIOPIA-SUDAN BORDER",
+ "places": ["gondar"],
+ "place_label": "METEMA, AMHARA",
+ "slides": [
+  {"title": "Metema civilians caught in border fighting", "body": "Overnight update from the Ethiopian side of the Sudan border"},
+  {"title": "Drone hits army camp near the border", "body": "An unidentified drone struck an Ethiopian army camp in Metema district, Wazema Radio reported. Residents knew of no civilian casualties."},
+  {"stat": "2", "body": "Civilians reported killed by a Dec 27 drone strike in Kokit, a town sheltering people displaced from Metema, per Wazema Radio."},
+  {"title": "Man reportedly killed for filming", "body": "Wazema's sources say RSF fighters killed a man in Metema town after accusing him of filming them. Not independently verified."},
+  {"title": "Protect civilians on both sides of the border.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Wazema Radio, Dec 29-30, 2026"
+}
