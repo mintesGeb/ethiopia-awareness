@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-30_tt_gallabatclosed_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": true,
+ "kicker": "BORDER · SUDAN & ETHIOPIA",
+ "places": ["gondar"],
+ "place_label": "Gallabat–Metema border",
+ "slides": [
+  {"title": "Sudan shuts Gallabat crossing with Ethiopia"},
+  {"text": "Sudan's foreign minister announced on **Dec 27** that Sudan is **recalling its ambassador** to Ethiopia and **closing the Gallabat crossing**."},
+  {"text": "Ethiopia's government says it told the **RSF** to stay away from the border, and **rejects** blame for the RSF's actions."},
+  {"text": "The UN migration agency **IOM** has reported **thousands of civilians displaced** near Gallabat. Claims are **not independently verified**."},
+  {"text": "**Protect civilians, choose dialogue.** **How should border communities be protected?**"}
+ ],
+ "source": "Source: Critical Threats Project (Ethiopia War Security Review), Dec 29, 2026"
+}
