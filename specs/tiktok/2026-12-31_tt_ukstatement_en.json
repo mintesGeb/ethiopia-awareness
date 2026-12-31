@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-31_tt_ukstatement_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "headline",
+ "hot": true,
+ "kicker": "DIPLOMACY · ETHIOPIA & SUDAN BORDER",
+ "places": ["gondar"],
+ "place_label": "Metema border area",
+ "slides": [
+  {"title": "Ethiopia to UK: your border statement is one-sided"},
+  {"text": "Ethiopia's Foreign Ministry said on **Dec 30** that Britain's statement on the Sudan border was **\"one-sided\"** and ignored **Ethiopians' displacement**."},
+  {"text": "The UK had voiced concern over an **RSF offensive** into **Gedaref** state \"from Ethiopian territory\", **Sudan Tribune** reports."},
+  {"text": "Addis Ababa also made **allegations about Sudan's army, Eritrea and the TPLF**, and gave **no independent evidence**, Sudan Tribune says."},
+  {"text": "**Protect civilians, choose dialogue.** **Can both sides be heard on the border?**"}
+ ],
+ "source": "Source: Sudan Tribune, Dec 30, 2026 · claims not independently verified"
+}
