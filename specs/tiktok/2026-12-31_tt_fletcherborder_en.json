@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-31_tt_fletcherborder_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "number",
+ "hot": false,
+ "kicker": "HUMANITARIAN · ETHIOPIA-SUDAN BORDER",
+ "places": [],
+ "slides": [
+  {"stat": "55,000", "title": "refugees at risk near Ethiopia's border"},
+  {"text": "UN relief chief **Tom Fletcher** says **55,000 refugees** and **150,000 displaced people** in Sudan's **Gedaref** state face grave risks."},
+  {"text": "Fletcher warns **spillover into Ethiopia** raises concern for communities already facing **food insecurity** and limited services."},
+  {"text": "He says the aid response in eastern Sudan is **\"stretched to breaking point\"** and asks for **flexible funding** on both sides."},
+  {"text": "**Protect civilians, keep aid access open.** What are you hearing from border communities?"}
+ ],
+ "source": "Source: UN OCHA statement via allAfrica, Dec 28-29, 2026; The Defense Post, Dec 29"
+}
