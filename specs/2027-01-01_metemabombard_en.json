@@ -1,0 +1,16 @@
+{
+ "id": "2027-01-01_metemabombard_en",
+ "lang": "en",
+ "kicker": "OVERNIGHT · ETHIOPIA-SUDAN BORDER",
+ "places": ["gondar"],
+ "place_label": "METEMA, AMHARA",
+ "slides": [
+  {"title": "Metema homes and shops hit again", "body": "Update from the Ethiopian side of the Sudan border"},
+  {"title": "Buildings destroyed on Dec 30", "body": "Repeated bombardments destroyed several homes and businesses in Metema town, Wazema Radio reported. Residents could not say which weapons were used."},
+  {"title": "Most residents have left", "body": "Only a few young people remain in town, according to Wazema. Casualties were not immediately known."},
+  {"stat": "10,000 birr", "body": "Fare per person some drivers demanded to leave Metema on Dec 28, two residents said (Borkena, citing BBC interviews). Poorer families were left stranded."},
+  {"title": "Displaced moving on to Gondar", "body": "Some who first sheltered in Genda Wuha and Kokit have moved to Gondar because of continued drone strikes, Wazema reported."},
+  {"title": "Protect civilians on both sides of the border.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: Wazema Radio, Dec 31; Borkena/BBC, Dec 29, 2026"
+}
