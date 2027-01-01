@@ -1,0 +1,18 @@
+{
+ "id": "2027-01-01_tt_tigrayfood39_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "number",
+ "hot": false,
+ "kicker": "HUMANITARIAN · TIGRAY",
+ "places": ["tigray"],
+ "slides": [
+  {"stat": "3.9 million", "title": "in Tigray need emergency food"},
+  {"text": "Tigray's disaster commission and partners say **3.9 million people** need **emergency food aid** from **September to December 2026**, Addis Standard reports."},
+  {"text": "The report cites **drought, crop failures and renewed fighting**; FEWS NET sees **Crisis (IPC 3)**, with **no famine** classification declared."},
+  {"text": "PM **Abiy Ahmed** told parliament on **Nov 26** El Niño was managed, but admitted **localized shortages**; residents quoted say **no aid arrived**."},
+  {"text": "**Protect aid access, verify needs independently.** What are you hearing from family in Tigray?"}
+ ],
+ "source": "Source: Addis Standard, Dec 7, 2026 (via allAfrica); not independently verified"
+}
