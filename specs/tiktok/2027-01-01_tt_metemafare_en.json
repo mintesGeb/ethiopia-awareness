@@ -1,0 +1,19 @@
+{
+ "id": "2027-01-01_tt_metemafare_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "number",
+ "hot": true,
+ "kicker": "DISPLACEMENT · METEMA, AMHARA",
+ "places": ["gondar"],
+ "place_label": "METEMA, AMHARA",
+ "slides": [
+  {"stat": "30,000 birr", "title": "to flee Metema. It used to cost 100."},
+  {"text": "Residents told **AFP** that drivers now ask **30,000 birr** for the trip from **Metema to Kokit**, up from about **100 birr**."},
+  {"text": "Residents say **Metema**, home to **178,000 people** officially, is now **largely deserted** after days of cross-border fire."},
+  {"text": "Families fled about **16 km to Kokit**, where witnesses say displaced people shelter on **balconies**; residents say lives were reported lost."},
+  {"text": "**Ethiopia** denies backing the RSF and accuses **Sudan** of hitting Metema; **Sudan** denies it. What are you hearing from Metema?"}
+ ],
+ "source": "Source: AFP via The New Arab, Jan 1, 2027; not independently verified"
+}
