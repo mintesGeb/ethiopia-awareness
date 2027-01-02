@@ -1,0 +1,16 @@
+{
+ "id": "2027-01-01_turkspillover_en",
+ "lang": "en",
+ "kicker": "INTERNATIONAL RESPONSE · ETHIOPIA-SUDAN BORDER",
+ "places": ["amhara"],
+ "slides": [
+  {"title": "UN rights chief warns of regional spillover", "body": "Dec 31, 2026"},
+  {"title": "Protect civilians. Ensure access to safety and aid.", "body": "Follow for sourced updates from across Ethiopia."}
+ ],
+ "source": "Source: UN OHCHR via The Defense Post, Dec 31 2026",
+ "card": {
+  "stat": "8,000+",
+  "title": "displaced people sheltering in warehouses in Gendawuha, Ethiopia",
+  "body": "UN rights chief Volker Türk, Dec 31: he urged access to safety and aid for people fleeing fighting along the Sudan-Ethiopia border."
+ }
+}
