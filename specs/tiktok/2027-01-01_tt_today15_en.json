@@ -1,0 +1,18 @@
+{
+ "id": "2027-01-01_tt_today15_en",
+ "platform": "tiktok",
+ "brand": "Be-Aware MG",
+ "lang": "en",
+ "hook": "series",
+ "hot": true,
+ "kicker": "ETHIOPIA TODAY · 15 SEC",
+ "places": [],
+ "slides": [
+  {"title": "WFP: only 26% of Ethiopia's 2027 needs funded", "body": "Jan 1, 2027"},
+  {"text": "**WFP** reports only **26%** of the **$491.7 million** needed for **Jan–June 2027** is secured; it helped about **2.1 million people** in November, Capital reports."},
+  {"text": "Residents told **AFP** a trip out of **Metema** to **Kokit** now costs about **30,000 birr**, up from roughly **100 birr**."},
+  {"text": "Sudan's adviser told **Reuters** Sudan asked the **UN Security Council** for an **independent fact-finding mission** and a **border buffer zone**; claims are not independently verified."},
+  {"text": "**Protect civilians, choose dialogue.** Back tomorrow at 11 PM. **Can more aid funding reach Ethiopians in 2027?**"}
+ ],
+ "source": "Source: Capital Ethiopia (Dec 31, citing WFP); AFP via The New Arab (Jan 1); Reuters via SRN News (Dec 31)"
+}
